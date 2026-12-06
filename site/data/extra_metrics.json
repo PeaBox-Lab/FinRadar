@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:48:56Z",
+  "generated_at": "2026-12-06T11:50:36Z",
   "methodology": "Public official APIs first. Derived values are computed from the series listed in this file; Yahoo Finance market snapshots are secondary, delayed references.",
   "series": [
     {
@@ -3740,7 +3740,7 @@
     }
   ],
   "global": {
-    "generated_at": "2026-12-05T11:48:56Z",
+    "generated_at": "2026-12-06T11:50:36Z",
     "methodology": "Official-first curated feeds. ECB, BIS, IMF, WTO and World Bank values are published by those institutions. Yahoo Finance quotes are secondary, delayed market references clearly labelled as such. Derived KPIs are calculated here.",
     "sections": [
       {
@@ -19567,14 +19567,6 @@
               },
               {
                 "period": "2025",
-                "value": 326057.0
-              },
-              {
-                "period": "2025",
-                "value": 295005.0
-              },
-              {
-                "period": "2025",
                 "value": 282335.0
               },
               {
@@ -19584,11 +19576,19 @@
               {
                 "period": "2025",
                 "value": 289718.0
+              },
+              {
+                "period": "2025",
+                "value": 326057.0
+              },
+              {
+                "period": "2025",
+                "value": 295005.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 289718.0,
-            "change_pct": 8.17
+            "latest_value": 295005.0,
+            "change_pct": -9.52
           },
           {
             "key": "wto-its_mtv_mm-156",
@@ -19602,30 +19602,6 @@
             "source_url": "https://timeseries.wto.org/",
             "status": "live",
             "points": [
-              {
-                "period": "2023",
-                "value": 192547.0
-              },
-              {
-                "period": "2023",
-                "value": 203029.0
-              },
-              {
-                "period": "2023",
-                "value": 215767.0
-              },
-              {
-                "period": "2023",
-                "value": 196621.0
-              },
-              {
-                "period": "2023",
-                "value": 225375.0
-              },
-              {
-                "period": "2023",
-                "value": 213819.0
-              },
               {
                 "period": "2023",
                 "value": 218336.0
@@ -19649,6 +19625,30 @@
               {
                 "period": "2023",
                 "value": 228549.0
+              },
+              {
+                "period": "2023",
+                "value": 215767.0
+              },
+              {
+                "period": "2023",
+                "value": 196621.0
+              },
+              {
+                "period": "2023",
+                "value": 225375.0
+              },
+              {
+                "period": "2023",
+                "value": 192547.0
+              },
+              {
+                "period": "2023",
+                "value": 203029.0
+              },
+              {
+                "period": "2023",
+                "value": 213819.0
               },
               {
                 "period": "2024",
@@ -19700,6 +19700,10 @@
               },
               {
                 "period": "2025",
+                "value": 216917.0
+              },
+              {
+                "period": "2025",
                 "value": 186364.0
               },
               {
@@ -19709,10 +19713,6 @@
               {
                 "period": "2025",
                 "value": 211149.0
-              },
-              {
-                "period": "2025",
-                "value": 219255.0
               },
               {
                 "period": "2025",
@@ -19728,10 +19728,6 @@
               },
               {
                 "period": "2025",
-                "value": 223843.0
-              },
-              {
-                "period": "2025",
                 "value": 220133.0
               },
               {
@@ -19740,7 +19736,11 @@
               },
               {
                 "period": "2025",
-                "value": 216917.0
+                "value": 223843.0
+              },
+              {
+                "period": "2025",
+                "value": 219255.0
               },
               {
                 "period": "2025",
@@ -19749,7 +19749,7 @@
             ],
             "latest_period": "2025",
             "latest_value": 210846.0,
-            "change_pct": -2.8
+            "change_pct": -3.84
           },
           {
             "key": "wto-its_mtv_mm-276",
@@ -19861,6 +19861,10 @@
               },
               {
                 "period": "2025",
+                "value": 126874.0
+              },
+              {
+                "period": "2025",
                 "value": 126232.0
               },
               {
@@ -19894,10 +19898,6 @@
               {
                 "period": "2025",
                 "value": 122691.0
-              },
-              {
-                "period": "2025",
-                "value": 126874.0
               },
               {
                 "period": "2025",
@@ -20046,6 +20046,10 @@
               },
               {
                 "period": "2025",
+                "value": 64545.0
+              },
+              {
+                "period": "2025",
                 "value": 65483.0
               },
               {
@@ -20055,10 +20059,6 @@
               {
                 "period": "2025",
                 "value": 66145.0
-              },
-              {
-                "period": "2025",
-                "value": 64545.0
               },
               {
                 "period": "2025",
@@ -20135,19 +20135,11 @@
               },
               {
                 "period": "2024",
-                "value": 61660.0
-              },
-              {
-                "period": "2024",
                 "value": 60930.0
               },
               {
                 "period": "2024",
                 "value": 57011.0
-              },
-              {
-                "period": "2024",
-                "value": 54474.0
               },
               {
                 "period": "2024",
@@ -20171,15 +20163,23 @@
               },
               {
                 "period": "2024",
+                "value": 68536.0
+              },
+              {
+                "period": "2024",
+                "value": 61660.0
+              },
+              {
+                "period": "2024",
+                "value": 54474.0
+              },
+              {
+                "period": "2024",
                 "value": 55999.0
               },
               {
                 "period": "2024",
                 "value": 59476.0
-              },
-              {
-                "period": "2024",
-                "value": 68536.0
               },
               {
                 "period": "2025",
@@ -20203,22 +20203,6 @@
               },
               {
                 "period": "2025",
-                "value": 64819.0
-              },
-              {
-                "period": "2025",
-                "value": 69082.0
-              },
-              {
-                "period": "2025",
-                "value": 62957.0
-              },
-              {
-                "period": "2025",
-                "value": 64430.0
-              },
-              {
-                "period": "2025",
                 "value": 54078.0
               },
               {
@@ -20227,12 +20211,28 @@
               },
               {
                 "period": "2025",
+                "value": 64819.0
+              },
+              {
+                "period": "2025",
+                "value": 69082.0
+              },
+              {
+                "period": "2025",
                 "value": 76730.0
+              },
+              {
+                "period": "2025",
+                "value": 62957.0
+              },
+              {
+                "period": "2025",
+                "value": 64430.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 76730.0,
-            "change_pct": 23.92
+            "latest_value": 64430.0,
+            "change_pct": 2.34
           },
           {
             "key": "wto-its_mtv_mm-826",
@@ -20513,6 +20513,18 @@
               },
               {
                 "period": "2025",
+                "value": 51857.0
+              },
+              {
+                "period": "2025",
+                "value": 56420.0
+              },
+              {
+                "period": "2025",
+                "value": 53511.0
+              },
+              {
+                "period": "2025",
                 "value": 54210.0
               },
               {
@@ -20538,23 +20550,11 @@
               {
                 "period": "2025",
                 "value": 53233.0
-              },
-              {
-                "period": "2025",
-                "value": 51857.0
-              },
-              {
-                "period": "2025",
-                "value": 56420.0
-              },
-              {
-                "period": "2025",
-                "value": 53511.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 53511.0,
-            "change_pct": -5.16
+            "latest_value": 53233.0,
+            "change_pct": 4.03
           },
           {
             "key": "wto-its_mtv_mm-250",
@@ -20678,18 +20678,6 @@
               },
               {
                 "period": "2025",
-                "value": 64664.0
-              },
-              {
-                "period": "2025",
-                "value": 70157.0
-              },
-              {
-                "period": "2025",
-                "value": 59383.0
-              },
-              {
-                "period": "2025",
                 "value": 66746.0
               },
               {
@@ -20711,11 +20699,23 @@
               {
                 "period": "2025",
                 "value": 70516.0
+              },
+              {
+                "period": "2025",
+                "value": 64664.0
+              },
+              {
+                "period": "2025",
+                "value": 70157.0
+              },
+              {
+                "period": "2025",
+                "value": 59383.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 70516.0,
-            "change_pct": -1.67
+            "latest_value": 59383.0,
+            "change_pct": -15.36
           }
         ]
       },
@@ -43184,29 +43184,25 @@
               "unit": "USD/barrel",
               "currency": "USD",
               "value": 83.15,
-              "change_pct": 0.91,
+              "change_pct": -3.77,
               "as_of": "2026-12-04 21:59 UTC",
               "status": "live",
               "provider_name": "Crude Oil Jan 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 82.4000015258789
-                },
-                {
-                  "period": "1",
                   "value": 86.41000366210938
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 86.98999786376953
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 84.36000061035156
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 83.1500015258789
                 }
               ],
@@ -43223,29 +43219,25 @@
               "unit": "USD/barrel",
               "currency": "USD",
               "value": 91.63,
-              "change_pct": -4.21,
+              "change_pct": -3.33,
               "as_of": "2026-12-04 21:59 UTC",
               "status": "live",
               "provider_name": "Brent Crude Oil Last Day Financ",
               "points": [
                 {
                   "period": "0",
-                  "value": 95.66000366210938
-                },
-                {
-                  "period": "1",
                   "value": 94.79000091552734
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 95.33000183105469
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 92.94000244140625
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 91.62999725341797
                 }
               ],
@@ -43262,29 +43254,25 @@
               "unit": "USD/troy oz",
               "currency": "USD",
               "value": 3783.3,
-              "change_pct": 3.21,
+              "change_pct": 4.29,
               "as_of": "2026-12-04 21:59 UTC",
               "status": "live",
               "provider_name": "Gold Feb 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 3665.800048828125
-                },
-                {
-                  "period": "1",
                   "value": 3627.699951171875
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 3679.5
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 3770.89990234375
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 3783.300048828125
                 }
               ],
@@ -43301,30 +43289,26 @@
               "unit": "USD/troy oz",
               "currency": "USD",
               "value": 46.123,
-              "change_pct": 7.47,
+              "change_pct": 7.77,
               "as_of": "2026-12-04 21:59 UTC",
               "status": "live",
               "provider_name": "Silver Mar 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 42.917999267578125
-                },
-                {
-                  "period": "1",
                   "value": 42.79800033569336
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 44.23699951171875
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 45.92599868774414
                 },
                 {
-                  "period": "4",
-                  "value": 45.68299865722656
+                  "period": "3",
+                  "value": 46.12300109863281
                 }
               ],
               "definition": "Delayed market reference quote for Silver futures (COMEX).",
@@ -43340,30 +43324,26 @@
               "unit": "USD/lb",
               "currency": "USD",
               "value": 5.6555,
-              "change_pct": 3.54,
+              "change_pct": 2.75,
               "as_of": "2026-12-04 21:59 UTC",
               "status": "live",
               "provider_name": "Copper Mar 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 5.461999893188477
-                },
-                {
-                  "period": "1",
                   "value": 5.504000186920166
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 5.589000225067139
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 5.618000030517578
                 },
                 {
-                  "period": "4",
-                  "value": 5.578000068664551
+                  "period": "3",
+                  "value": 5.6554999351501465
                 }
               ],
               "definition": "Delayed market reference quote for Copper futures (COMEX).",
@@ -43379,29 +43359,25 @@
               "unit": "USD/mmbtu",
               "currency": "USD",
               "value": 3.584,
-              "change_pct": 5.94,
+              "change_pct": 2.84,
               "as_of": "2026-12-04 21:59 UTC",
               "status": "live",
               "provider_name": "Natural Gas Jan 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 3.382999897003174
-                },
-                {
-                  "period": "1",
                   "value": 3.484999895095825
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 3.552000045776367
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 3.6589999198913574
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 3.5840001106262207
                 }
               ],
@@ -43418,30 +43394,26 @@
               "unit": "US cents/bushel",
               "currency": "USX",
               "value": 460.25,
-              "change_pct": 4.48,
+              "change_pct": 3.2,
               "as_of": "2026-12-04 19:19 UTC",
               "status": "live",
               "provider_name": "Corn Futures,Mar-2027",
               "points": [
                 {
                   "period": "0",
-                  "value": 440.5
-                },
-                {
-                  "period": "1",
                   "value": 446.0
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 449.0
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 450.0
                 },
                 {
-                  "period": "4",
-                  "value": 444.5
+                  "period": "3",
+                  "value": 460.25
                 }
               ],
               "definition": "Delayed market reference quote for Corn futures (CBOT).",
@@ -43457,29 +43429,25 @@
               "unit": "US cents/bushel",
               "currency": "USX",
               "value": 1258.0,
-              "change_pct": -0.24,
+              "change_pct": -1.02,
               "as_of": "2026-12-04 19:19 UTC",
               "status": "live",
               "provider_name": "Soybean Futures,Jan-2027",
               "points": [
                 {
                   "period": "0",
-                  "value": 1261.0
-                },
-                {
-                  "period": "1",
                   "value": 1271.0
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 1273.25
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 1262.0
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 1258.0
                 }
               ],
@@ -43496,14 +43464,14 @@
               "unit": "US cents/bushel",
               "currency": "USX",
               "value": 584.5,
-              "change_pct": 4.28,
+              "change_pct": 3.54,
               "as_of": "2026-12-04 19:19 UTC",
               "status": "live",
               "provider_name": "Chicago SRW Wheat Futures,Mar-2",
               "points": [
                 {
                   "period": "0",
-                  "value": 560.5
+                  "value": 564.5
                 },
                 {
                   "period": "1",
@@ -43511,15 +43479,11 @@
                 },
                 {
                   "period": "2",
-                  "value": 564.5
-                },
-                {
-                  "period": "3",
                   "value": 561.5
                 },
                 {
-                  "period": "4",
-                  "value": 557.5
+                  "period": "3",
+                  "value": 584.5
                 }
               ],
               "definition": "Delayed market reference quote for Wheat futures (CBOT).",
@@ -43535,30 +43499,26 @@
               "unit": "US cents/lb",
               "currency": "USX",
               "value": 275.0,
-              "change_pct": 0.84,
+              "change_pct": 2.9,
               "as_of": "2026-12-04 15:00 UTC",
               "status": "live",
               "provider_name": "Coffee Mar 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 272.70001220703125
-                },
-                {
-                  "period": "1",
                   "value": 267.25
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 270.3500061035156
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 275.3500061035156
                 },
                 {
-                  "period": "4",
-                  "value": 271.95001220703125
+                  "period": "3",
+                  "value": 275.0
                 }
               ],
               "definition": "Delayed market reference quote for Coffee futures (ICE).",
@@ -43574,30 +43534,26 @@
               "unit": "US cents/lb",
               "currency": "USX",
               "value": 18.04,
-              "change_pct": -3.43,
+              "change_pct": -1.42,
               "as_of": "2026-12-04 17:59 UTC",
               "status": "live",
               "provider_name": "Sugar #11 Mar 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 18.68000030517578
-                },
-                {
-                  "period": "1",
                   "value": 18.299999237060547
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 18.1200008392334
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 18.149999618530273
                 },
                 {
-                  "period": "4",
-                  "value": 18.079999923706055
+                  "period": "3",
+                  "value": 18.040000915527344
                 }
               ],
               "definition": "Delayed market reference quote for Sugar futures (ICE).",
@@ -43613,30 +43569,26 @@
               "unit": "USD/troy oz",
               "currency": "USD",
               "value": 1349.6,
-              "change_pct": 3.81,
+              "change_pct": 4.23,
               "as_of": "2026-12-04 21:59 UTC",
               "status": "live",
               "provider_name": "Platinum Jan 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 1300.0999755859375
-                },
-                {
-                  "period": "1",
                   "value": 1294.800048828125
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 1322.5
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 1354.800048828125
                 },
                 {
-                  "period": "4",
-                  "value": 1351.0999755859375
+                  "period": "3",
+                  "value": 1349.5999755859375
                 }
               ],
               "definition": "Delayed market reference quote for Platinum futures (NYMEX).",
@@ -43652,30 +43604,26 @@
               "unit": "USD/troy oz",
               "currency": "USD",
               "value": 967.0,
-              "change_pct": 10.41,
+              "change_pct": 9.54,
               "as_of": "2026-12-04 21:59 UTC",
               "status": "live",
               "provider_name": "Palladium Mar 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 875.7999877929688
-                },
-                {
-                  "period": "1",
                   "value": 882.7999877929688
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 962.2000122070312
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 942.5999755859375
                 },
                 {
-                  "period": "4",
-                  "value": 956.2999877929688
+                  "period": "3",
+                  "value": 967.0
                 }
               ],
               "definition": "Delayed market reference quote for Palladium futures (NYMEX).",
@@ -43737,7 +43685,7 @@
               "currency": "INR",
               "value": 92.98,
               "change_pct": -0.01,
-              "as_of": "2026-12-05 03:30 UTC",
+              "as_of": "2026-12-06 03:30 UTC",
               "status": "live",
               "provider_name": "USD/INR",
               "points": [
@@ -43819,7 +43767,7 @@
               "currency": "USD",
               "value": 1.2988,
               "change_pct": -0.82,
-              "as_of": "2026-12-04 22:29 UTC",
+              "as_of": "2026-12-06 02:48 UTC",
               "status": "live",
               "provider_name": "GBP/USD",
               "points": [
@@ -43842,6 +43790,10 @@
                 {
                   "period": "4",
                   "value": 1.2965795993804932
+                },
+                {
+                  "period": "5",
+                  "value": 1.2987687587738037
                 }
               ],
               "definition": "Delayed market reference quote for GBP / USD (FX).",
@@ -43858,7 +43810,7 @@
               "currency": "CNY",
               "value": 6.6693,
               "change_pct": 0.08,
-              "as_of": "2026-12-05 03:30 UTC",
+              "as_of": "2026-12-06 03:30 UTC",
               "status": "live",
               "provider_name": "USD/CNY",
               "points": [
@@ -44226,7 +44178,7 @@
     }
   },
   "discovery": {
-    "scanned_at": "2026-12-05T11:48:56Z",
+    "scanned_at": "2026-12-06T11:50:36Z",
     "scope": "Curated scan: official portal metadata plus live series actually fetched in this run.",
     "key_mode": "public sample key (rate-limited)",
     "portals": [
