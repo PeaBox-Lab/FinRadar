@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:09:52Z",
+  "generated_at": "2026-12-11T19:36:20Z",
   "methodology": "Public official APIs first. Derived values are computed from the series listed in this file; Yahoo Finance market snapshots are secondary, delayed references.",
   "series": [
     {
@@ -369,8 +369,7 @@
       ],
       "latest_year": 2025,
       "latest_value": 6.6165688365585,
-      "status": "cached",
-      "fetch_error": "The read operation timed out"
+      "status": "live"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
@@ -3741,7 +3740,7 @@
     }
   ],
   "global": {
-    "generated_at": "2026-12-10T18:09:52Z",
+    "generated_at": "2026-12-11T19:36:20Z",
     "methodology": "Official-first curated feeds. ECB, BIS, IMF, WTO and World Bank values are published by those institutions. Yahoo Finance quotes are secondary, delayed market references clearly labelled as such. Derived KPIs are calculated here.",
     "sections": [
       {
@@ -3767,10 +3766,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 1.1205
-              },
               {
                 "period": "2026-10-23",
                 "value": 1.1193
@@ -3910,11 +3905,15 @@
               {
                 "period": "2026-12-10",
                 "value": 1.0855
+              },
+              {
+                "period": "2026-12-11",
+                "value": 1.082
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 1.0855,
-            "change_pct": -0.23
+            "latest_period": "2026-12-11",
+            "latest_value": 1.082,
+            "change_pct": -0.32
           },
           {
             "key": "ecb-exr-gbp",
@@ -3928,10 +3927,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 0.8377
-              },
               {
                 "period": "2026-10-23",
                 "value": 0.83728
@@ -4071,11 +4066,15 @@
               {
                 "period": "2026-12-10",
                 "value": 0.83418
+              },
+              {
+                "period": "2026-12-11",
+                "value": 0.83505
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 0.83418,
-            "change_pct": 0.03
+            "latest_period": "2026-12-11",
+            "latest_value": 0.83505,
+            "change_pct": 0.1
           },
           {
             "key": "ecb-exr-jpy",
@@ -4089,10 +4088,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 175.97
-              },
               {
                 "period": "2026-10-23",
                 "value": 175.51
@@ -4232,11 +4227,15 @@
               {
                 "period": "2026-12-10",
                 "value": 174.98
+              },
+              {
+                "period": "2026-12-11",
+                "value": 174.42
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 174.98,
-            "change_pct": -0.23
+            "latest_period": "2026-12-11",
+            "latest_value": 174.42,
+            "change_pct": -0.32
           },
           {
             "key": "ecb-exr-inr",
@@ -4250,10 +4249,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 106.249
-              },
               {
                 "period": "2026-10-23",
                 "value": 106.272
@@ -4393,11 +4388,15 @@
               {
                 "period": "2026-12-10",
                 "value": 100.7088
+              },
+              {
+                "period": "2026-12-11",
+                "value": 100.004
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 100.7088,
-            "change_pct": 0.07
+            "latest_period": "2026-12-11",
+            "latest_value": 100.004,
+            "change_pct": -0.7
           },
           {
             "key": "ecb-exr-cny",
@@ -4411,10 +4410,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 7.4786
-              },
               {
                 "period": "2026-10-23",
                 "value": 7.466
@@ -4554,11 +4549,15 @@
               {
                 "period": "2026-12-10",
                 "value": 7.2427
+              },
+              {
+                "period": "2026-12-11",
+                "value": 7.2284
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 7.2427,
-            "change_pct": -0.26
+            "latest_period": "2026-12-11",
+            "latest_value": 7.2284,
+            "change_pct": -0.2
           },
           {
             "key": "ecb-exr-aud",
@@ -4572,10 +4571,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 1.598
-              },
               {
                 "period": "2026-10-23",
                 "value": 1.5939
@@ -4715,11 +4710,15 @@
               {
                 "period": "2026-12-10",
                 "value": 1.6486
+              },
+              {
+                "period": "2026-12-11",
+                "value": 1.6561
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 1.6486,
-            "change_pct": -0.13
+            "latest_period": "2026-12-11",
+            "latest_value": 1.6561,
+            "change_pct": 0.45
           },
           {
             "key": "ecb-exr-cad",
@@ -4733,10 +4732,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 1.5725
-              },
               {
                 "period": "2026-10-23",
                 "value": 1.5665
@@ -4876,11 +4871,15 @@
               {
                 "period": "2026-12-10",
                 "value": 1.553
+              },
+              {
+                "period": "2026-12-11",
+                "value": 1.5524
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 1.553,
-            "change_pct": 0.25
+            "latest_period": "2026-12-11",
+            "latest_value": 1.5524,
+            "change_pct": -0.04
           },
           {
             "key": "ecb-exr-chf",
@@ -4894,10 +4893,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 0.9211
-              },
               {
                 "period": "2026-10-23",
                 "value": 0.9227
@@ -5037,11 +5032,15 @@
               {
                 "period": "2026-12-10",
                 "value": 0.9324
+              },
+              {
+                "period": "2026-12-11",
+                "value": 0.9297
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 0.9324,
-            "change_pct": 0.23
+            "latest_period": "2026-12-11",
+            "latest_value": 0.9297,
+            "change_pct": -0.29
           },
           {
             "key": "ecb-exr-brl",
@@ -5055,10 +5054,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 5.6574
-              },
               {
                 "period": "2026-10-23",
                 "value": 5.6485
@@ -5198,11 +5193,15 @@
               {
                 "period": "2026-12-10",
                 "value": 6.2003
+              },
+              {
+                "period": "2026-12-11",
+                "value": 6.2078
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 6.2003,
-            "change_pct": 0.18
+            "latest_period": "2026-12-11",
+            "latest_value": 6.2078,
+            "change_pct": 0.12
           },
           {
             "key": "ecb-exr-mxn",
@@ -5216,10 +5215,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 21.0215
-              },
               {
                 "period": "2026-10-23",
                 "value": 21.0226
@@ -5359,11 +5354,15 @@
               {
                 "period": "2026-12-10",
                 "value": 21.5146
+              },
+              {
+                "period": "2026-12-11",
+                "value": 21.5423
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 21.5146,
-            "change_pct": -0.11
+            "latest_period": "2026-12-11",
+            "latest_value": 21.5423,
+            "change_pct": 0.13
           },
           {
             "key": "ecb-exr-zar",
@@ -5377,10 +5376,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 18.5058
-              },
               {
                 "period": "2026-10-23",
                 "value": 18.5777
@@ -5520,11 +5515,15 @@
               {
                 "period": "2026-12-10",
                 "value": 18.9099
+              },
+              {
+                "period": "2026-12-11",
+                "value": 18.9058
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 18.9099,
-            "change_pct": -0.11
+            "latest_period": "2026-12-11",
+            "latest_value": 18.9058,
+            "change_pct": -0.02
           },
           {
             "key": "ecb-exr-krw",
@@ -5538,10 +5537,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 1484.25
-              },
               {
                 "period": "2026-10-23",
                 "value": 1482.46
@@ -5681,11 +5676,15 @@
               {
                 "period": "2026-12-10",
                 "value": 1435.29
+              },
+              {
+                "period": "2026-12-11",
+                "value": 1434.19
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 1435.29,
-            "change_pct": -0.02
+            "latest_period": "2026-12-11",
+            "latest_value": 1434.19,
+            "change_pct": -0.08
           },
           {
             "key": "ecb-exr-sgd",
@@ -5699,10 +5698,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 1.4315
-              },
               {
                 "period": "2026-10-23",
                 "value": 1.431
@@ -5842,11 +5837,15 @@
               {
                 "period": "2026-12-10",
                 "value": 1.4035
+              },
+              {
+                "period": "2026-12-11",
+                "value": 1.4024
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 1.4035,
-            "change_pct": -0.21
+            "latest_period": "2026-12-11",
+            "latest_value": 1.4024,
+            "change_pct": -0.08
           },
           {
             "key": "ecb-cross-inr-usd",
@@ -5860,10 +5859,6 @@
             "source_url": "https://data-api.ecb.europa.eu/service/data/EXR",
             "status": "live",
             "points": [
-              {
-                "period": "2026-10-22",
-                "value": 94.82284694332887
-              },
               {
                 "period": "2026-10-23",
                 "value": 94.94505494505495
@@ -6003,11 +5998,15 @@
               {
                 "period": "2026-12-10",
                 "value": 92.77641639797329
+              },
+              {
+                "period": "2026-12-11",
+                "value": 92.42513863216266
               }
             ],
-            "latest_period": "2026-12-10",
-            "latest_value": 92.77641639797329,
-            "change_pct": 0.3
+            "latest_period": "2026-12-11",
+            "latest_value": 92.42513863216266,
+            "change_pct": -0.38
           }
         ]
       },
@@ -20088,14 +20087,6 @@
             "points": [
               {
                 "period": "2023",
-                "value": 57510.0
-              },
-              {
-                "period": "2023",
-                "value": 62278.0
-              },
-              {
-                "period": "2023",
                 "value": 60937.0
               },
               {
@@ -20108,6 +20099,18 @@
               },
               {
                 "period": "2023",
+                "value": 53518.0
+              },
+              {
+                "period": "2023",
+                "value": 49087.0
+              },
+              {
+                "period": "2023",
+                "value": 57510.0
+              },
+              {
+                "period": "2023",
                 "value": 54470.0
               },
               {
@@ -20116,31 +20119,39 @@
               },
               {
                 "period": "2023",
-                "value": 55083.0
-              },
-              {
-                "period": "2023",
-                "value": 49087.0
-              },
-              {
-                "period": "2023",
-                "value": 57168.0
-              },
-              {
-                "period": "2023",
-                "value": 53518.0
+                "value": 62278.0
               },
               {
                 "period": "2023",
                 "value": 63877.0
               },
               {
-                "period": "2024",
-                "value": 53882.0
+                "period": "2023",
+                "value": 55083.0
+              },
+              {
+                "period": "2023",
+                "value": 57168.0
               },
               {
                 "period": "2024",
-                "value": 68536.0
+                "value": 61660.0
+              },
+              {
+                "period": "2024",
+                "value": 60930.0
+              },
+              {
+                "period": "2024",
+                "value": 57011.0
+              },
+              {
+                "period": "2024",
+                "value": 54474.0
+              },
+              {
+                "period": "2024",
+                "value": 53882.0
               },
               {
                 "period": "2024",
@@ -20160,22 +20171,6 @@
               },
               {
                 "period": "2024",
-                "value": 60930.0
-              },
-              {
-                "period": "2024",
-                "value": 57011.0
-              },
-              {
-                "period": "2024",
-                "value": 54474.0
-              },
-              {
-                "period": "2024",
-                "value": 61660.0
-              },
-              {
-                "period": "2024",
                 "value": 55999.0
               },
               {
@@ -20183,16 +20178,8 @@
                 "value": 59476.0
               },
               {
-                "period": "2025",
-                "value": 63826.0
-              },
-              {
-                "period": "2025",
-                "value": 64819.0
-              },
-              {
-                "period": "2025",
-                "value": 69082.0
+                "period": "2024",
+                "value": 68536.0
               },
               {
                 "period": "2025",
@@ -20208,11 +20195,7 @@
               },
               {
                 "period": "2025",
-                "value": 62957.0
-              },
-              {
-                "period": "2025",
-                "value": 64430.0
+                "value": 63826.0
               },
               {
                 "period": "2025",
@@ -20224,16 +20207,32 @@
               },
               {
                 "period": "2025",
+                "value": 61920.0
+              },
+              {
+                "period": "2025",
+                "value": 64819.0
+              },
+              {
+                "period": "2025",
+                "value": 69082.0
+              },
+              {
+                "period": "2025",
                 "value": 76730.0
               },
               {
                 "period": "2025",
-                "value": 61920.0
+                "value": 62957.0
+              },
+              {
+                "period": "2025",
+                "value": 64430.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 61920.0,
-            "change_pct": -19.3
+            "latest_value": 64430.0,
+            "change_pct": 2.34
           },
           {
             "key": "wto-its_mtv_mm-826",
@@ -20249,11 +20248,11 @@
             "points": [
               {
                 "period": "2023",
-                "value": 69758.0
+                "value": 63682.0
               },
               {
                 "period": "2023",
-                "value": 63682.0
+                "value": 69758.0
               },
               {
                 "period": "2023",
@@ -20381,20 +20380,20 @@
               },
               {
                 "period": "2025",
-                "value": 78145.0
-              },
-              {
-                "period": "2025",
                 "value": 63703.0
               },
               {
                 "period": "2025",
                 "value": 70614.0
+              },
+              {
+                "period": "2025",
+                "value": 78145.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 70614.0,
-            "change_pct": 10.85
+            "latest_value": 78145.0,
+            "change_pct": 10.67
           },
           {
             "key": "wto-its_mtv_mm-410",
@@ -20430,19 +20429,19 @@
               },
               {
                 "period": "2023",
-                "value": 51940.0
-              },
-              {
-                "period": "2023",
                 "value": 54251.0
               },
               {
                 "period": "2023",
-                "value": 53123.0
+                "value": 51940.0
               },
               {
                 "period": "2023",
                 "value": 53441.0
+              },
+              {
+                "period": "2023",
+                "value": 53123.0
               },
               {
                 "period": "2023",
@@ -20462,7 +20461,7 @@
               },
               {
                 "period": "2024",
-                "value": 52113.0
+                "value": 53133.0
               },
               {
                 "period": "2024",
@@ -20470,7 +20469,7 @@
               },
               {
                 "period": "2024",
-                "value": 53133.0
+                "value": 52113.0
               },
               {
                 "period": "2024",
@@ -20498,11 +20497,11 @@
               },
               {
                 "period": "2024",
-                "value": 49090.0
+                "value": 54055.0
               },
               {
                 "period": "2024",
-                "value": 54055.0
+                "value": 49090.0
               },
               {
                 "period": "2025",
@@ -20514,11 +20513,11 @@
               },
               {
                 "period": "2025",
-                "value": 51285.0
+                "value": 50345.0
               },
               {
                 "period": "2025",
-                "value": 50345.0
+                "value": 51285.0
               },
               {
                 "period": "2025",
@@ -20571,6 +20570,26 @@
             "points": [
               {
                 "period": "2023",
+                "value": 69661.0
+              },
+              {
+                "period": "2023",
+                "value": 59181.0
+              },
+              {
+                "period": "2023",
+                "value": 66651.0
+              },
+              {
+                "period": "2023",
+                "value": 66302.0
+              },
+              {
+                "period": "2023",
+                "value": 64924.0
+              },
+              {
+                "period": "2023",
                 "value": 71533.0
               },
               {
@@ -20598,24 +20617,12 @@
                 "value": 63617.0
               },
               {
-                "period": "2023",
-                "value": 69661.0
+                "period": "2024",
+                "value": 61956.0
               },
               {
-                "period": "2023",
-                "value": 59181.0
-              },
-              {
-                "period": "2023",
-                "value": 66651.0
-              },
-              {
-                "period": "2023",
-                "value": 66302.0
-              },
-              {
-                "period": "2023",
-                "value": 64924.0
+                "period": "2024",
+                "value": 65280.0
               },
               {
                 "period": "2024",
@@ -20624,14 +20631,6 @@
               {
                 "period": "2024",
                 "value": 63803.0
-              },
-              {
-                "period": "2024",
-                "value": 61956.0
-              },
-              {
-                "period": "2024",
-                "value": 65280.0
               },
               {
                 "period": "2024",
@@ -20647,11 +20646,11 @@
               },
               {
                 "period": "2024",
-                "value": 64117.0
+                "value": 62207.0
               },
               {
                 "period": "2024",
-                "value": 62207.0
+                "value": 64117.0
               },
               {
                 "period": "2024",
@@ -20675,30 +20674,6 @@
               },
               {
                 "period": "2025",
-                "value": 56271.0
-              },
-              {
-                "period": "2025",
-                "value": 71717.0
-              },
-              {
-                "period": "2025",
-                "value": 70516.0
-              },
-              {
-                "period": "2025",
-                "value": 66746.0
-              },
-              {
-                "period": "2025",
-                "value": 59034.0
-              },
-              {
-                "period": "2025",
-                "value": 69365.0
-              },
-              {
-                "period": "2025",
                 "value": 66022.0
               },
               {
@@ -20712,11 +20687,35 @@
               {
                 "period": "2025",
                 "value": 59383.0
+              },
+              {
+                "period": "2025",
+                "value": 66746.0
+              },
+              {
+                "period": "2025",
+                "value": 59034.0
+              },
+              {
+                "period": "2025",
+                "value": 56271.0
+              },
+              {
+                "period": "2025",
+                "value": 69365.0
+              },
+              {
+                "period": "2025",
+                "value": 71717.0
+              },
+              {
+                "period": "2025",
+                "value": 70516.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 59383.0,
-            "change_pct": -15.36
+            "latest_value": 70516.0,
+            "change_pct": -1.67
           }
         ]
       },
@@ -42550,31 +42549,31 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 7089.53,
-              "change_pct": -4.27,
-              "as_of": "2026-12-10 18:09 UTC",
+              "value": 7092.97,
+              "change_pct": -2.8,
+              "as_of": "2026-12-11 19:36 UTC",
               "status": "live",
               "provider_name": "S&P 500",
               "points": [
                 {
                   "period": "0",
-                  "value": 7297.06982421875
-                },
-                {
-                  "period": "1",
                   "value": 7222.5400390625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 7257.080078125
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 7258.06982421875
                 },
                 {
+                  "period": "3",
+                  "value": 7046.56982421875
+                },
+                {
                   "period": "4",
-                  "value": 7089.52978515625
+                  "value": 7092.97021484375
                 }
               ],
               "definition": "Delayed market reference quote for S&P 500 (US).",
@@ -42589,31 +42588,31 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 23503.857,
-              "change_pct": -5.12,
-              "as_of": "2026-12-10 18:09 UTC",
+              "value": 23632.615,
+              "change_pct": -2.29,
+              "as_of": "2026-12-11 19:36 UTC",
               "status": "live",
               "provider_name": "NASDAQ Composite",
               "points": [
                 {
                   "period": "0",
-                  "value": 24186.779296875
-                },
-                {
-                  "period": "1",
                   "value": 23826.0390625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 24026.109375
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 24063.380859375
                 },
                 {
+                  "period": "3",
+                  "value": 23334.33984375
+                },
+                {
                   "period": "4",
-                  "value": 23503.857421875
+                  "value": 23632.615234375
                 }
               ],
               "definition": "Delayed market reference quote for NASDAQ Composite (US).",
@@ -42628,31 +42627,31 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 49423.77,
-              "change_pct": -3.39,
-              "as_of": "2026-12-10 18:09 UTC",
+              "value": 49183.06,
+              "change_pct": -3.11,
+              "as_of": "2026-12-11 19:36 UTC",
               "status": "live",
               "provider_name": "Dow Jones Industrial Average",
               "points": [
                 {
                   "period": "0",
-                  "value": 50760.7890625
-                },
-                {
-                  "period": "1",
                   "value": 50420.609375
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 50738.80078125
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 50735.171875
                 },
                 {
+                  "period": "3",
+                  "value": 49148.58984375
+                },
+                {
                   "period": "4",
-                  "value": 49423.76953125
+                  "value": 49183.05859375
                 }
               ],
               "definition": "Delayed market reference quote for Dow Jones Industrial Average (US).",
@@ -42667,31 +42666,31 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 2673.8118,
-              "change_pct": -3.77,
-              "as_of": "2026-12-10 17:54 UTC",
+              "value": 2655.83,
+              "change_pct": -4.22,
+              "as_of": "2026-12-11 19:21 UTC",
               "status": "live",
               "provider_name": "Russell 2000",
               "points": [
                 {
                   "period": "0",
-                  "value": 2772.909912109375
-                },
-                {
-                  "period": "1",
                   "value": 2725.260009765625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 2716.489990234375
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 2734.860107421875
                 },
                 {
+                  "period": "3",
+                  "value": 2653.030029296875
+                },
+                {
                   "period": "4",
-                  "value": 2673.811767578125
+                  "value": 2655.830322265625
                 }
               ],
               "definition": "Delayed market reference quote for Russell 2000 (US).",
@@ -42706,31 +42705,31 @@
               "exchange": "UK",
               "unit": "index pts",
               "currency": "GBP",
-              "value": 10877.32,
-              "change_pct": -0.45,
-              "as_of": "2026-12-10 16:35 UTC",
+              "value": 10790.92,
+              "change_pct": -1.69,
+              "as_of": "2026-12-11 16:35 UTC",
               "status": "live",
               "provider_name": "FTSE 100",
               "points": [
                 {
                   "period": "0",
-                  "value": 10976.2998046875
-                },
-                {
-                  "period": "1",
                   "value": 10976.900390625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 10951.7001953125
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 10978.2001953125
                 },
                 {
+                  "period": "3",
+                  "value": 10877.2998046875
+                },
+                {
                   "period": "4",
-                  "value": 10877.3203125
+                  "value": 10790.919921875
                 }
               ],
               "definition": "Delayed market reference quote for FTSE 100 (UK).",
@@ -42745,31 +42744,31 @@
               "exchange": "Germany",
               "unit": "index pts",
               "currency": "EUR",
-              "value": 25605.05,
-              "change_pct": -0.8,
-              "as_of": "2026-12-10 17:00 UTC",
+              "value": 25315.6,
+              "change_pct": -2.32,
+              "as_of": "2026-12-11 17:00 UTC",
               "status": "live",
               "provider_name": "DAX                           P",
               "points": [
                 {
                   "period": "0",
-                  "value": 25917.05078125
-                },
-                {
-                  "period": "1",
                   "value": 25799.359375
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 25758.990234375
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 25975.259765625
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 25605.05078125
+                },
+                {
+                  "period": "4",
+                  "value": 25315.599609375
                 }
               ],
               "definition": "Delayed market reference quote for DAX (Germany).",
@@ -42784,31 +42783,31 @@
               "exchange": "France",
               "unit": "index pts",
               "currency": "EUR",
-              "value": 8260.81,
-              "change_pct": -1.04,
-              "as_of": "2026-12-10 17:05 UTC",
+              "value": 8230.29,
+              "change_pct": -1.4,
+              "as_of": "2026-12-11 17:05 UTC",
               "status": "live",
               "provider_name": "CAC 40",
               "points": [
                 {
                   "period": "0",
-                  "value": 8347.400390625
-                },
-                {
-                  "period": "1",
                   "value": 8346.75
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 8310.4599609375
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 8375.7802734375
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 8260.8095703125
+                },
+                {
+                  "period": "4",
+                  "value": 8230.2900390625
                 }
               ],
               "definition": "Delayed market reference quote for CAC 40 (France).",
@@ -42823,27 +42822,27 @@
               "exchange": "Japan",
               "unit": "index pts",
               "currency": "JPY",
-              "value": 59814.04,
-              "change_pct": -0.22,
-              "as_of": "2026-12-10 06:45 UTC",
+              "value": 57564.61,
+              "change_pct": -3.45,
+              "as_of": "2026-12-11 06:45 UTC",
               "status": "live",
               "provider_name": "Nikkei 225",
               "points": [
                 {
                   "period": "0",
-                  "value": 59944.73046875
-                },
-                {
-                  "period": "1",
                   "value": 59623.359375
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 60012.328125
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 59354.98828125
+                },
+                {
+                  "period": "3",
+                  "value": 59814.0390625
                 }
               ],
               "definition": "Delayed market reference quote for Nikkei 225 (Japan).",
@@ -42858,27 +42857,27 @@
               "exchange": "Hong Kong",
               "unit": "index pts",
               "currency": "HKD",
-              "value": 22424.43,
-              "change_pct": -0.5,
-              "as_of": "2026-12-10 08:08 UTC",
+              "value": 22227.41,
+              "change_pct": -0.2,
+              "as_of": "2026-12-11 08:08 UTC",
               "status": "live",
               "provider_name": "HANG SENG INDEX",
               "points": [
                 {
                   "period": "0",
-                  "value": 22272.51953125
-                },
-                {
-                  "period": "1",
                   "value": 22351.859375
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 22552.779296875
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 22443.2890625
+                },
+                {
+                  "period": "3",
+                  "value": 22424.4296875
                 }
               ],
               "definition": "Delayed market reference quote for Hang Seng (Hong Kong).",
@@ -42893,31 +42892,27 @@
               "exchange": "India",
               "unit": "index pts",
               "currency": "INR",
-              "value": 83968.29,
-              "change_pct": 0.2,
-              "as_of": "2026-12-10 10:12 UTC",
+              "value": 84623.56,
+              "change_pct": 0.17,
+              "as_of": "2026-12-11 10:12 UTC",
               "status": "live",
               "provider_name": "S&P BSE SENSEX",
               "points": [
                 {
                   "period": "0",
-                  "value": 83796.9375
-                },
-                {
-                  "period": "1",
                   "value": 84478.1328125
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 84406.9375
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 84512.453125
                 },
                 {
-                  "period": "4",
-                  "value": 83968.2890625
+                  "period": "3",
+                  "value": 83839.7734375
                 }
               ],
               "definition": "Delayed market reference quote for BSE SENSEX (India).",
@@ -42932,30 +42927,26 @@
               "exchange": "India",
               "unit": "index pts",
               "currency": "INR",
-              "value": 25719.45,
-              "change_pct": 0.08,
-              "as_of": "2026-12-10 10:11 UTC",
+              "value": 25921.8,
+              "change_pct": 0.0,
+              "as_of": "2026-12-11 10:11 UTC",
               "status": "live",
               "provider_name": "NIFTY 50",
               "points": [
                 {
                   "period": "0",
-                  "value": 25698.900390625
-                },
-                {
-                  "period": "1",
                   "value": 25921.19921875
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 25935.349609375
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 25963.349609375
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 25719.44921875
                 }
               ],
@@ -42971,27 +42962,27 @@
               "exchange": "South Korea",
               "unit": "index pts",
               "currency": "KRW",
-              "value": 5351.09,
-              "change_pct": -3.03,
-              "as_of": "2026-12-10 11:05 UTC",
+              "value": 5064.32,
+              "change_pct": -3.38,
+              "as_of": "2026-12-11 11:05 UTC",
               "status": "live",
               "provider_name": "KOSPI Composite Index",
               "points": [
                 {
                   "period": "0",
-                  "value": 5241.5498046875
-                },
-                {
-                  "period": "1",
                   "value": 5223.93994140625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 5328.41015625
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 5260.8798828125
+                },
+                {
+                  "period": "3",
+                  "value": 5351.08984375
                 }
               ],
               "definition": "Delayed market reference quote for KOSPI (South Korea).",
@@ -43006,31 +42997,31 @@
               "exchange": "Australia",
               "unit": "index pts",
               "currency": "AUD",
-              "value": 9096.5,
-              "change_pct": -0.28,
-              "as_of": "2026-12-10 05:57 UTC",
+              "value": 8874.8,
+              "change_pct": -3.13,
+              "as_of": "2026-12-11 06:10 UTC",
               "status": "live",
               "provider_name": "S&P/ASX 200 [XJO]",
               "points": [
                 {
                   "period": "0",
-                  "value": 9161.900390625
-                },
-                {
-                  "period": "1",
                   "value": 9142.099609375
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 9135.7998046875
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 9084.400390625
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 9096.5
+                },
+                {
+                  "period": "4",
+                  "value": 8874.7998046875
                 }
               ],
               "definition": "Delayed market reference quote for S&P/ASX 200 (Australia).",
@@ -43045,31 +43036,31 @@
               "exchange": "Canada",
               "unit": "index pts",
               "currency": "CAD",
-              "value": 35030.64,
-              "change_pct": -1.24,
-              "as_of": "2026-12-10 18:09 UTC",
+              "value": 34735.21,
+              "change_pct": -2.04,
+              "as_of": "2026-12-11 19:36 UTC",
               "status": "live",
               "provider_name": "S&P/TSX Composite index",
               "points": [
                 {
                   "period": "0",
-                  "value": 35458.80078125
-                },
-                {
-                  "period": "1",
                   "value": 35298.1015625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 35425.1015625
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 35679.19921875
                 },
                 {
+                  "period": "3",
+                  "value": 34845.69921875
+                },
+                {
                   "period": "4",
-                  "value": 35030.640625
+                  "value": 34735.2109375
                 }
               ],
               "definition": "Delayed market reference quote for S&P/TSX Composite (Canada).",
@@ -43084,31 +43075,31 @@
               "exchange": "Switzerland",
               "unit": "index pts",
               "currency": "CHF",
-              "value": 14918.22,
-              "change_pct": -1.69,
-              "as_of": "2026-12-10 16:31 UTC",
+              "value": 14868.78,
+              "change_pct": -1.82,
+              "as_of": "2026-12-11 16:30 UTC",
               "status": "live",
               "provider_name": "SMI PR",
               "points": [
                 {
                   "period": "0",
-                  "value": 15175.419921875
-                },
-                {
-                  "period": "1",
                   "value": 15144.25
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 15129.490234375
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 15129.1904296875
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 14918.2197265625
+                },
+                {
+                  "period": "4",
+                  "value": 14868.7802734375
                 }
               ],
               "definition": "Delayed market reference quote for SMI (Switzerland).",
@@ -43123,31 +43114,31 @@
               "exchange": "Spain",
               "unit": "index pts",
               "currency": "EUR",
-              "value": 19242.7,
-              "change_pct": -1.15,
-              "as_of": "2026-12-10 16:35 UTC",
+              "value": 19042.4,
+              "change_pct": -2.34,
+              "as_of": "2026-12-11 16:35 UTC",
               "status": "live",
               "provider_name": "IBEX 35",
               "points": [
                 {
                   "period": "0",
-                  "value": 19466.30078125
-                },
-                {
-                  "period": "1",
                   "value": 19498.400390625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 19399.80078125
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 19467.19921875
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 19242.69921875
+                },
+                {
+                  "period": "4",
+                  "value": 19042.400390625
                 }
               ],
               "definition": "Delayed market reference quote for IBEX 35 (Spain).",
@@ -43168,9 +43159,9 @@
               "exchange": "NYMEX",
               "unit": "USD/barrel",
               "currency": "USD",
-              "value": 81.85,
-              "change_pct": 0.32,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 77.18,
+              "change_pct": -5.41,
+              "as_of": "2026-12-11 19:26 UTC",
               "status": "live",
               "provider_name": "Crude Oil Jan 27",
               "points": [
@@ -43188,7 +43179,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 81.8499984741211
+                  "value": 81.91000366210938
+                },
+                {
+                  "period": "4",
+                  "value": 77.18000030517578
                 }
               ],
               "definition": "Delayed market reference quote for WTI crude oil futures (NYMEX).",
@@ -43203,9 +43198,9 @@
               "exchange": "ICE",
               "unit": "USD/barrel",
               "currency": "USD",
-              "value": 89.77,
-              "change_pct": -0.13,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 83.1,
+              "change_pct": -7.55,
+              "as_of": "2026-12-11 19:26 UTC",
               "status": "live",
               "provider_name": "Brent Crude Oil Last Day Financ",
               "points": [
@@ -43223,7 +43218,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 89.7699966430664
+                  "value": 90.18000030517578
+                },
+                {
+                  "period": "4",
+                  "value": 83.0999984741211
                 }
               ],
               "definition": "Delayed market reference quote for Brent crude oil futures (ICE).",
@@ -43238,9 +43237,9 @@
               "exchange": "COMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 3744.7,
-              "change_pct": -1.06,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 3738.6,
+              "change_pct": -1.22,
+              "as_of": "2026-12-11 19:26 UTC",
               "status": "live",
               "provider_name": "Gold Feb 27",
               "points": [
@@ -43258,7 +43257,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 3744.699951171875
+                  "value": 3745.800048828125
+                },
+                {
+                  "period": "4",
+                  "value": 3738.60009765625
                 }
               ],
               "definition": "Delayed market reference quote for Gold futures (COMEX).",
@@ -43273,9 +43276,9 @@
               "exchange": "COMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 44.27,
-              "change_pct": -0.82,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 43.65,
+              "change_pct": -2.2,
+              "as_of": "2026-12-11 19:26 UTC",
               "status": "live",
               "provider_name": "Silver Mar 27",
               "points": [
@@ -43293,7 +43296,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 44.27000045776367
+                  "value": 43.90299987792969
+                },
+                {
+                  "period": "4",
+                  "value": 43.650001525878906
                 }
               ],
               "definition": "Delayed market reference quote for Silver futures (COMEX).",
@@ -43308,9 +43315,9 @@
               "exchange": "COMEX",
               "unit": "USD/lb",
               "currency": "USD",
-              "value": 5.5505,
-              "change_pct": 1.49,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 5.473,
+              "change_pct": 0.07,
+              "as_of": "2026-12-11 19:26 UTC",
               "status": "live",
               "provider_name": "Copper Mar 27",
               "points": [
@@ -43328,7 +43335,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 5.55049991607666
+                  "value": 5.474999904632568
+                },
+                {
+                  "period": "4",
+                  "value": 5.4730000495910645
                 }
               ],
               "definition": "Delayed market reference quote for Copper futures (COMEX).",
@@ -43343,9 +43354,9 @@
               "exchange": "NYMEX",
               "unit": "USD/mmbtu",
               "currency": "USD",
-              "value": 3.976,
-              "change_pct": 14.35,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 3.971,
+              "change_pct": 14.21,
+              "as_of": "2026-12-11 19:26 UTC",
               "status": "live",
               "provider_name": "Natural Gas Jan 27",
               "points": [
@@ -43363,7 +43374,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 3.9760000705718994
+                  "value": 3.9739999771118164
+                },
+                {
+                  "period": "4",
+                  "value": 3.9709999561309814
                 }
               ],
               "definition": "Delayed market reference quote for Natural gas futures (NYMEX).",
@@ -43378,9 +43393,9 @@
               "exchange": "CBOT",
               "unit": "US cents/bushel",
               "currency": "USX",
-              "value": 449.25,
-              "change_pct": 1.35,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 444.75,
+              "change_pct": 0.34,
+              "as_of": "2026-12-11 19:18 UTC",
               "status": "live",
               "provider_name": "Corn Futures,Mar-2027",
               "points": [
@@ -43398,7 +43413,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 449.25
+                  "value": 431.75
+                },
+                {
+                  "period": "4",
+                  "value": 444.75
                 }
               ],
               "definition": "Delayed market reference quote for Corn futures (CBOT).",
@@ -43413,9 +43432,9 @@
               "exchange": "CBOT",
               "unit": "US cents/bushel",
               "currency": "USX",
-              "value": 1276.5,
-              "change_pct": 1.73,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 1264.75,
+              "change_pct": 0.8,
+              "as_of": "2026-12-11 19:18 UTC",
               "status": "live",
               "provider_name": "Soybean Futures,Jan-2027",
               "points": [
@@ -43433,7 +43452,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 1276.5
+                  "value": 1272.0
+                },
+                {
+                  "period": "4",
+                  "value": 1264.75
                 }
               ],
               "definition": "Delayed market reference quote for Soybean futures (CBOT).",
@@ -43448,9 +43471,9 @@
               "exchange": "CBOT",
               "unit": "US cents/bushel",
               "currency": "USX",
-              "value": 568.5,
-              "change_pct": 2.85,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 560.0,
+              "change_pct": 1.31,
+              "as_of": "2026-12-11 19:18 UTC",
               "status": "live",
               "provider_name": "Chicago SRW Wheat Futures,Mar-2",
               "points": [
@@ -43468,7 +43491,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 568.5
+                  "value": 541.0
+                },
+                {
+                  "period": "4",
+                  "value": 560.0
                 }
               ],
               "definition": "Delayed market reference quote for Wheat futures (CBOT).",
@@ -43483,9 +43510,9 @@
               "exchange": "ICE",
               "unit": "US cents/lb",
               "currency": "USX",
-              "value": 276.35,
-              "change_pct": 1.19,
-              "as_of": "2026-12-10 17:49 UTC",
+              "value": 269.5,
+              "change_pct": -1.32,
+              "as_of": "2026-12-11 18:29 UTC",
               "status": "live",
               "provider_name": "Coffee Dec 26",
               "points": [
@@ -43503,7 +43530,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 276.3500061035156
+                  "value": 279.54998779296875
+                },
+                {
+                  "period": "4",
+                  "value": 269.5
                 }
               ],
               "definition": "Delayed market reference quote for Coffee futures (ICE).",
@@ -43518,9 +43549,9 @@
               "exchange": "ICE",
               "unit": "US cents/lb",
               "currency": "USX",
-              "value": 17.47,
-              "change_pct": -0.85,
-              "as_of": "2026-12-10 17:49 UTC",
+              "value": 17.53,
+              "change_pct": -0.51,
+              "as_of": "2026-12-11 17:59 UTC",
               "status": "live",
               "provider_name": "Sugar #11 Mar 27",
               "points": [
@@ -43538,7 +43569,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 17.469999313354492
+                  "value": 17.450000762939453
+                },
+                {
+                  "period": "4",
+                  "value": 17.530000686645508
                 }
               ],
               "definition": "Delayed market reference quote for Sugar futures (ICE).",
@@ -43553,9 +43588,9 @@
               "exchange": "NYMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 1304.1,
-              "change_pct": -3.04,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 1285.9,
+              "change_pct": -4.39,
+              "as_of": "2026-12-11 19:25 UTC",
               "status": "live",
               "provider_name": "Platinum Jan 27",
               "points": [
@@ -43573,7 +43608,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 1304.0999755859375
+                  "value": 1303.199951171875
+                },
+                {
+                  "period": "4",
+                  "value": 1285.9000244140625
                 }
               ],
               "definition": "Delayed market reference quote for Platinum futures (NYMEX).",
@@ -43588,9 +43627,9 @@
               "exchange": "NYMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 910.5,
-              "change_pct": -3.2,
-              "as_of": "2026-12-10 17:59 UTC",
+              "value": 910.0,
+              "change_pct": -3.25,
+              "as_of": "2026-12-11 19:25 UTC",
               "status": "live",
               "provider_name": "Palladium Mar 27",
               "points": [
@@ -43608,7 +43647,11 @@
                 },
                 {
                   "period": "3",
-                  "value": 910.5
+                  "value": 900.7000122070312
+                },
+                {
+                  "period": "4",
+                  "value": 910.0
                 }
               ],
               "definition": "Delayed market reference quote for Palladium futures (NYMEX).",
@@ -43629,31 +43672,31 @@
               "exchange": "FX",
               "unit": "USD per EUR",
               "currency": "USD",
-              "value": 1.0792,
-              "change_pct": -0.19,
-              "as_of": "2026-12-10 18:09 UTC",
+              "value": 1.0786,
+              "change_pct": -0.33,
+              "as_of": "2026-12-11 19:36 UTC",
               "status": "live",
               "provider_name": "EUR/USD",
               "points": [
                 {
                   "period": "0",
-                  "value": 1.0813149213790894
-                },
-                {
-                  "period": "1",
                   "value": 1.0821573734283447
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 1.0871455669403076
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 1.0866022109985352
                 },
                 {
+                  "period": "3",
+                  "value": 1.0892059803009033
+                },
+                {
                   "period": "4",
-                  "value": 1.079214334487915
+                  "value": 1.0786322355270386
                 }
               ],
               "definition": "Delayed market reference quote for EUR / USD (FX).",
@@ -43668,31 +43711,31 @@
               "exchange": "FX",
               "unit": "INR per USD",
               "currency": "INR",
-              "value": 92.657,
-              "change_pct": 0.44,
-              "as_of": "2026-12-10 15:59 UTC",
+              "value": 92.318,
+              "change_pct": -0.7,
+              "as_of": "2026-12-11 18:57 UTC",
               "status": "live",
               "provider_name": "USD/INR",
               "points": [
                 {
                   "period": "0",
-                  "value": 92.25
-                },
-                {
-                  "period": "1",
                   "value": 92.9729995727539
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 92.72730255126953
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 92.54229736328125
                 },
                 {
+                  "period": "3",
+                  "value": 92.49759674072266
+                },
+                {
                   "period": "4",
-                  "value": 92.65699768066406
+                  "value": 92.31800079345703
                 }
               ],
               "definition": "Delayed market reference quote for USD / INR (FX).",
@@ -43707,31 +43750,31 @@
               "exchange": "FX",
               "unit": "JPY per USD",
               "currency": "JPY",
-              "value": 161.573,
-              "change_pct": 0.4,
-              "as_of": "2026-12-10 18:09 UTC",
+              "value": 161.373,
+              "change_pct": 0.39,
+              "as_of": "2026-12-11 19:36 UTC",
               "status": "live",
               "provider_name": "USD/JPY",
               "points": [
                 {
                   "period": "0",
-                  "value": 160.93499755859375
-                },
-                {
-                  "period": "1",
                   "value": 160.74000549316406
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 160.33200073242188
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 160.73399353027344
                 },
                 {
+                  "period": "3",
+                  "value": 161.093994140625
+                },
+                {
                   "period": "4",
-                  "value": 161.572998046875
+                  "value": 161.3730010986328
                 }
               ],
               "definition": "Delayed market reference quote for USD / JPY (FX).",
@@ -43746,31 +43789,31 @@
               "exchange": "FX",
               "unit": "USD per GBP",
               "currency": "USD",
-              "value": 1.2933,
-              "change_pct": -0.25,
-              "as_of": "2026-12-10 18:09 UTC",
+              "value": 1.2915,
+              "change_pct": -0.54,
+              "as_of": "2026-12-11 19:36 UTC",
               "status": "live",
               "provider_name": "GBP/USD",
               "points": [
                 {
                   "period": "0",
-                  "value": 1.2965795993804932
-                },
-                {
-                  "period": "1",
                   "value": 1.298515796661377
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 1.2998322248458862
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 1.301642656326294
                 },
                 {
+                  "period": "3",
+                  "value": 1.3050400018692017
+                },
+                {
                   "period": "4",
-                  "value": 1.2932929992675781
+                  "value": 1.2914557456970215
                 }
               ],
               "definition": "Delayed market reference quote for GBP / USD (FX).",
@@ -43785,31 +43828,31 @@
               "exchange": "FX",
               "unit": "CNY per USD",
               "currency": "CNY",
-              "value": 6.667,
-              "change_pct": 0.11,
-              "as_of": "2026-12-10 18:08 UTC",
+              "value": 6.6803,
+              "change_pct": 0.15,
+              "as_of": "2026-12-11 18:57 UTC",
               "status": "live",
               "provider_name": "USD/CNY",
               "points": [
                 {
                   "period": "0",
-                  "value": 6.659999847412109
-                },
-                {
-                  "period": "1",
                   "value": 6.670100212097168
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 6.666100025177002
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 6.674300193786621
                 },
                 {
+                  "period": "3",
+                  "value": 6.673900127410889
+                },
+                {
                   "period": "4",
-                  "value": 6.666999816894531
+                  "value": 6.680300235748291
                 }
               ],
               "definition": "Delayed market reference quote for USD / CNY (FX).",
@@ -44151,7 +44194,7 @@
     }
   },
   "discovery": {
-    "scanned_at": "2026-12-10T18:09:52Z",
+    "scanned_at": "2026-12-11T19:36:20Z",
     "scope": "Curated scan: official portal metadata plus live series actually fetched in this run.",
     "key_mode": "public sample key (rate-limited)",
     "portals": [
