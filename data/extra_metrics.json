@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:36:20Z",
+  "generated_at": "2026-12-12T18:01:40Z",
   "methodology": "Public official APIs first. Derived values are computed from the series listed in this file; Yahoo Finance market snapshots are secondary, delayed references.",
   "series": [
     {
@@ -3740,7 +3740,7 @@
     }
   ],
   "global": {
-    "generated_at": "2026-12-11T19:36:20Z",
+    "generated_at": "2026-12-12T18:01:40Z",
     "methodology": "Official-first curated feeds. ECB, BIS, IMF, WTO and World Bank values are published by those institutions. Yahoo Finance quotes are secondary, delayed market references clearly labelled as such. Derived KPIs are calculated here.",
     "sections": [
       {
@@ -19765,31 +19765,7 @@
             "points": [
               {
                 "period": "2023",
-                "value": 120879.0
-              },
-              {
-                "period": "2023",
-                "value": 129136.0
-              },
-              {
-                "period": "2023",
-                "value": 122843.0
-              },
-              {
-                "period": "2023",
-                "value": 115432.0
-              },
-              {
-                "period": "2023",
-                "value": 122525.0
-              },
-              {
-                "period": "2023",
                 "value": 127185.0
-              },
-              {
-                "period": "2023",
-                "value": 128303.0
               },
               {
                 "period": "2023",
@@ -19805,11 +19781,51 @@
               },
               {
                 "period": "2023",
+                "value": 119207.0
+              },
+              {
+                "period": "2023",
+                "value": 129136.0
+              },
+              {
+                "period": "2023",
+                "value": 122843.0
+              },
+              {
+                "period": "2023",
+                "value": 115432.0
+              },
+              {
+                "period": "2023",
                 "value": 107979.0
               },
               {
                 "period": "2023",
-                "value": 119207.0
+                "value": 120879.0
+              },
+              {
+                "period": "2023",
+                "value": 128303.0
+              },
+              {
+                "period": "2023",
+                "value": 122525.0
+              },
+              {
+                "period": "2024",
+                "value": 102427.0
+              },
+              {
+                "period": "2024",
+                "value": 112902.0
+              },
+              {
+                "period": "2024",
+                "value": 125105.0
+              },
+              {
+                "period": "2024",
+                "value": 120172.0
               },
               {
                 "period": "2024",
@@ -19829,11 +19845,7 @@
               },
               {
                 "period": "2024",
-                "value": 120172.0
-              },
-              {
-                "period": "2024",
-                "value": 130215.0
+                "value": 123270.0
               },
               {
                 "period": "2024",
@@ -19841,39 +19853,15 @@
               },
               {
                 "period": "2024",
-                "value": 102427.0
-              },
-              {
-                "period": "2024",
-                "value": 112902.0
-              },
-              {
-                "period": "2024",
-                "value": 123270.0
-              },
-              {
-                "period": "2024",
                 "value": 115379.0
               },
               {
                 "period": "2024",
-                "value": 125105.0
+                "value": 130215.0
               },
               {
                 "period": "2025",
-                "value": 129200.0
-              },
-              {
-                "period": "2025",
-                "value": 118981.0
-              },
-              {
-                "period": "2025",
-                "value": 134560.0
-              },
-              {
-                "period": "2025",
-                "value": 122691.0
+                "value": 126874.0
               },
               {
                 "period": "2025",
@@ -19885,10 +19873,6 @@
               },
               {
                 "period": "2025",
-                "value": 115630.0
-              },
-              {
-                "period": "2025",
                 "value": 140412.0
               },
               {
@@ -19897,11 +19881,27 @@
               },
               {
                 "period": "2025",
-                "value": 116258.0
+                "value": 129200.0
               },
               {
                 "period": "2025",
-                "value": 126874.0
+                "value": 118981.0
+              },
+              {
+                "period": "2025",
+                "value": 115630.0
+              },
+              {
+                "period": "2025",
+                "value": 134560.0
+              },
+              {
+                "period": "2025",
+                "value": 122691.0
+              },
+              {
+                "period": "2025",
+                "value": 116258.0
               },
               {
                 "period": "2025",
@@ -19910,7 +19910,7 @@
             ],
             "latest_period": "2025",
             "latest_value": 137031.0,
-            "change_pct": 8.01
+            "change_pct": 17.87
           },
           {
             "key": "wto-its_mtv_mm-392",
@@ -20248,22 +20248,6 @@
             "points": [
               {
                 "period": "2023",
-                "value": 63682.0
-              },
-              {
-                "period": "2023",
-                "value": 69758.0
-              },
-              {
-                "period": "2023",
-                "value": 68489.0
-              },
-              {
-                "period": "2023",
-                "value": 60252.0
-              },
-              {
-                "period": "2023",
                 "value": 66770.0
               },
               {
@@ -20280,11 +20264,23 @@
               },
               {
                 "period": "2023",
+                "value": 69560.0
+              },
+              {
+                "period": "2023",
+                "value": 60252.0
+              },
+              {
+                "period": "2023",
                 "value": 66478.0
               },
               {
                 "period": "2023",
-                "value": 69560.0
+                "value": 69758.0
+              },
+              {
+                "period": "2023",
+                "value": 68489.0
               },
               {
                 "period": "2023",
@@ -20295,12 +20291,8 @@
                 "value": 61699.0
               },
               {
-                "period": "2024",
-                "value": 66385.0
-              },
-              {
-                "period": "2024",
-                "value": 64564.0
+                "period": "2023",
+                "value": 63682.0
               },
               {
                 "period": "2024",
@@ -20340,15 +20332,15 @@
               },
               {
                 "period": "2024",
+                "value": 64564.0
+              },
+              {
+                "period": "2024",
                 "value": 66673.0
               },
               {
-                "period": "2025",
-                "value": 70325.0
-              },
-              {
-                "period": "2025",
-                "value": 77926.0
+                "period": "2024",
+                "value": 66385.0
               },
               {
                 "period": "2025",
@@ -20356,27 +20348,7 @@
               },
               {
                 "period": "2025",
-                "value": 76669.0
-              },
-              {
-                "period": "2025",
-                "value": 85389.0
-              },
-              {
-                "period": "2025",
-                "value": 84629.0
-              },
-              {
-                "period": "2025",
-                "value": 84495.0
-              },
-              {
-                "period": "2025",
-                "value": 83547.0
-              },
-              {
-                "period": "2025",
-                "value": 94706.0
+                "value": 78145.0
               },
               {
                 "period": "2025",
@@ -20388,12 +20360,40 @@
               },
               {
                 "period": "2025",
-                "value": 78145.0
+                "value": 76669.0
+              },
+              {
+                "period": "2025",
+                "value": 84495.0
+              },
+              {
+                "period": "2025",
+                "value": 85389.0
+              },
+              {
+                "period": "2025",
+                "value": 84629.0
+              },
+              {
+                "period": "2025",
+                "value": 70325.0
+              },
+              {
+                "period": "2025",
+                "value": 77926.0
+              },
+              {
+                "period": "2025",
+                "value": 83547.0
+              },
+              {
+                "period": "2025",
+                "value": 94706.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 78145.0,
-            "change_pct": 10.67
+            "latest_value": 94706.0,
+            "change_pct": 13.36
           },
           {
             "key": "wto-its_mtv_mm-410",
@@ -20409,15 +20409,15 @@
             "points": [
               {
                 "period": "2023",
+                "value": 55370.0
+              },
+              {
+                "period": "2023",
+                "value": 59636.0
+              },
+              {
+                "period": "2023",
                 "value": 59037.0
-              },
-              {
-                "period": "2023",
-                "value": 51010.0
-              },
-              {
-                "period": "2023",
-                "value": 50973.0
               },
               {
                 "period": "2023",
@@ -20429,15 +20429,11 @@
               },
               {
                 "period": "2023",
-                "value": 54251.0
-              },
-              {
-                "period": "2023",
                 "value": 51940.0
               },
               {
                 "period": "2023",
-                "value": 53441.0
+                "value": 54251.0
               },
               {
                 "period": "2023",
@@ -20445,31 +20441,19 @@
               },
               {
                 "period": "2023",
-                "value": 55370.0
+                "value": 51010.0
               },
               {
                 "period": "2023",
-                "value": 59636.0
+                "value": 50973.0
               },
               {
                 "period": "2023",
                 "value": 51998.0
               },
               {
-                "period": "2024",
-                "value": 53839.0
-              },
-              {
-                "period": "2024",
-                "value": 53133.0
-              },
-              {
-                "period": "2024",
-                "value": 54821.0
-              },
-              {
-                "period": "2024",
-                "value": 52113.0
+                "period": "2023",
+                "value": 53441.0
               },
               {
                 "period": "2024",
@@ -20478,6 +20462,10 @@
               {
                 "period": "2024",
                 "value": 54475.0
+              },
+              {
+                "period": "2024",
+                "value": 52113.0
               },
               {
                 "period": "2024",
@@ -20497,47 +20485,31 @@
               },
               {
                 "period": "2024",
+                "value": 49090.0
+              },
+              {
+                "period": "2024",
+                "value": 53839.0
+              },
+              {
+                "period": "2024",
+                "value": 54821.0
+              },
+              {
+                "period": "2024",
                 "value": 54055.0
               },
               {
                 "period": "2024",
-                "value": 49090.0
-              },
-              {
-                "period": "2025",
-                "value": 51172.0
-              },
-              {
-                "period": "2025",
-                "value": 53233.0
-              },
-              {
-                "period": "2025",
-                "value": 50345.0
-              },
-              {
-                "period": "2025",
-                "value": 51285.0
-              },
-              {
-                "period": "2025",
-                "value": 57368.0
-              },
-              {
-                "period": "2025",
-                "value": 54210.0
-              },
-              {
-                "period": "2025",
-                "value": 48329.0
-              },
-              {
-                "period": "2025",
-                "value": 53341.0
+                "value": 53133.0
               },
               {
                 "period": "2025",
                 "value": 50826.0
+              },
+              {
+                "period": "2025",
+                "value": 57368.0
               },
               {
                 "period": "2025",
@@ -20550,11 +20522,39 @@
               {
                 "period": "2025",
                 "value": 53511.0
+              },
+              {
+                "period": "2025",
+                "value": 54210.0
+              },
+              {
+                "period": "2025",
+                "value": 51285.0
+              },
+              {
+                "period": "2025",
+                "value": 50345.0
+              },
+              {
+                "period": "2025",
+                "value": 48329.0
+              },
+              {
+                "period": "2025",
+                "value": 53341.0
+              },
+              {
+                "period": "2025",
+                "value": 51172.0
+              },
+              {
+                "period": "2025",
+                "value": 53233.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 53511.0,
-            "change_pct": -5.16
+            "latest_value": 53233.0,
+            "change_pct": 4.03
           },
           {
             "key": "wto-its_mtv_mm-250",
@@ -20568,26 +20568,6 @@
             "source_url": "https://timeseries.wto.org/",
             "status": "live",
             "points": [
-              {
-                "period": "2023",
-                "value": 69661.0
-              },
-              {
-                "period": "2023",
-                "value": 59181.0
-              },
-              {
-                "period": "2023",
-                "value": 66651.0
-              },
-              {
-                "period": "2023",
-                "value": 66302.0
-              },
-              {
-                "period": "2023",
-                "value": 64924.0
-              },
               {
                 "period": "2023",
                 "value": 71533.0
@@ -20617,12 +20597,24 @@
                 "value": 63617.0
               },
               {
-                "period": "2024",
-                "value": 61956.0
+                "period": "2023",
+                "value": 66651.0
               },
               {
-                "period": "2024",
-                "value": 65280.0
+                "period": "2023",
+                "value": 69661.0
+              },
+              {
+                "period": "2023",
+                "value": 59181.0
+              },
+              {
+                "period": "2023",
+                "value": 66302.0
+              },
+              {
+                "period": "2023",
+                "value": 64924.0
               },
               {
                 "period": "2024",
@@ -20646,11 +20638,19 @@
               },
               {
                 "period": "2024",
-                "value": 62207.0
+                "value": 61956.0
+              },
+              {
+                "period": "2024",
+                "value": 65280.0
               },
               {
                 "period": "2024",
                 "value": 64117.0
+              },
+              {
+                "period": "2024",
+                "value": 62207.0
               },
               {
                 "period": "2024",
@@ -20666,11 +20666,35 @@
               },
               {
                 "period": "2025",
+                "value": 71717.0
+              },
+              {
+                "period": "2025",
+                "value": 70516.0
+              },
+              {
+                "period": "2025",
+                "value": 56271.0
+              },
+              {
+                "period": "2025",
                 "value": 66973.0
               },
               {
                 "period": "2025",
                 "value": 67843.0
+              },
+              {
+                "period": "2025",
+                "value": 59034.0
+              },
+              {
+                "period": "2025",
+                "value": 66746.0
+              },
+              {
+                "period": "2025",
+                "value": 69365.0
               },
               {
                 "period": "2025",
@@ -20687,35 +20711,11 @@
               {
                 "period": "2025",
                 "value": 59383.0
-              },
-              {
-                "period": "2025",
-                "value": 66746.0
-              },
-              {
-                "period": "2025",
-                "value": 59034.0
-              },
-              {
-                "period": "2025",
-                "value": 56271.0
-              },
-              {
-                "period": "2025",
-                "value": 69365.0
-              },
-              {
-                "period": "2025",
-                "value": 71717.0
-              },
-              {
-                "period": "2025",
-                "value": 70516.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 70516.0,
-            "change_pct": -1.67
+            "latest_value": 59383.0,
+            "change_pct": -15.36
           }
         ]
       },
@@ -42549,9 +42549,9 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 7092.97,
-              "change_pct": -2.8,
-              "as_of": "2026-12-11 19:36 UTC",
+              "value": 7066.17,
+              "change_pct": -3.16,
+              "as_of": "2026-12-11 21:39 UTC",
               "status": "live",
               "provider_name": "S&P 500",
               "points": [
@@ -42573,7 +42573,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 7092.97021484375
+                  "value": 7066.169921875
                 }
               ],
               "definition": "Delayed market reference quote for S&P 500 (US).",
@@ -42588,9 +42588,9 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 23632.615,
-              "change_pct": -2.29,
-              "as_of": "2026-12-11 19:36 UTC",
+              "value": 23587.96,
+              "change_pct": -2.48,
+              "as_of": "2026-12-11 22:15 UTC",
               "status": "live",
               "provider_name": "NASDAQ Composite",
               "points": [
@@ -42612,7 +42612,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 23632.615234375
+                  "value": 23587.9609375
                 }
               ],
               "definition": "Delayed market reference quote for NASDAQ Composite (US).",
@@ -42627,9 +42627,9 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 49183.06,
-              "change_pct": -3.11,
-              "as_of": "2026-12-11 19:36 UTC",
+              "value": 48993.88,
+              "change_pct": -3.48,
+              "as_of": "2026-12-11 21:40 UTC",
               "status": "live",
               "provider_name": "Dow Jones Industrial Average",
               "points": [
@@ -42651,7 +42651,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 49183.05859375
+                  "value": 48993.87890625
                 }
               ],
               "definition": "Delayed market reference quote for Dow Jones Industrial Average (US).",
@@ -42666,9 +42666,9 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 2655.83,
-              "change_pct": -4.22,
-              "as_of": "2026-12-11 19:21 UTC",
+              "value": 2646.159,
+              "change_pct": -4.57,
+              "as_of": "2026-12-11 21:30 UTC",
               "status": "live",
               "provider_name": "Russell 2000",
               "points": [
@@ -42690,7 +42690,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 2655.830322265625
+                  "value": 2646.159912109375
                 }
               ],
               "definition": "Delayed market reference quote for Russell 2000 (US).",
@@ -42729,7 +42729,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 10790.919921875
+                  "value": 10790.900390625
                 }
               ],
               "definition": "Delayed market reference quote for FTSE 100 (UK).",
@@ -42843,6 +42843,10 @@
                 {
                   "period": "3",
                   "value": 59814.0390625
+                },
+                {
+                  "period": "4",
+                  "value": 57564.609375
                 }
               ],
               "definition": "Delayed market reference quote for Nikkei 225 (Japan).",
@@ -42878,6 +42882,10 @@
                 {
                   "period": "3",
                   "value": 22424.4296875
+                },
+                {
+                  "period": "4",
+                  "value": 22227.41015625
                 }
               ],
               "definition": "Delayed market reference quote for Hang Seng (Hong Kong).",
@@ -42892,8 +42900,8 @@
               "exchange": "India",
               "unit": "index pts",
               "currency": "INR",
-              "value": 84623.56,
-              "change_pct": 0.17,
+              "value": 84605.19,
+              "change_pct": 0.15,
               "as_of": "2026-12-11 10:12 UTC",
               "status": "live",
               "provider_name": "S&P BSE SENSEX",
@@ -42913,6 +42921,10 @@
                 {
                   "period": "3",
                   "value": 83839.7734375
+                },
+                {
+                  "period": "4",
+                  "value": 84605.1875
                 }
               ],
               "definition": "Delayed market reference quote for BSE SENSEX (India).",
@@ -42948,6 +42960,10 @@
                 {
                   "period": "3",
                   "value": 25719.44921875
+                },
+                {
+                  "period": "4",
+                  "value": 25921.80078125
                 }
               ],
               "definition": "Delayed market reference quote for NIFTY 50 (India).",
@@ -42983,6 +42999,10 @@
                 {
                   "period": "3",
                   "value": 5351.08984375
+                },
+                {
+                  "period": "4",
+                  "value": 5064.31982421875
                 }
               ],
               "definition": "Delayed market reference quote for KOSPI (South Korea).",
@@ -43022,6 +43042,10 @@
                 {
                   "period": "4",
                   "value": 8874.7998046875
+                },
+                {
+                  "period": "5",
+                  "value": 8874.7998046875
                 }
               ],
               "definition": "Delayed market reference quote for S&P/ASX 200 (Australia).",
@@ -43036,9 +43060,9 @@
               "exchange": "Canada",
               "unit": "index pts",
               "currency": "CAD",
-              "value": 34735.21,
-              "change_pct": -2.04,
-              "as_of": "2026-12-11 19:36 UTC",
+              "value": 34711.97,
+              "change_pct": -2.11,
+              "as_of": "2026-12-11 21:20 UTC",
               "status": "live",
               "provider_name": "S&P/TSX Composite index",
               "points": [
@@ -43060,7 +43084,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 34735.2109375
+                  "value": 34712.0
                 }
               ],
               "definition": "Delayed market reference quote for S&P/TSX Composite (Canada).",
@@ -43159,9 +43183,9 @@
               "exchange": "NYMEX",
               "unit": "USD/barrel",
               "currency": "USD",
-              "value": 77.18,
-              "change_pct": -5.41,
-              "as_of": "2026-12-11 19:26 UTC",
+              "value": 77.2,
+              "change_pct": -5.38,
+              "as_of": "2026-12-11 21:59 UTC",
               "status": "live",
               "provider_name": "Crude Oil Jan 27",
               "points": [
@@ -43183,7 +43207,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 77.18000030517578
+                  "value": 77.19999694824219
                 }
               ],
               "definition": "Delayed market reference quote for WTI crude oil futures (NYMEX).",
@@ -43198,9 +43222,9 @@
               "exchange": "ICE",
               "unit": "USD/barrel",
               "currency": "USD",
-              "value": 83.1,
-              "change_pct": -7.55,
-              "as_of": "2026-12-11 19:26 UTC",
+              "value": 83.04,
+              "change_pct": -7.62,
+              "as_of": "2026-12-11 21:59 UTC",
               "status": "live",
               "provider_name": "Brent Crude Oil Last Day Financ",
               "points": [
@@ -43222,7 +43246,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 83.0999984741211
+                  "value": 84.7699966430664
                 }
               ],
               "definition": "Delayed market reference quote for Brent crude oil futures (ICE).",
@@ -43237,9 +43261,9 @@
               "exchange": "COMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 3738.6,
-              "change_pct": -1.22,
-              "as_of": "2026-12-11 19:26 UTC",
+              "value": 3743.7,
+              "change_pct": -1.09,
+              "as_of": "2026-12-11 21:59 UTC",
               "status": "live",
               "provider_name": "Gold Feb 27",
               "points": [
@@ -43261,7 +43285,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 3738.60009765625
+                  "value": 3743.699951171875
                 }
               ],
               "definition": "Delayed market reference quote for Gold futures (COMEX).",
@@ -43276,9 +43300,9 @@
               "exchange": "COMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 43.65,
-              "change_pct": -2.2,
-              "as_of": "2026-12-11 19:26 UTC",
+              "value": 43.682,
+              "change_pct": -2.13,
+              "as_of": "2026-12-11 21:59 UTC",
               "status": "live",
               "provider_name": "Silver Mar 27",
               "points": [
@@ -43300,7 +43324,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 43.650001525878906
+                  "value": 43.29199981689453
                 }
               ],
               "definition": "Delayed market reference quote for Silver futures (COMEX).",
@@ -43315,9 +43339,9 @@
               "exchange": "COMEX",
               "unit": "USD/lb",
               "currency": "USD",
-              "value": 5.473,
-              "change_pct": 0.07,
-              "as_of": "2026-12-11 19:26 UTC",
+              "value": 5.464,
+              "change_pct": -0.09,
+              "as_of": "2026-12-11 21:59 UTC",
               "status": "live",
               "provider_name": "Copper Mar 27",
               "points": [
@@ -43339,7 +43363,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 5.4730000495910645
+                  "value": 5.388999938964844
                 }
               ],
               "definition": "Delayed market reference quote for Copper futures (COMEX).",
@@ -43356,7 +43380,7 @@
               "currency": "USD",
               "value": 3.971,
               "change_pct": 14.21,
-              "as_of": "2026-12-11 19:26 UTC",
+              "as_of": "2026-12-11 21:59 UTC",
               "status": "live",
               "provider_name": "Natural Gas Jan 27",
               "points": [
@@ -43393,9 +43417,9 @@
               "exchange": "CBOT",
               "unit": "US cents/bushel",
               "currency": "USX",
-              "value": 444.75,
-              "change_pct": 0.34,
-              "as_of": "2026-12-11 19:18 UTC",
+              "value": 444.0,
+              "change_pct": 0.17,
+              "as_of": "2026-12-11 19:19 UTC",
               "status": "live",
               "provider_name": "Corn Futures,Mar-2027",
               "points": [
@@ -43417,7 +43441,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 444.75
+                  "value": 427.25
                 }
               ],
               "definition": "Delayed market reference quote for Corn futures (CBOT).",
@@ -43432,9 +43456,9 @@
               "exchange": "CBOT",
               "unit": "US cents/bushel",
               "currency": "USX",
-              "value": 1264.75,
-              "change_pct": 0.8,
-              "as_of": "2026-12-11 19:18 UTC",
+              "value": 1264.25,
+              "change_pct": 0.76,
+              "as_of": "2026-12-11 19:19 UTC",
               "status": "live",
               "provider_name": "Soybean Futures,Jan-2027",
               "points": [
@@ -43456,7 +43480,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 1264.75
+                  "value": 1264.25
                 }
               ],
               "definition": "Delayed market reference quote for Soybean futures (CBOT).",
@@ -43471,9 +43495,9 @@
               "exchange": "CBOT",
               "unit": "US cents/bushel",
               "currency": "USX",
-              "value": 560.0,
-              "change_pct": 1.31,
-              "as_of": "2026-12-11 19:18 UTC",
+              "value": 560.25,
+              "change_pct": 1.36,
+              "as_of": "2026-12-11 19:19 UTC",
               "status": "live",
               "provider_name": "Chicago SRW Wheat Futures,Mar-2",
               "points": [
@@ -43495,7 +43519,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 560.0
+                  "value": 534.75
                 }
               ],
               "definition": "Delayed market reference quote for Wheat futures (CBOT).",
@@ -43510,11 +43534,11 @@
               "exchange": "ICE",
               "unit": "US cents/lb",
               "currency": "USX",
-              "value": 269.5,
-              "change_pct": -1.32,
-              "as_of": "2026-12-11 18:29 UTC",
+              "value": 279.2,
+              "change_pct": 2.23,
+              "as_of": "2026-12-09 10:44 UTC",
               "status": "live",
-              "provider_name": "Coffee Dec 26",
+              "provider_name": "Coffee Mar 27",
               "points": [
                 {
                   "period": "0",
@@ -43534,7 +43558,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 269.5
+                  "value": 277.20001220703125
                 }
               ],
               "definition": "Delayed market reference quote for Coffee futures (ICE).",
@@ -43573,7 +43597,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 17.530000686645508
+                  "value": 17.56999969482422
                 }
               ],
               "definition": "Delayed market reference quote for Sugar futures (ICE).",
@@ -43588,9 +43612,9 @@
               "exchange": "NYMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 1285.9,
-              "change_pct": -4.39,
-              "as_of": "2026-12-11 19:25 UTC",
+              "value": 1287.7,
+              "change_pct": -4.26,
+              "as_of": "2026-12-11 21:59 UTC",
               "status": "live",
               "provider_name": "Platinum Jan 27",
               "points": [
@@ -43612,7 +43636,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 1285.9000244140625
+                  "value": 1288.199951171875
                 }
               ],
               "definition": "Delayed market reference quote for Platinum futures (NYMEX).",
@@ -43627,9 +43651,9 @@
               "exchange": "NYMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 910.0,
-              "change_pct": -3.25,
-              "as_of": "2026-12-11 19:25 UTC",
+              "value": 909.4,
+              "change_pct": -3.32,
+              "as_of": "2026-12-11 21:59 UTC",
               "status": "live",
               "provider_name": "Palladium Mar 27",
               "points": [
@@ -43651,7 +43675,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 910.0
+                  "value": 898.7999877929688
                 }
               ],
               "definition": "Delayed market reference quote for Palladium futures (NYMEX).",
@@ -43672,9 +43696,9 @@
               "exchange": "FX",
               "unit": "USD per EUR",
               "currency": "USD",
-              "value": 1.0786,
-              "change_pct": -0.33,
-              "as_of": "2026-12-11 19:36 UTC",
+              "value": 1.0791,
+              "change_pct": -0.29,
+              "as_of": "2026-12-11 22:29 UTC",
               "status": "live",
               "provider_name": "EUR/USD",
               "points": [
@@ -43696,7 +43720,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 1.0786322355270386
+                  "value": 1.0761945247650146
                 }
               ],
               "definition": "Delayed market reference quote for EUR / USD (FX).",
@@ -43711,9 +43735,9 @@
               "exchange": "FX",
               "unit": "INR per USD",
               "currency": "INR",
-              "value": 92.318,
-              "change_pct": -0.7,
-              "as_of": "2026-12-11 18:57 UTC",
+              "value": 92.42,
+              "change_pct": -0.59,
+              "as_of": "2026-12-12 03:30 UTC",
               "status": "live",
               "provider_name": "USD/INR",
               "points": [
@@ -43735,7 +43759,11 @@
                 },
                 {
                   "period": "4",
-                  "value": 92.31800079345703
+                  "value": 92.74600219726562
+                },
+                {
+                  "period": "5",
+                  "value": 92.41999816894531
                 }
               ],
               "definition": "Delayed market reference quote for USD / INR (FX).",
@@ -43750,9 +43778,9 @@
               "exchange": "FX",
               "unit": "JPY per USD",
               "currency": "JPY",
-              "value": 161.373,
+              "value": 161.37,
               "change_pct": 0.39,
-              "as_of": "2026-12-11 19:36 UTC",
+              "as_of": "2026-12-11 21:59 UTC",
               "status": "live",
               "provider_name": "USD/JPY",
               "points": [
@@ -43774,7 +43802,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 161.3730010986328
+                  "value": 161.55999755859375
                 }
               ],
               "definition": "Delayed market reference quote for USD / JPY (FX).",
@@ -43789,9 +43817,9 @@
               "exchange": "FX",
               "unit": "USD per GBP",
               "currency": "USD",
-              "value": 1.2915,
-              "change_pct": -0.54,
-              "as_of": "2026-12-11 19:36 UTC",
+              "value": 1.2918,
+              "change_pct": -0.52,
+              "as_of": "2026-12-11 22:29 UTC",
               "status": "live",
               "provider_name": "GBP/USD",
               "points": [
@@ -43813,7 +43841,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 1.2914557456970215
+                  "value": 1.2907721996307373
                 }
               ],
               "definition": "Delayed market reference quote for GBP / USD (FX).",
@@ -43828,9 +43856,9 @@
               "exchange": "FX",
               "unit": "CNY per USD",
               "currency": "CNY",
-              "value": 6.6803,
-              "change_pct": 0.15,
-              "as_of": "2026-12-11 18:57 UTC",
+              "value": 6.6723,
+              "change_pct": 0.03,
+              "as_of": "2026-12-12 16:04 UTC",
               "status": "live",
               "provider_name": "USD/CNY",
               "points": [
@@ -43852,7 +43880,11 @@
                 },
                 {
                   "period": "4",
-                  "value": 6.680300235748291
+                  "value": 6.678100109100342
+                },
+                {
+                  "period": "5",
+                  "value": 6.672299861907959
                 }
               ],
               "definition": "Delayed market reference quote for USD / CNY (FX).",
@@ -44194,7 +44226,7 @@
     }
   },
   "discovery": {
-    "scanned_at": "2026-12-11T19:36:20Z",
+    "scanned_at": "2026-12-12T18:01:40Z",
     "scope": "Curated scan: official portal metadata plus live series actually fetched in this run.",
     "key_mode": "public sample key (rate-limited)",
     "portals": [
