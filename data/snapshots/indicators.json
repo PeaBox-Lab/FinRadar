@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T22:18:35Z",
-  "last_updated_month": "2026-12",
+  "generated_at": "2026-11-26T12:15:43Z",
+  "last_updated_month": "2026-11",
   "sources": {
     "world_bank": "api.worldbank.org/v2 (live)",
     "data_gov_in": "api.data.gov.in (public sample key; DATA_GOV_IN_TOKEN for registered feeds)",
@@ -19,17 +19,24 @@
       "NE.IMP.GNFS.ZS": "2025",
       "SH.MED.BEDS.ZS": "2021",
       "SH.IMM.MEAS": "2024",
+      "SE.PRM.TCHR": "2025",
       "AG.LND.IRIG.AG.ZS": "2024",
-      "FS.AST.PRVT.GD.ZS": "2025"
+      "FS.AST.PRVT.GD.ZS": "2025",
+      "FB.BNK.CAPA.ZS": "2025"
     },
     "VNM": {
-      "NY.GDP.MKTP.KD.ZG": "2025"
+      "NY.GDP.MKTP.KD.ZG": "2025",
+      "BN.CAB.XOKA.GD.ZS": "2025",
+      "BX.KLT.DINV.WD.GD.ZS": "2025"
     },
     "IDN": {
-      "NY.GDP.MKTP.KD.ZG": "2025"
+      "NY.GDP.MKTP.KD.ZG": "2025",
+      "BN.CAB.XOKA.GD.ZS": "2025",
+      "BX.KLT.DINV.WD.GD.ZS": "2025"
     },
     "BRA": {
       "NY.GDP.MKTP.KD.ZG": "2025",
+      "BN.CAB.XOKA.GD.ZS": "2025",
       "BX.KLT.DINV.WD.GD.ZS": "2025"
     },
     "MEX": {
@@ -52,23 +59,23 @@
       "iso": "VNM",
       "name": "Vietnam",
       "real_gdp_growth": 8.01882998978245,
-      "current_account": null,
-      "fdi_inflows": null,
+      "current_account": 6.43776554908569,
+      "fdi_inflows": 4.27241480079657,
       "source": "World Bank — NY.GDP.MKTP.KD.ZG / BN.CAB.XOKA.GD.ZS / BX.KLT.DINV.WD.GD.ZS"
     },
     {
       "iso": "IDN",
       "name": "Indonesia",
       "real_gdp_growth": 5.10808904438025,
-      "current_account": null,
-      "fdi_inflows": null,
+      "current_account": -0.0866434374916221,
+      "fdi_inflows": 1.57010859073407,
       "source": "World Bank — NY.GDP.MKTP.KD.ZG / BN.CAB.XOKA.GD.ZS / BX.KLT.DINV.WD.GD.ZS"
     },
     {
       "iso": "BRA",
       "name": "Brazil",
       "real_gdp_growth": 2.2857464902475,
-      "current_account": null,
+      "current_account": -2.92630139201733,
       "fdi_inflows": 3.40696865505948,
       "source": "World Bank — NY.GDP.MKTP.KD.ZG / BN.CAB.XOKA.GD.ZS / BX.KLT.DINV.WD.GD.ZS"
     },
@@ -992,10 +999,10 @@
       "kpi_id": "pupil_teacher_ratio",
       "name": "Pupil-Teacher Ratio",
       "sector": "Education",
-      "value": null,
+      "value": 5190989.0,
       "unit": "students/teacher",
       "direction": "lower_better",
-      "verdict": "no data available yet",
+      "verdict": "weak",
       "good_range": [
         0,
         30
@@ -1018,9 +1025,9 @@
       "benchmark": "RTE Act norm: ≤30 (primary), ≤35 (upper primary)",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Weak. How many students each teacher is responsible for. Above 35-40, individual attention collapses and learning outcomes fall — a leading indicator of future workforce quality.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "literacy_rate_pct",
@@ -1613,23 +1620,23 @@
           "iso": "VNM",
           "name": "Vietnam",
           "real_gdp_growth": 8.01882998978245,
-          "current_account": null,
-          "fdi_inflows": null,
+          "current_account": 6.43776554908569,
+          "fdi_inflows": 4.27241480079657,
           "source": "World Bank (live)"
         },
         {
           "iso": "IDN",
           "name": "Indonesia",
           "real_gdp_growth": 5.10808904438025,
-          "current_account": null,
-          "fdi_inflows": null,
+          "current_account": -0.0866434374916221,
+          "fdi_inflows": 1.57010859073407,
           "source": "World Bank (live)"
         },
         {
           "iso": "BRA",
           "name": "Brazil",
           "real_gdp_growth": 2.2857464902475,
-          "current_account": null,
+          "current_account": -2.92630139201733,
           "fdi_inflows": 3.40696865505948,
           "source": "World Bank (live)"
         },
