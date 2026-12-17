@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-26T12:15:43Z",
-  "last_updated_month": "2026-11",
+  "generated_at": "2026-12-17T08:52:02Z",
+  "last_updated_month": "2026-12",
   "sources": {
     "world_bank": "api.worldbank.org/v2 (live)",
     "data_gov_in": "api.data.gov.in (public sample key; DATA_GOV_IN_TOKEN for registered feeds)",
@@ -12,8 +12,6 @@
       "NY.GDP.PCAP.PP.CD": "2025",
       "NY.GDP.MKTP.KD.ZG": "2025",
       "FP.CPI.TOTL.ZG": "2025",
-      "BN.CAB.XOKA.GD.ZS": "2025",
-      "BX.KLT.DINV.WD.GD.ZS": "2025",
       "NY.GDP.MKTP.CD": "2025",
       "NE.EXP.GNFS.ZS": "2025",
       "NE.IMP.GNFS.ZS": "2025",
@@ -21,7 +19,6 @@
       "SH.IMM.MEAS": "2024",
       "SE.PRM.TCHR": "2025",
       "AG.LND.IRIG.AG.ZS": "2024",
-      "FS.AST.PRVT.GD.ZS": "2025",
       "FB.BNK.CAPA.ZS": "2025"
     },
     "VNM": {
@@ -36,7 +33,6 @@
     },
     "BRA": {
       "NY.GDP.MKTP.KD.ZG": "2025",
-      "BN.CAB.XOKA.GD.ZS": "2025",
       "BX.KLT.DINV.WD.GD.ZS": "2025"
     },
     "MEX": {
@@ -47,11 +43,11 @@
   },
   "india": {
     "real_inflation_rate": 2.39884954182294,
-    "gdp_per_capita_usd": 2702.47987141553,
-    "gdp_per_capita_ppp_usd": 11747.9160436011,
-    "gdp_growth_pct": 7.56666179284244,
-    "current_account": -0.511308076227287,
-    "fdi_inflows": 1.03111732367627,
+    "gdp_per_capita_usd": 2670.30209540351,
+    "gdp_per_capita_ppp_usd": 11825.2492582842,
+    "gdp_growth_pct": 7.81882437165595,
+    "current_account": null,
+    "fdi_inflows": null,
     "rank_by_growth": 4
   },
   "peers": [
@@ -75,7 +71,7 @@
       "iso": "BRA",
       "name": "Brazil",
       "real_gdp_growth": 2.2857464902475,
-      "current_account": -2.92630139201733,
+      "current_account": null,
       "fdi_inflows": 3.40696865505948,
       "source": "World Bank — NY.GDP.MKTP.KD.ZG / BN.CAB.XOKA.GD.ZS / BX.KLT.DINV.WD.GD.ZS"
     },
@@ -160,7 +156,7 @@
       "kpi_id": "gdp_growth_pct",
       "name": "GDP Growth (Annual %)",
       "sector": "Economy",
-      "value": 7.56666179284244,
+      "value": 7.81882437165595,
       "unit": "%",
       "direction": "higher_better",
       "verdict": "strong",
@@ -193,7 +189,7 @@
       "kpi_id": "gdp_per_capita_usd",
       "name": "GDP per Capita (Nominal)",
       "sector": "Economy",
-      "value": 2702.47987141553,
+      "value": 2670.30209540351,
       "unit": "USD",
       "direction": "higher_better",
       "verdict": "weak",
@@ -226,7 +222,7 @@
       "kpi_id": "gdp_per_capita_ppp_usd",
       "name": "GDP per Capita, PPP",
       "sector": "Economy",
-      "value": 11747.9160436011,
+      "value": 11825.2492582842,
       "unit": "int$",
       "direction": "higher_better",
       "verdict": "moderate",
@@ -259,7 +255,7 @@
       "kpi_id": "ppp_gap_usd",
       "name": "PPP Gap (Nominal − PPP)",
       "sector": "Economy",
-      "value": -9045.436172185571,
+      "value": -9154.94716288069,
       "unit": "USD",
       "direction": "lower_better",
       "verdict": "strong",
@@ -293,10 +289,10 @@
       "kpi_id": "current_account_pct_gdp",
       "name": "Current Account Balance (% of GDP)",
       "sector": "Economy",
-      "value": -0.511308076227287,
+      "value": null,
       "unit": "%",
       "direction": "higher_better",
-      "verdict": "moderate",
+      "verdict": "no data available yet",
       "good_range": [
         0,
         5
@@ -318,18 +314,18 @@
       "benchmark": "IMF BOP statistics",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "Moderate. A surplus means more money flows in than out (exports, remittances). A deficit above -3% is a warning that the country depends on foreign capital to fund its imports.",
-      "source_type": "live_api",
-      "source_live": true
+      "verdict_text": "No data available yet.",
+      "source_type": "unavailable",
+      "source_live": false
     },
     {
       "kpi_id": "fdi_inflows_pct_gdp",
       "name": "FDI Inflows (% of GDP)",
       "sector": "Economy",
-      "value": 1.03111732367627,
+      "value": null,
       "unit": "%",
       "direction": "higher_better",
-      "verdict": "moderate",
+      "verdict": "no data available yet",
       "good_range": [
         2,
         15
@@ -351,9 +347,9 @@
       "benchmark": "UNCTAD World Investment Report",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "Moderate. Foreign money building factories, offices and infrastructure. Above 2% signals confidence; near zero means capital is staying home or leaving.",
-      "source_type": "live_api",
-      "source_live": true
+      "verdict_text": "No data available yet.",
+      "source_type": "unavailable",
+      "source_live": false
     },
     {
       "kpi_id": "debt_service_burden",
@@ -1434,7 +1430,7 @@
       "kpi_id": "exports_pct_gdp",
       "name": "Exports (% of GDP)",
       "sector": "Commerce",
-      "value": 22.2630410669804,
+      "value": 22.2061915674267,
       "unit": "%",
       "direction": "higher_better",
       "verdict": "strong",
@@ -1467,7 +1463,7 @@
       "kpi_id": "imports_pct_gdp",
       "name": "Imports (% of GDP)",
       "sector": "Commerce",
-      "value": 24.0051596190103,
+      "value": 24.4609370007594,
       "unit": "%",
       "direction": "lower_better",
       "verdict": "moderate",
@@ -1500,7 +1496,7 @@
       "kpi_id": "trade_balance_pct_gdp",
       "name": "Trade Balance (% of GDP)",
       "sector": "Commerce",
-      "value": -1.7421185520299005,
+      "value": -2.254745433332701,
       "unit": "%",
       "direction": "higher_better",
       "verdict": "moderate",
@@ -1599,9 +1595,9 @@
     }
   ],
   "benchmarks": {
-    "india_macro_cycle_score": 47,
+    "india_macro_cycle_score": 48,
     "india_macro_cycle_parts": {
-      "Growth Score": 75.6666179284244,
+      "Growth Score": 78.1882437165595,
       "Inflation Score": 12.60115045817706,
       "Digital Velocity Score": 51.992
     },
@@ -1636,7 +1632,7 @@
           "iso": "BRA",
           "name": "Brazil",
           "real_gdp_growth": 2.2857464902475,
-          "current_account": -2.92630139201733,
+          "current_account": null,
           "fdi_inflows": 3.40696865505948,
           "source": "World Bank (live)"
         },
