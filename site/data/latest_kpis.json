@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:05:03Z",
+  "generated_at": "2026-12-19T08:28:01Z",
   "last_updated_month": "2026-12",
   "sources": {
     "world_bank": "api.worldbank.org/v2 (live)",
@@ -8,36 +8,48 @@
   },
   "observation_dates": {
     "IN": {
+      "NY.GDP.PCAP.CD": "2025",
+      "NY.GDP.PCAP.PP.CD": "2025",
       "NY.GDP.MKTP.KD.ZG": "2025",
       "FP.CPI.TOTL.ZG": "2025",
-      "GC.DOD.TOTL.GD.ZS": "2018",
+      "BN.CAB.XOKA.GD.ZS": "2025",
+      "BX.KLT.DINV.WD.GD.ZS": "2025",
       "NY.GDP.MKTP.CD": "2025",
       "NE.EXP.GNFS.ZS": "2025",
+      "NE.IMP.GNFS.ZS": "2025",
+      "SH.MED.BEDS.ZS": "2021",
+      "SH.IMM.MEAS": "2024",
+      "SE.PRM.TCHR": "2025",
+      "AG.LND.IRIG.AG.ZS": "2024",
       "FS.AST.PRVT.GD.ZS": "2025",
       "FB.BNK.CAPA.ZS": "2025"
     },
     "VNM": {
       "NY.GDP.MKTP.KD.ZG": "2025",
-      "BN.CAB.XOKA.GD.ZS": "2025"
+      "BN.CAB.XOKA.GD.ZS": "2025",
+      "BX.KLT.DINV.WD.GD.ZS": "2025"
     },
     "IDN": {
       "NY.GDP.MKTP.KD.ZG": "2025",
-      "BN.CAB.XOKA.GD.ZS": "2025"
+      "BN.CAB.XOKA.GD.ZS": "2025",
+      "BX.KLT.DINV.WD.GD.ZS": "2025"
     },
     "BRA": {
       "NY.GDP.MKTP.KD.ZG": "2025"
     },
     "MEX": {
-      "NY.GDP.MKTP.KD.ZG": "2025"
+      "NY.GDP.MKTP.KD.ZG": "2025",
+      "BN.CAB.XOKA.GD.ZS": "2025",
+      "BX.KLT.DINV.WD.GD.ZS": "2025"
     }
   },
   "india": {
     "real_inflation_rate": 2.39884954182294,
-    "gdp_per_capita_usd": null,
-    "gdp_per_capita_ppp_usd": null,
+    "gdp_per_capita_usd": 2670.30209540351,
+    "gdp_per_capita_ppp_usd": 11825.2492582842,
     "gdp_growth_pct": 7.81882437165595,
-    "current_account": null,
-    "fdi_inflows": null,
+    "current_account": -0.517469460281285,
+    "fdi_inflows": 1.0435425329215,
     "rank_by_growth": 4
   },
   "peers": [
@@ -46,7 +58,7 @@
       "name": "Vietnam",
       "real_gdp_growth": 8.01882998978245,
       "current_account": 6.45350295686057,
-      "fdi_inflows": null,
+      "fdi_inflows": 4.27241480073952,
       "source": "World Bank — NY.GDP.MKTP.KD.ZG / BN.CAB.XOKA.GD.ZS / BX.KLT.DINV.WD.GD.ZS"
     },
     {
@@ -54,7 +66,7 @@
       "name": "Indonesia",
       "real_gdp_growth": 5.10808904438025,
       "current_account": -0.0865973611518088,
-      "fdi_inflows": null,
+      "fdi_inflows": 1.57010859075503,
       "source": "World Bank — NY.GDP.MKTP.KD.ZG / BN.CAB.XOKA.GD.ZS / BX.KLT.DINV.WD.GD.ZS"
     },
     {
@@ -69,8 +81,8 @@
       "iso": "MEX",
       "name": "Mexico",
       "real_gdp_growth": 0.49702770288711,
-      "current_account": null,
-      "fdi_inflows": null,
+      "current_account": -0.510242485034899,
+      "fdi_inflows": 2.43265355818599,
       "source": "World Bank — NY.GDP.MKTP.KD.ZG / BN.CAB.XOKA.GD.ZS / BX.KLT.DINV.WD.GD.ZS"
     }
   ],
@@ -179,10 +191,10 @@
       "kpi_id": "gdp_per_capita_usd",
       "name": "GDP per Capita (Nominal)",
       "sector": "Economy",
-      "value": null,
+      "value": 2670.30209540351,
       "unit": "USD",
       "direction": "higher_better",
-      "verdict": "no data available yet",
+      "verdict": "weak",
       "good_range": [
         10000,
         200000
@@ -204,18 +216,18 @@
       "benchmark": "World Bank",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Weak. Average economic output per person. It is the usual headline number global rankings use, but it hides inequality — always pair with the PPP gap.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "gdp_per_capita_ppp_usd",
       "name": "GDP per Capita, PPP",
       "sector": "Economy",
-      "value": null,
+      "value": 11825.2492582842,
       "unit": "int$",
       "direction": "higher_better",
-      "verdict": "no data available yet",
+      "verdict": "moderate",
       "good_range": [
         20000,
         500000
@@ -237,18 +249,18 @@
       "benchmark": "World Bank",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Moderate. What the same output buys inside the country. The gap vs nominal tells you how much cheaper daily life is — which is why a ₹20 LPA salary in Jaipur buys more than in Mumbai.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "ppp_gap_usd",
       "name": "PPP Gap (Nominal − PPP)",
       "sector": "Economy",
-      "value": null,
+      "value": -9154.94716288069,
       "unit": "USD",
       "direction": "lower_better",
-      "verdict": "no data available yet",
+      "verdict": "strong",
       "good_range": [
         -40000,
         0
@@ -271,18 +283,18 @@
       "benchmark": "World Bank",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Strong. A large negative gap means local prices are far cheaper than the exchange rate implies — money goes further inside the country. The bigger the gap, the more a remote or migrant salary is worth relative to its dollar figure.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "current_account_pct_gdp",
       "name": "Current Account Balance (% of GDP)",
       "sector": "Economy",
-      "value": null,
+      "value": -0.517469460281285,
       "unit": "%",
       "direction": "higher_better",
-      "verdict": "no data available yet",
+      "verdict": "moderate",
       "good_range": [
         0,
         5
@@ -304,18 +316,18 @@
       "benchmark": "IMF BOP statistics",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Moderate. A surplus means more money flows in than out (exports, remittances). A deficit above -3% is a warning that the country depends on foreign capital to fund its imports.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "fdi_inflows_pct_gdp",
       "name": "FDI Inflows (% of GDP)",
       "sector": "Economy",
-      "value": null,
+      "value": 1.0435425329215,
       "unit": "%",
       "direction": "higher_better",
-      "verdict": "no data available yet",
+      "verdict": "moderate",
       "good_range": [
         2,
         15
@@ -337,9 +349,9 @@
       "benchmark": "UNCTAD World Investment Report",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Moderate. Foreign money building factories, offices and infrastructure. Above 2% signals confidence; near zero means capital is staying home or leaving.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "debt_service_burden",
@@ -679,10 +691,10 @@
       "kpi_id": "irrigation_coverage_pct",
       "name": "Irrigation Coverage",
       "sector": "Agriculture",
-      "value": null,
+      "value": 46.2439681292784,
       "unit": "%",
       "direction": "higher_better",
-      "verdict": "no data available yet",
+      "verdict": "moderate",
       "good_range": [
         60,
         100
@@ -705,9 +717,9 @@
       "benchmark": "Economic Survey of India",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Moderate. Share of farmland with assured irrigation. Above 60% insulates farmers from monsoon failure; below 40% means a single dry year can wipe out a harvest.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "crop_insurance_penetration_pct",
@@ -883,10 +895,10 @@
       "kpi_id": "hospital_bed_density",
       "name": "Hospital Bed Density (per 1,000 people)",
       "sector": "Health",
-      "value": null,
+      "value": 1.59,
       "unit": "beds/1000",
       "direction": "higher_better",
-      "verdict": "no data available yet",
+      "verdict": "moderate",
       "good_range": [
         3,
         8
@@ -909,18 +921,18 @@
       "benchmark": "WHO / NHP India",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Moderate. How many hospital beds exist for every 1,000 people. Below 2 is a capacity crisis — a pandemic or even a bad flu season overwhelms the system. WHO guidance is higher for ageing populations.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "immunization_coverage_pct",
       "name": "Full Immunization Coverage",
       "sector": "Health",
-      "value": null,
+      "value": 97.0,
       "unit": "%",
       "direction": "higher_better",
-      "verdict": "no data available yet",
+      "verdict": "strong",
       "good_range": [
         90,
         100
@@ -943,9 +955,9 @@
       "benchmark": "NFHS-5; WHO target ≥90%",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Strong. Share of young children who received all basic vaccines. Below 85% means pockets of population remain vulnerable to outbreaks — measles, diphtheria, polio.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "oope_share_pct",
@@ -985,10 +997,10 @@
       "kpi_id": "pupil_teacher_ratio",
       "name": "Pupil-Teacher Ratio",
       "sector": "Education",
-      "value": null,
+      "value": 5190989.0,
       "unit": "students/teacher",
       "direction": "lower_better",
-      "verdict": "no data available yet",
+      "verdict": "weak",
       "good_range": [
         0,
         30
@@ -1011,9 +1023,9 @@
       "benchmark": "RTE Act norm: ≤30 (primary), ≤35 (upper primary)",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Weak. How many students each teacher is responsible for. Above 35-40, individual attention collapses and learning outcomes fall — a leading indicator of future workforce quality.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "literacy_rate_pct",
@@ -1453,10 +1465,10 @@
       "kpi_id": "imports_pct_gdp",
       "name": "Imports (% of GDP)",
       "sector": "Commerce",
-      "value": null,
+      "value": 24.4609370007594,
       "unit": "%",
       "direction": "lower_better",
-      "verdict": "no data available yet",
+      "verdict": "moderate",
       "good_range": [
         0,
         15
@@ -1478,18 +1490,18 @@
       "benchmark": "World Bank World Development Indicators",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Moderate. Import dependence shows how much of domestic consumption comes from abroad. Above 25% can signal trade vulnerability.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "trade_balance_pct_gdp",
       "name": "Trade Balance (% of GDP)",
       "sector": "Commerce",
-      "value": null,
+      "value": -2.254745433332701,
       "unit": "%",
       "direction": "higher_better",
-      "verdict": "no data available yet",
+      "verdict": "moderate",
       "good_range": [
         3,
         8
@@ -1511,9 +1523,9 @@
       "benchmark": "World Bank; IMF BOP",
       "frequency": "monthly",
       "trend": null,
-      "verdict_text": "No data available yet.",
-      "source_type": "unavailable",
-      "source_live": false
+      "verdict_text": "Moderate. A positive trade balance (surplus) means India earns more from exports than it spends on imports. Sustained deficits above -3% warrant monitoring.",
+      "source_type": "live_api",
+      "source_live": true
     },
     {
       "kpi_id": "housing_affordability_ratio",
@@ -1607,7 +1619,7 @@
           "name": "Vietnam",
           "real_gdp_growth": 8.01882998978245,
           "current_account": 6.45350295686057,
-          "fdi_inflows": null,
+          "fdi_inflows": 4.27241480073952,
           "source": "World Bank (live)"
         },
         {
@@ -1615,7 +1627,7 @@
           "name": "Indonesia",
           "real_gdp_growth": 5.10808904438025,
           "current_account": -0.0865973611518088,
-          "fdi_inflows": null,
+          "fdi_inflows": 1.57010859075503,
           "source": "World Bank (live)"
         },
         {
@@ -1630,8 +1642,8 @@
           "iso": "MEX",
           "name": "Mexico",
           "real_gdp_growth": 0.49702770288711,
-          "current_account": null,
-          "fdi_inflows": null,
+          "current_account": -0.510242485034899,
+          "fdi_inflows": 2.43265355818599,
           "source": "World Bank (live)"
         }
       ],
