@@ -109,7 +109,7 @@
     ]
   },
   "wb:IND:NY.GDP.PCAP.CD": {
-    "fetched_at": "2026-12-17T09:40:46Z",
+    "fetched_at": "2026-12-19T09:04:43Z",
     "points": [
       {
         "year": 2000,
@@ -327,7 +327,7 @@
     ]
   },
   "wb:IND:FP.CPI.TOTL.ZG": {
-    "fetched_at": "2026-12-17T09:40:46Z",
+    "fetched_at": "2026-12-19T09:04:46Z",
     "points": [
       {
         "year": 2000,
@@ -436,7 +436,7 @@
     ]
   },
   "wb:IND:SP.POP.TOTL": {
-    "fetched_at": "2026-12-16T14:13:42Z",
+    "fetched_at": "2026-12-19T09:04:48Z",
     "points": [
       {
         "year": 2000,
@@ -763,7 +763,7 @@
     ]
   },
   "wb:IND:SP.POP.1564.TO.ZS": {
-    "fetched_at": "2026-12-18T09:36:20Z",
+    "fetched_at": "2026-12-19T09:04:55Z",
     "points": [
       {
         "year": 2000,
@@ -872,7 +872,7 @@
     ]
   },
   "wb:IND:SP.DYN.LE00.IN": {
-    "fetched_at": "2026-12-17T09:40:50Z",
+    "fetched_at": "2026-12-19T09:04:55Z",
     "points": [
       {
         "year": 2000,
@@ -977,7 +977,7 @@
     ]
   },
   "wb:IND:SE.ADT.LITR.ZS": {
-    "fetched_at": "2026-12-17T09:40:51Z",
+    "fetched_at": "2026-12-19T09:04:56Z",
     "points": [
       {
         "year": 2001,
@@ -989,7 +989,7 @@
       },
       {
         "year": 2010,
-        "value": 68.325817300837
+        "value": 68.3258209228516
       },
       {
         "year": 2011,
@@ -997,23 +997,23 @@
       },
       {
         "year": 2012,
-        "value": 69.8279300354369
+        "value": 69.8279266357422
       },
       {
         "year": 2018,
-        "value": 73.6883524760717
+        "value": 73.6883544921875
       },
       {
         "year": 2019,
-        "value": 74.8938629973395
+        "value": 74.8938598632812
       },
       {
         "year": 2020,
-        "value": 75.5270629470344
+        "value": 75.5279922485352
       },
       {
         "year": 2021,
-        "value": 76.0596617430205
+        "value": 76.0596618652344
       },
       {
         "year": 2022,
@@ -1025,7 +1025,11 @@
       },
       {
         "year": 2024,
-        "value": 78.1625330351403
+        "value": 78.1625366210938
+      },
+      {
+        "year": 2025,
+        "value": 78.1665420532227
       }
     ]
   },
@@ -1248,7 +1252,7 @@
     ]
   },
   "wb:IND:FR.INR.RINR": {
-    "fetched_at": "2026-12-17T09:40:51Z",
+    "fetched_at": "2026-12-19T09:05:03Z",
     "points": [
       {
         "year": 2000,
@@ -1454,7 +1458,7 @@
     ]
   },
   "wb:IND:BN.CAB.XOKA.GD.ZS": {
-    "fetched_at": "2026-12-17T09:40:51Z",
+    "fetched_at": "2026-12-19T09:05:06Z",
     "points": [
       {
         "year": 2000,
@@ -1563,7 +1567,7 @@
     ]
   },
   "wb:IND:FI.RES.TOTL.MO": {
-    "fetched_at": "2026-12-18T09:46:12Z",
+    "fetched_at": "2026-12-19T09:05:06Z",
     "points": [
       {
         "year": 2000,
@@ -1667,7 +1671,7 @@
       },
       {
         "year": 2025,
-        "value": 7.85087469673438
+        "value": 7.85087469673437
       }
     ]
   },
@@ -1777,7 +1781,7 @@
     ]
   },
   "wb:IND:IT.NET.USER.ZS": {
-    "fetched_at": "2026-12-17T09:40:51Z",
+    "fetched_at": "2026-12-19T09:05:13Z",
     "points": [
       {
         "year": 2000,
@@ -1886,7 +1890,7 @@
     ]
   },
   "wb:IND:PA.NUS.FCRF": {
-    "fetched_at": "2026-12-18T09:48:38Z",
+    "fetched_at": "2026-12-19T09:05:17Z",
     "points": [
       {
         "year": 2000,
@@ -1995,7 +1999,7 @@
     ]
   },
   "wb:IND:SL.UEM.TOTL.ZS": {
-    "fetched_at": "2026-12-17T09:40:52Z",
+    "fetched_at": "2026-12-19T09:05:17Z",
     "points": [
       {
         "year": 2000,
@@ -2104,7 +2108,7 @@
     ]
   },
   "wb:IND:SI.POV.DDAY": {
-    "fetched_at": "2026-12-17T09:40:52Z",
+    "fetched_at": "2026-12-19T09:05:17Z",
     "points": [
       {
         "year": 2004,
@@ -2557,7 +2561,7 @@
     ]
   },
   "wb:IDN:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-18T09:55:37Z",
+    "fetched_at": "2026-12-19T09:05:27Z",
     "points": [
       {
         "year": 2000,
@@ -2905,12 +2909,8 @@
     }
   },
   "global:ecb:exr:USD": {
-    "fetched_at": "2026-12-18T09:57:52Z",
+    "fetched_at": "2026-12-19T09:05:44Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 1.113
-      },
       {
         "period": "2026-10-30",
         "value": 1.1172
@@ -3050,16 +3050,16 @@
       {
         "period": "2026-12-17",
         "value": 1.0711
+      },
+      {
+        "period": "2026-12-18",
+        "value": 1.0704
       }
     ]
   },
   "global:ecb:exr:GBP": {
-    "fetched_at": "2026-12-18T09:57:56Z",
+    "fetched_at": "2026-12-19T09:05:46Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 0.83578
-      },
       {
         "period": "2026-10-30",
         "value": 0.8338
@@ -3199,16 +3199,16 @@
       {
         "period": "2026-12-17",
         "value": 0.83848
+      },
+      {
+        "period": "2026-12-18",
+        "value": 0.83648
       }
     ]
   },
   "global:ecb:exr:JPY": {
-    "fetched_at": "2026-12-18T09:58:02Z",
+    "fetched_at": "2026-12-19T09:05:51Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 175.92
-      },
       {
         "period": "2026-10-30",
         "value": 175.68
@@ -3348,16 +3348,16 @@
       {
         "period": "2026-12-17",
         "value": 172.65
+      },
+      {
+        "period": "2026-12-18",
+        "value": 172.87
       }
     ]
   },
   "global:ecb:exr:INR": {
-    "fetched_at": "2026-12-18T09:58:07Z",
+    "fetched_at": "2026-12-19T09:05:58Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 106.0345
-      },
       {
         "period": "2026-10-30",
         "value": 106.084
@@ -3497,16 +3497,16 @@
       {
         "period": "2026-12-17",
         "value": 98.864
+      },
+      {
+        "period": "2026-12-18",
+        "value": 98.813
       }
     ]
   },
   "global:ecb:exr:CNY": {
-    "fetched_at": "2026-12-18T09:58:11Z",
+    "fetched_at": "2026-12-19T09:06:04Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 7.4144
-      },
       {
         "period": "2026-10-30",
         "value": 7.4326
@@ -3646,16 +3646,16 @@
       {
         "period": "2026-12-17",
         "value": 7.1818
+      },
+      {
+        "period": "2026-12-18",
+        "value": 7.1757
       }
     ]
   },
   "global:ecb:exr:AUD": {
-    "fetched_at": "2026-12-18T09:58:15Z",
+    "fetched_at": "2026-12-19T09:06:13Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 1.5842
-      },
       {
         "period": "2026-10-30",
         "value": 1.5904
@@ -3795,16 +3795,16 @@
       {
         "period": "2026-12-17",
         "value": 1.6631
+      },
+      {
+        "period": "2026-12-18",
+        "value": 1.6548
       }
     ]
   },
   "global:ecb:exr:CAD": {
-    "fetched_at": "2026-12-18T09:58:19Z",
+    "fetched_at": "2026-12-19T09:06:19Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 1.5577
-      },
       {
         "period": "2026-10-30",
         "value": 1.5606
@@ -3944,16 +3944,16 @@
       {
         "period": "2026-12-17",
         "value": 1.5465
+      },
+      {
+        "period": "2026-12-18",
+        "value": 1.5453
       }
     ]
   },
   "global:ecb:exr:CHF": {
-    "fetched_at": "2026-12-18T09:58:22Z",
+    "fetched_at": "2026-12-19T09:06:25Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 0.9222
-      },
       {
         "period": "2026-10-30",
         "value": 0.9194
@@ -4093,16 +4093,16 @@
       {
         "period": "2026-12-17",
         "value": 0.9302
+      },
+      {
+        "period": "2026-12-18",
+        "value": 0.9293
       }
     ]
   },
   "global:ecb:exr:BRL": {
-    "fetched_at": "2026-12-18T09:58:26Z",
+    "fetched_at": "2026-12-19T09:06:31Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 5.9563
-      },
       {
         "period": "2026-10-30",
         "value": 6.0692
@@ -4242,16 +4242,16 @@
       {
         "period": "2026-12-17",
         "value": 6.1274
+      },
+      {
+        "period": "2026-12-18",
+        "value": 6.0752
       }
     ]
   },
   "global:ecb:exr:MXN": {
-    "fetched_at": "2026-12-18T09:58:30Z",
+    "fetched_at": "2026-12-19T09:06:36Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 20.8661
-      },
       {
         "period": "2026-10-30",
         "value": 21.1237
@@ -4391,16 +4391,16 @@
       {
         "period": "2026-12-17",
         "value": 21.2684
+      },
+      {
+        "period": "2026-12-18",
+        "value": 21.3959
       }
     ]
   },
   "global:ecb:exr:ZAR": {
-    "fetched_at": "2026-12-18T09:58:34Z",
+    "fetched_at": "2026-12-19T09:06:43Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 18.5218
-      },
       {
         "period": "2026-10-30",
         "value": 18.6455
@@ -4540,16 +4540,16 @@
       {
         "period": "2026-12-17",
         "value": 18.9361
+      },
+      {
+        "period": "2026-12-18",
+        "value": 18.9676
       }
     ]
   },
   "global:ecb:exr:KRW": {
-    "fetched_at": "2026-12-18T09:58:38Z",
+    "fetched_at": "2026-12-19T09:06:50Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 1488.4
-      },
       {
         "period": "2026-10-30",
         "value": 1491.76
@@ -4689,16 +4689,16 @@
       {
         "period": "2026-12-17",
         "value": 1440.18
+      },
+      {
+        "period": "2026-12-18",
+        "value": 1439.74
       }
     ]
   },
   "global:ecb:exr:SGD": {
-    "fetched_at": "2026-12-18T09:58:42Z",
+    "fetched_at": "2026-12-19T09:06:55Z",
     "data": [
-      {
-        "period": "2026-10-29",
-        "value": 1.4265
-      },
       {
         "period": "2026-10-30",
         "value": 1.4282
@@ -4838,11 +4838,15 @@
       {
         "period": "2026-12-17",
         "value": 1.3942
+      },
+      {
+        "period": "2026-12-18",
+        "value": 1.3933
       }
     ]
   },
   "global:bis:WS_CBPOL": {
-    "fetched_at": "2026-12-18T09:58:44Z",
+    "fetched_at": "2026-12-19T09:06:57Z",
     "data": [
       {
         "FREQ": "D",
@@ -44831,7 +44835,7 @@
     ]
   },
   "global:bis:WS_DSR": {
-    "fetched_at": "2026-12-18T09:58:45Z",
+    "fetched_at": "2026-12-19T09:06:58Z",
     "data": [
       {
         "FREQ": "Q",
@@ -68596,7 +68600,7 @@
     ]
   },
   "global:bis:WS_CREDIT_GAP": {
-    "fetched_at": "2026-12-18T09:58:45Z",
+    "fetched_at": "2026-12-19T09:06:59Z",
     "data": [
       {
         "FREQ": "Q",
@@ -125625,7 +125629,7 @@
     ]
   },
   "global:bis:WS_EER": {
-    "fetched_at": "2026-12-18T09:58:46Z",
+    "fetched_at": "2026-12-19T09:07:01Z",
     "data": [
       {
         "FREQ": "M",
@@ -223190,7 +223194,7 @@
     ]
   },
   "global:wb:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-18T09:59:34Z",
+    "fetched_at": "2026-12-19T09:07:02Z",
     "data": [
       {
         "iso3": "AUS",
@@ -225882,91 +225886,85 @@
     ]
   },
   "global:wb:GC.DOD.TOTL.GD.ZS": {
-    "fetched_at": "2026-12-18T10:13:37Z",
+    "fetched_at": "2026-12-19T09:08:30Z",
     "data": [
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2022,
-        "value": 57.6958167217672
+        "value": 57.8834285733848
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2021,
-        "value": 69.5522479051733
+        "value": 69.836773674895
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2020,
-        "value": 68.7173351048078
+        "value": 69.0656538994855
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2019,
-        "value": 59.7876223491028
+        "value": 59.9837867004913
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2018,
-        "value": 54.054879132168
+        "value": 54.3001380799371
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2017,
-        "value": 52.9066747663256
+        "value": 53.1037976577229
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2016,
-        "value": 54.2421946896724
+        "value": 54.463570652249
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2015,
-        "value": 46.1137902494296
+        "value": 46.293292747612
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2014,
-        "value": 41.4745206164005
+        "value": 41.5409287207942
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2013,
-        "value": 37.3383178198627
+        "value": 37.4031396926122
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2012,
-        "value": 39.2120959984737
+        "value": 39.3096720165071
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2011,
-        "value": 29.9473474507075
+        "value": 30.0025299553744
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2010,
-        "value": 28.5359581787387
-      },
-      {
-        "iso3": "BRA",
-        "name": "Brazil",
-        "year": 2025,
-        "value": 90.7045109014234
+        "value": 28.5706752868622
       },
       {
         "iso3": "BRA",
@@ -226061,12 +226059,6 @@
       {
         "iso3": "CAN",
         "name": "Canada",
-        "year": 2025,
-        "value": 66.1558699357247
-      },
-      {
-        "iso3": "CAN",
-        "name": "Canada",
         "year": 2024,
         "value": 64.1314232901439
       },
@@ -226157,98 +226149,92 @@
       {
         "iso3": "GBR",
         "name": "United Kingdom",
-        "year": 2025,
-        "value": 131.590353262208
-      },
-      {
-        "iso3": "GBR",
-        "name": "United Kingdom",
         "year": 2024,
-        "value": 129.836210606035
+        "value": 130.735888365813
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2023,
-        "value": 135.317660276036
+        "value": 136.142431919028
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2022,
-        "value": 137.564503347863
+        "value": 138.215904304967
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2021,
-        "value": 182.873373178781
+        "value": 183.804848939919
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2020,
-        "value": 193.904994490388
+        "value": 194.682828796265
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2019,
-        "value": 158.235786082469
+        "value": 158.972569875821
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2018,
-        "value": 156.385573698238
+        "value": 156.766820519267
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2017,
-        "value": 159.823107766801
+        "value": 160.141177233502
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2016,
-        "value": 155.519754598902
+        "value": 155.581504971929
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2015,
-        "value": 146.997335296435
+        "value": 147.063146778865
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2014,
-        "value": 149.445130520858
+        "value": 149.584281299965
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2013,
-        "value": 140.756862718846
+        "value": 141.033172505075
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2012,
-        "value": 146.244433328188
+        "value": 146.371335905972
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2011,
-        "value": 143.071910526669
+        "value": 143.125971214621
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2010,
-        "value": 130.540505069015
+        "value": 130.497283454602
       },
       {
         "iso3": "IND",
@@ -226308,25 +226294,25 @@
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2024,
-        "value": 47.6771484743774
+        "value": 47.8141426119509
       },
       {
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2023,
-        "value": 48.5767979763096
+        "value": 48.5543799702909
       },
       {
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2022,
-        "value": 47.5213407933977
+        "value": 47.6110651856141
       },
       {
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2021,
-        "value": 45.7956495336031
+        "value": 45.8328934501884
       },
       {
         "iso3": "KOR",
@@ -226386,13 +226372,13 @@
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2024,
-        "value": 50.1571062670546
+        "value": 50.270950655733
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2023,
-        "value": 45.1468795524664
+        "value": 45.1534859576172
       },
       {
         "iso3": "MEX",
@@ -226404,31 +226390,25 @@
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2021,
-        "value": 44.8609558031388
+        "value": 44.860955801458
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2020,
-        "value": 45.8373464169213
+        "value": 45.8373464207273
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2019,
-        "value": 41.3273940660138
-      },
-      {
-        "iso3": "USA",
-        "name": "United States",
-        "year": 2025,
-        "value": 117.610178194783
+        "value": 41.3273940594335
       },
       {
         "iso3": "USA",
         "name": "United States",
         "year": 2024,
-        "value": 116.235397943198
+        "value": 115.788609964778
       },
       {
         "iso3": "USA",
@@ -226518,43 +226498,43 @@
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2024,
-        "value": 78.9836369154339
+        "value": 82.7627080034486
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2023,
-        "value": 75.9228143407998
+        "value": 79.4140619824567
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2022,
-        "value": 72.7015570450108
+        "value": 76.2333180266081
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2021,
-        "value": 71.0233237342332
+        "value": 74.0826080051444
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2020,
-        "value": 72.6207877388018
+        "value": 75.7255090793216
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2019,
-        "value": 62.192677661555
+        "value": 64.5892781351104
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2018,
-        "value": 57.1038368714565
+        "value": 59.1023114070608
       },
       {
         "iso3": "ZAF",
@@ -294006,7 +293986,7 @@
     ]
   },
   "global:wb:PA.NUS.FCRF": {
-    "fetched_at": "2026-12-18T10:13:38Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": [
       {
         "iso3": "AUS",
@@ -296704,7 +296684,7 @@
     ]
   },
   "global:wb:JI.WAG.GNDR": {
-    "fetched_at": "2026-12-17T09:43:51Z",
+    "fetched_at": "2026-12-19T09:07:28Z",
     "data": [
       {
         "iso3": "",
@@ -297177,7 +297157,7 @@
     ]
   },
   "global:wb:FB.BNK.CAPA.ZS": {
-    "fetched_at": "2026-12-17T09:43:51Z",
+    "fetched_at": "2026-12-19T09:07:28Z",
     "data": [
       {
         "iso3": "AUS",
@@ -298340,7 +298320,7 @@
     ]
   },
   "global:wb:FB.AST.NPER.ZS": {
-    "fetched_at": "2026-12-17T09:43:51Z",
+    "fetched_at": "2026-12-19T09:07:28Z",
     "data": [
       {
         "iso3": "AUS",
@@ -301349,7 +301329,7 @@
     ]
   },
   "global:wb:CM.MKT.LCAP.GD.ZS": {
-    "fetched_at": "2026-12-17T09:44:03Z",
+    "fetched_at": "2026-12-19T09:08:30Z",
     "data": [
       {
         "iso3": "AUS",
@@ -302584,7 +302564,7 @@
     ]
   },
   "global:wb:CM.MKT.TRNR": {
-    "fetched_at": "2026-12-17T09:44:03Z",
+    "fetched_at": "2026-12-19T09:08:31Z",
     "data": [
       {
         "iso3": "AUS",
@@ -303741,11 +303721,11 @@
     ]
   },
   "global:pink:url": {
-    "fetched_at": "2026-12-18T10:13:38Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
   },
   "global:pink:prices": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": [
       {
         "key": "pink-crude-oil-average",
@@ -315181,92 +315161,92 @@
     ]
   },
   "global:market:^GSPC": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 7196.6,
-      "change_pct": 2.13,
-      "as_of": "2026-12-17 22:04 UTC",
+      "price": 7301.33,
+      "change_pct": 3.33,
+      "as_of": "2026-12-18 21:00 UTC",
       "closes": [
-        7066.169921875,
         6984.580078125,
         6893.4599609375,
         6974.080078125,
-        7196.60009765625
+        7196.60009765625,
+        7301.330078125
       ],
       "name": "S&P 500",
       "currency": "USD"
     }
   },
   "global:market:^DJI": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 48973.79,
-      "change_pct": -0.36,
-      "as_of": "2026-12-17 22:04 UTC",
+      "price": 49574.6,
+      "change_pct": 1.19,
+      "as_of": "2026-12-18 21:00 UTC",
       "closes": [
-        48993.87890625,
         48499.55078125,
         47713.51171875,
         47916.421875,
-        48973.7890625
+        48973.7890625,
+        49574.62890625
       ],
       "name": "Dow Jones Industrial Average",
       "currency": "USD"
     }
   },
   "global:market:^FTSE": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 10641.79,
-      "change_pct": -1.38,
-      "as_of": "2026-12-18 09:58 UTC",
+      "price": 10684.84,
+      "change_pct": -0.98,
+      "as_of": "2026-12-18 16:35 UTC",
       "closes": [
         10757.7001953125,
         10604.900390625,
         10496.599609375,
         10596.2998046875,
-        10641.7900390625
+        10684.7998046875
       ],
       "name": "FTSE 100",
       "currency": "GBP"
     }
   },
   "global:market:^IXIC": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 24420.176,
-      "change_pct": 4.65,
-      "as_of": "2026-12-17 22:15 UTC",
+      "price": 24888.18,
+      "change_pct": 5.51,
+      "as_of": "2026-12-18 22:15 UTC",
       "closes": [
-        23587.9609375,
         23308.75,
         23106.4296875,
         23448.5,
-        24420.1796875
+        24420.1796875,
+        24888.1796875
       ],
       "name": "NASDAQ Composite",
       "currency": "USD"
     }
   },
   "global:market:^RUT": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 2667.863,
-      "change_pct": 0.56,
-      "as_of": "2026-12-17 21:30 UTC",
+      "price": 2687.168,
+      "change_pct": 1.55,
+      "as_of": "2026-12-18 21:32 UTC",
       "closes": [
-        2646.159912109375,
         2620.580078125,
         2585.550048828125,
         2606.77001953125,
-        2667.860107421875
+        2667.860107421875,
+        2687.169921875
       ],
       "name": "Russell 2000",
       "currency": "USD"
     }
   },
   "global:market:^N225": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
       "price": 60482.35,
       "change_pct": 3.07,
@@ -315283,41 +315263,41 @@
     }
   },
   "global:market:^GDAXI": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 25306.28,
-      "change_pct": -0.04,
-      "as_of": "2026-12-18 09:58 UTC",
+      "price": 25464.88,
+      "change_pct": 0.59,
+      "as_of": "2026-12-18 17:00 UTC",
       "closes": [
         25358.3203125,
         25141.76953125,
         24823.369140625,
         25175.509765625,
-        25306.279296875
+        25464.880859375
       ],
       "name": "DAX                           P",
       "currency": "EUR"
     }
   },
   "global:market:^FCHI": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 8113.3,
-      "change_pct": -1.25,
-      "as_of": "2026-12-18 09:58 UTC",
+      "price": 8154.31,
+      "change_pct": -0.75,
+      "as_of": "2026-12-18 17:05 UTC",
       "closes": [
         8216.080078125,
         8124.02001953125,
         8012.9501953125,
         8074.4501953125,
-        8113.2998046875
+        8154.31005859375
       ],
       "name": "CAC 40",
       "currency": "EUR"
     }
   },
   "global:market:^HSI": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
       "price": 22006.64,
       "change_pct": -0.99,
@@ -315334,24 +315314,24 @@
     }
   },
   "global:market:^BSESN": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 83586.55,
-      "change_pct": -1.2,
-      "as_of": "2026-12-18 09:58 UTC",
+      "price": 83654.4,
+      "change_pct": -1.12,
+      "as_of": "2026-12-18 10:12 UTC",
       "closes": [
         84602.546875,
         84459.90625,
         83537.3203125,
         83586.546875,
-        83586.546875
+        83654.3984375
       ],
       "name": "S&P BSE SENSEX",
       "currency": "INR"
     }
   },
   "global:market:^NSEI": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
       "price": 25728.55,
       "change_pct": -0.78,
@@ -315368,7 +315348,7 @@
     }
   },
   "global:market:^AXJO": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
       "price": 8788.3,
       "change_pct": -0.97,
@@ -315378,6 +315358,7 @@
         8838.2998046875,
         8721.7998046875,
         8724.400390625,
+        8788.2998046875,
         8788.2998046875
       ],
       "name": "S&P/ASX 200 [XJO]",
@@ -315385,11 +315366,11 @@
     }
   },
   "global:market:^KS11": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
       "price": 5150.48,
       "change_pct": 1.7,
-      "as_of": "2026-12-18 06:32 UTC",
+      "as_of": "2026-12-18 11:05 UTC",
       "closes": [
         5131.240234375,
         5010.0400390625,
@@ -315402,147 +315383,147 @@
     }
   },
   "global:market:^GSPTSE": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 34530.09,
-      "change_pct": -0.91,
-      "as_of": "2026-12-17 21:20 UTC",
+      "price": 34779.31,
+      "change_pct": 0.19,
+      "as_of": "2026-12-18 21:20 UTC",
       "closes": [
-        34712.0,
         34394.0,
         34220.8984375,
         34241.1015625,
-        34530.1015625
+        34530.1015625,
+        34779.30078125
       ],
       "name": "S&P/TSX Composite index",
       "currency": "CAD"
     }
   },
   "global:market:^SSMI": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 14746.93,
-      "change_pct": -0.59,
-      "as_of": "2026-12-18 09:58 UTC",
+      "price": 14810.32,
+      "change_pct": -0.16,
+      "as_of": "2026-12-18 16:30 UTC",
       "closes": [
         14834.259765625,
         14753.2197265625,
         14643.6103515625,
         14667.9296875,
-        14746.9296875
+        14810.3203125
       ],
       "name": "SMI PR",
       "currency": "CHF"
     }
   },
   "global:market:^IBEX": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 18960.8,
-      "change_pct": -0.3,
-      "as_of": "2026-12-18 09:58 UTC",
+      "price": 19003.5,
+      "change_pct": -0.08,
+      "as_of": "2026-12-18 16:35 UTC",
       "closes": [
         19018.400390625,
         18878.30078125,
         18643.80078125,
         18838.19921875,
-        18960.80078125
+        19003.5
       ],
       "name": "IBEX 35",
       "currency": "EUR"
     }
   },
   "global:market:GC=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 3668.0,
-      "change_pct": -0.59,
-      "as_of": "2026-12-18 10:03 UTC",
+      "price": 3677.9,
+      "change_pct": -0.32,
+      "as_of": "2026-12-18 21:59 UTC",
       "closes": [
         3689.60009765625,
         3738.10009765625,
         3638.800048828125,
         3734.60009765625,
-        3668.0
+        3677.89990234375
       ],
       "name": "Gold Feb 27",
       "currency": "USD"
     }
   },
   "global:market:CL=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 80.35,
-      "change_pct": 3.65,
-      "as_of": "2026-12-18 10:03 UTC",
+      "price": 80.69,
+      "change_pct": 4.09,
+      "as_of": "2026-12-18 21:59 UTC",
       "closes": [
         77.5199966430664,
         76.08000183105469,
         78.33999633789062,
         81.51000213623047,
-        80.3499984741211
+        81.25
       ],
-      "name": "Crude Oil Jan 27",
+      "name": "Crude Oil Feb 27",
       "currency": "USD"
     }
   },
   "global:market:BZ=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 87.15,
-      "change_pct": 2.8,
-      "as_of": "2026-12-18 10:03 UTC",
+      "price": 87.8,
+      "change_pct": 3.56,
+      "as_of": "2026-12-18 21:59 UTC",
       "closes": [
         84.77999877929688,
         83.16999816894531,
         86.18000030517578,
         89.66000366210938,
-        87.1500015258789
+        90.0199966430664
       ],
       "name": "Brent Crude Oil Last Day Financ",
       "currency": "USD"
     }
   },
   "global:market:SI=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 42.725,
-      "change_pct": 2.38,
-      "as_of": "2026-12-18 10:03 UTC",
+      "price": 43.139,
+      "change_pct": 3.38,
+      "as_of": "2026-12-18 21:59 UTC",
       "closes": [
         41.72999954223633,
         42.9379997253418,
         41.38100051879883,
         43.321998596191406,
-        42.724998474121094
+        42.74599838256836
       ],
       "name": "Silver Mar 27",
       "currency": "USD"
     }
   },
   "global:market:HG=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 5.445,
-      "change_pct": 4.01,
-      "as_of": "2026-12-18 10:03 UTC",
+      "price": 5.45,
+      "change_pct": 4.11,
+      "as_of": "2026-12-18 21:59 UTC",
       "closes": [
         5.235000133514404,
         5.243500232696533,
         5.222499847412109,
         5.411499977111816,
-        5.445499897003174
+        5.382999897003174
       ],
       "name": "Copper Mar 27",
       "currency": "USD"
     }
   },
   "global:market:ZC=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
       "price": 441.25,
       "change_pct": 3.76,
-      "as_of": "2026-12-18 10:02 UTC",
+      "as_of": "2026-12-18 19:19 UTC",
       "closes": [
         425.25,
         443.75,
@@ -315555,152 +315536,154 @@
     }
   },
   "global:market:ZS=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 1265.75,
-      "change_pct": 0.94,
-      "as_of": "2026-12-18 10:03 UTC",
+      "price": 1269.0,
+      "change_pct": 1.2,
+      "as_of": "2026-12-18 19:19 UTC",
       "closes": [
         1254.0,
         1240.5,
         1242.0,
         1259.5,
-        1265.75
+        1271.25
       ],
-      "name": "Soybean Futures,Jan-2027",
+      "name": "Soybean Futures,Mar-2027",
       "currency": "USX"
     }
   },
   "global:market:NG=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 3.584,
-      "change_pct": -9.01,
-      "as_of": "2026-12-18 10:03 UTC",
+      "price": 3.571,
+      "change_pct": -9.34,
+      "as_of": "2026-12-18 21:59 UTC",
       "closes": [
         3.938999891281128,
         3.8519999980926514,
         3.8970000743865967,
         3.6070001125335693,
-        3.5840001106262207
+        3.571000099182129
       ],
       "name": "Natural Gas Jan 27",
       "currency": "USD"
     }
   },
   "global:market:ZW=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 549.0,
-      "change_pct": 3.83,
-      "as_of": "2026-12-18 10:02 UTC",
+      "price": 550.5,
+      "change_pct": 4.11,
+      "as_of": "2026-12-18 19:19 UTC",
       "closes": [
         528.75,
         562.75,
         546.25,
         552.5,
-        549.0
+        550.5
       ],
       "name": "Chicago SRW Wheat Futures,Mar-2",
       "currency": "USX"
     }
   },
   "global:market:KC=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 273.7,
-      "change_pct": -1.79,
-      "as_of": "2026-12-18 09:52 UTC",
+      "price": 279.3,
+      "change_pct": 0.22,
+      "as_of": "2026-12-18 18:29 UTC",
       "closes": [
         278.70001220703125,
         280.70001220703125,
         281.0,
         289.1000061035156,
-        273.70001220703125
+        294.29998779296875
       ],
-      "name": "Coffee Dec 26",
+      "name": "Coffee Mar 27",
       "currency": "USX"
     }
   },
   "global:market:PL=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 1294.7,
-      "change_pct": 2.37,
-      "as_of": "2026-12-18 10:02 UTC",
+      "price": 1320.6,
+      "change_pct": 4.42,
+      "as_of": "2026-12-18 21:59 UTC",
       "closes": [
         1264.699951171875,
         1305.5999755859375,
         1258.800048828125,
         1319.800048828125,
-        1294.699951171875
+        1321.0999755859375
       ],
       "name": "Platinum Jan 27",
       "currency": "USD"
     }
   },
   "global:market:PA=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 903.5,
-      "change_pct": 3.81,
-      "as_of": "2026-12-18 10:02 UTC",
+      "price": 918.3,
+      "change_pct": 5.52,
+      "as_of": "2026-12-18 21:57 UTC",
       "closes": [
         870.2999877929688,
         886.5999755859375,
         855.7000122070312,
         913.2000122070312,
-        903.5
+        908.0999755859375
       ],
       "name": "Palladium Mar 27",
       "currency": "USD"
     }
   },
   "global:market:SB=F": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 17.81,
-      "change_pct": 0.23,
-      "as_of": "2026-12-18 09:53 UTC",
+      "price": 17.76,
+      "change_pct": -0.06,
+      "as_of": "2026-12-18 17:59 UTC",
       "closes": [
         17.770000457763672,
         17.450000762939453,
         17.549999237060547,
         17.760000228881836,
-        17.809999465942383
+        17.75
       ],
       "name": "Sugar #11 Mar 27",
       "currency": "USX"
     }
   },
   "global:market:EURUSD=X": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:32Z",
     "data": {
-      "price": 1.072,
-      "change_pct": -0.6,
-      "as_of": "2026-12-18 10:12 UTC",
+      "price": 1.0669,
+      "change_pct": -1.08,
+      "as_of": "2026-12-19 05:34 UTC",
       "closes": [
         1.0784927606582642,
         1.0743216276168823,
         1.0759629011154175,
         1.0671675205230713,
-        1.0720411539077759
+        1.0730650424957275,
+        1.066894292831421
       ],
       "name": "EUR/USD",
       "currency": "USD"
     }
   },
   "global:market:USDINR=X": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:33Z",
     "data": {
       "price": 92.31,
       "change_pct": -0.08,
-      "as_of": "2026-12-18 10:02 UTC",
+      "as_of": "2026-12-19 03:30 UTC",
       "closes": [
         92.38099670410156,
         92.18289947509766,
         92.01000213623047,
         92.09519958496094,
+        92.29509735107422,
         92.30999755859375
       ],
       "name": "USD/INR",
@@ -315708,51 +315691,53 @@
     }
   },
   "global:market:USDCNY=X": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:33Z",
     "data": {
-      "price": 6.6932,
-      "change_pct": 0.23,
-      "as_of": "2026-12-18 10:12 UTC",
+      "price": 6.7034,
+      "change_pct": 0.38,
+      "as_of": "2026-12-19 03:30 UTC",
       "closes": [
         6.678100109100342,
         6.678100109100342,
         6.700399875640869,
         6.710999965667725,
-        6.69320011138916
+        6.7052001953125,
+        6.703400135040283
       ],
       "name": "USD/CNY",
       "currency": "CNY"
     }
   },
   "global:market:GBPUSD=X": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:33Z",
     "data": {
-      "price": 1.2781,
-      "change_pct": -1.05,
-      "as_of": "2026-12-18 10:12 UTC",
+      "price": 1.2772,
+      "change_pct": -1.12,
+      "as_of": "2026-12-19 05:34 UTC",
       "closes": [
         1.2917225360870361,
         1.2848516702651978,
         1.284059762954712,
         1.2760473489761353,
-        1.2781022787094116
+        1.2792304754257202,
+        1.2772045135498047
       ],
       "name": "GBP/USD",
       "currency": "USD"
     }
   },
   "global:market:USDJPY=X": {
-    "fetched_at": "2026-12-18T10:13:39Z",
+    "fetched_at": "2026-12-19T09:08:33Z",
     "data": {
-      "price": 161.506,
-      "change_pct": 0.06,
-      "as_of": "2026-12-18 10:13 UTC",
+      "price": 161.779,
+      "change_pct": 0.23,
+      "as_of": "2026-12-18 21:59 UTC",
       "closes": [
         161.41000366210938,
         161.76199340820312,
         161.79299926757812,
         162.1439971923828,
-        161.50599670410156
+        161.49600219726562
       ],
       "name": "USD/JPY",
       "currency": "JPY"
