@@ -1,6 +1,6 @@
 {
   "wb:IND:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-18T09:27:39Z",
+    "fetched_at": "2026-12-20T09:15:37Z",
     "points": [
       {
         "year": 2000,
@@ -109,7 +109,7 @@
     ]
   },
   "wb:IND:NY.GDP.PCAP.CD": {
-    "fetched_at": "2026-12-19T09:04:43Z",
+    "fetched_at": "2026-12-20T09:15:38Z",
     "points": [
       {
         "year": 2000,
@@ -201,24 +201,24 @@
       },
       {
         "year": 2022,
-        "value": 2279.98145719369
+        "value": 2285.16465192042
       },
       {
         "year": 2023,
-        "value": 2434.44826340989
+        "value": 2441.95535031146
       },
       {
         "year": 2024,
-        "value": 2591.9916607122
+        "value": 2591.27580724352
       },
       {
         "year": 2025,
-        "value": 2702.47987141553
+        "value": 2670.30209540351
       }
     ]
   },
   "wb:IND:NY.GDP.PCAP.KD.ZG": {
-    "fetched_at": "2026-12-17T09:40:46Z",
+    "fetched_at": "2026-12-20T09:15:39Z",
     "points": [
       {
         "year": 2000,
@@ -310,24 +310,24 @@
       },
       {
         "year": 2022,
-        "value": 6.76238601728318
+        "value": 7.00509423513817
       },
       {
         "year": 2023,
-        "value": 6.26741791597422
+        "value": 6.38077251668139
       },
       {
         "year": 2024,
-        "value": 6.14957446128288
+        "value": 6.24331959670741
       },
       {
         "year": 2025,
-        "value": 6.6165688365585
+        "value": 6.86650416497699
       }
     ]
   },
   "wb:IND:FP.CPI.TOTL.ZG": {
-    "fetched_at": "2026-12-19T09:04:46Z",
+    "fetched_at": "2026-12-20T09:16:06Z",
     "points": [
       {
         "year": 2000,
@@ -436,7 +436,7 @@
     ]
   },
   "wb:IND:SP.POP.TOTL": {
-    "fetched_at": "2026-12-19T09:04:48Z",
+    "fetched_at": "2026-12-20T09:16:06Z",
     "points": [
       {
         "year": 2000,
@@ -545,7 +545,7 @@
     ]
   },
   "wb:IND:SP.POP.GROW": {
-    "fetched_at": "2026-12-17T09:40:50Z",
+    "fetched_at": "2026-12-20T09:16:06Z",
     "points": [
       {
         "year": 2000,
@@ -654,7 +654,7 @@
     ]
   },
   "wb:IND:SP.URB.TOTL.IN.ZS": {
-    "fetched_at": "2026-12-17T09:40:50Z",
+    "fetched_at": "2026-12-20T09:16:07Z",
     "points": [
       {
         "year": 2000,
@@ -763,7 +763,7 @@
     ]
   },
   "wb:IND:SP.POP.1564.TO.ZS": {
-    "fetched_at": "2026-12-19T09:04:55Z",
+    "fetched_at": "2026-12-20T09:16:07Z",
     "points": [
       {
         "year": 2000,
@@ -872,7 +872,7 @@
     ]
   },
   "wb:IND:SP.DYN.LE00.IN": {
-    "fetched_at": "2026-12-19T09:04:55Z",
+    "fetched_at": "2026-12-20T09:16:07Z",
     "points": [
       {
         "year": 2000,
@@ -977,7 +977,7 @@
     ]
   },
   "wb:IND:SE.ADT.LITR.ZS": {
-    "fetched_at": "2026-12-19T09:04:56Z",
+    "fetched_at": "2026-12-20T09:16:08Z",
     "points": [
       {
         "year": 2001,
@@ -1034,7 +1034,7 @@
     ]
   },
   "wb:IND:NY.GDS.TOTL.ZS": {
-    "fetched_at": "2026-12-17T09:40:51Z",
+    "fetched_at": "2026-12-20T09:16:09Z",
     "points": [
       {
         "year": 2000,
@@ -1126,24 +1126,24 @@
       },
       {
         "year": 2022,
-        "value": 31.7941969900494
+        "value": 31.7228452235234
       },
       {
         "year": 2023,
-        "value": 32.8913417357203
+        "value": 32.8023209871546
       },
       {
         "year": 2024,
-        "value": 32.8269324325985
+        "value": 32.3133647912023
       },
       {
         "year": 2025,
-        "value": 32.559492763302
+        "value": 32.3142245068528
       }
     ]
   },
   "wb:IND:FS.AST.PRVT.GD.ZS": {
-    "fetched_at": "2026-12-17T09:40:51Z",
+    "fetched_at": "2026-12-20T09:16:09Z",
     "points": [
       {
         "year": 2000,
@@ -1235,24 +1235,24 @@
       },
       {
         "year": 2022,
-        "value": 38.1859763563586
+        "value": 38.0993631877543
       },
       {
         "year": 2023,
-        "value": 40.8940758962905
+        "value": 40.7683588632278
       },
       {
         "year": 2024,
-        "value": 41.6079694330612
+        "value": 41.6194638518181
       },
       {
         "year": 2025,
-        "value": 44.0305399373406
+        "value": 44.0437493892962
       }
     ]
   },
   "wb:IND:FR.INR.RINR": {
-    "fetched_at": "2026-12-19T09:05:03Z",
+    "fetched_at": "2026-12-20T09:16:10Z",
     "points": [
       {
         "year": 2000,
@@ -1349,7 +1349,7 @@
     ]
   },
   "wb:IND:BX.KLT.DINV.WD.GD.ZS": {
-    "fetched_at": "2026-12-17T09:40:51Z",
+    "fetched_at": "2026-12-20T09:16:10Z",
     "points": [
       {
         "year": 2000,
@@ -1441,24 +1441,24 @@
       },
       {
         "year": 2022,
-        "value": 1.53665241748393
+        "value": 1.53316699305273
       },
       {
         "year": 2023,
-        "value": 0.802254995836756
+        "value": 0.799788694407374
       },
       {
         "year": 2024,
-        "value": 0.721648483526777
+        "value": 0.721847842687487
       },
       {
         "year": 2025,
-        "value": 1.03111732367627
+        "value": 1.0435425329215
       }
     ]
   },
   "wb:IND:BN.CAB.XOKA.GD.ZS": {
-    "fetched_at": "2026-12-19T09:05:06Z",
+    "fetched_at": "2026-12-20T09:16:11Z",
     "points": [
       {
         "year": 2000,
@@ -1550,24 +1550,24 @@
       },
       {
         "year": 2022,
-        "value": -2.43238270956779
+        "value": -2.42686559585652
       },
       {
         "year": 2023,
-        "value": -0.912777939495826
+        "value": -0.909971867176464
       },
       {
         "year": 2024,
-        "value": -0.851289719084461
+        "value": -0.851524892313243
       },
       {
         "year": 2025,
-        "value": -0.511308076227287
+        "value": -0.517469460281285
       }
     ]
   },
   "wb:IND:FI.RES.TOTL.MO": {
-    "fetched_at": "2026-12-19T09:05:06Z",
+    "fetched_at": "2026-12-20T09:16:12Z",
     "points": [
       {
         "year": 2000,
@@ -1671,12 +1671,12 @@
       },
       {
         "year": 2025,
-        "value": 7.85087469673437
+        "value": 7.85087469673438
       }
     ]
   },
   "wb:IND:EG.ELC.ACCS.ZS": {
-    "fetched_at": "2026-12-18T09:46:27Z",
+    "fetched_at": "2026-12-20T09:16:13Z",
     "points": [
       {
         "year": 2000,
@@ -1781,27 +1781,27 @@
     ]
   },
   "wb:IND:IT.NET.USER.ZS": {
-    "fetched_at": "2026-12-19T09:05:13Z",
+    "fetched_at": "2026-12-20T09:16:13Z",
     "points": [
       {
         "year": 2000,
-        "value": 0.527532449930946
+        "value": 0.5275324499
       },
       {
         "year": 2001,
-        "value": 0.660146377009928
+        "value": 0.660146377
       },
       {
         "year": 2002,
-        "value": 1.53787558175083
+        "value": 1.5378755818
       },
       {
         "year": 2003,
-        "value": 1.68648997063625
+        "value": 1.6864899706
       },
       {
         "year": 2004,
-        "value": 1.97613649190559
+        "value": 1.9761364919
       },
       {
         "year": 2005,
@@ -1809,7 +1809,7 @@
       },
       {
         "year": 2006,
-        "value": 2.80549986534254
+        "value": 2.8054998653
       },
       {
         "year": 2007,
@@ -1857,7 +1857,7 @@
       },
       {
         "year": 2018,
-        "value": 20.0813000379384
+        "value": 20.0813000379
       },
       {
         "year": 2019,
@@ -1890,7 +1890,7 @@
     ]
   },
   "wb:IND:PA.NUS.FCRF": {
-    "fetched_at": "2026-12-19T09:05:17Z",
+    "fetched_at": "2026-12-20T09:16:14Z",
     "points": [
       {
         "year": 2000,
@@ -1999,7 +1999,7 @@
     ]
   },
   "wb:IND:SL.UEM.TOTL.ZS": {
-    "fetched_at": "2026-12-19T09:05:17Z",
+    "fetched_at": "2026-12-20T09:16:14Z",
     "points": [
       {
         "year": 2000,
@@ -2108,7 +2108,7 @@
     ]
   },
   "wb:IND:SI.POV.DDAY": {
-    "fetched_at": "2026-12-19T09:05:17Z",
+    "fetched_at": "2026-12-20T09:16:15Z",
     "points": [
       {
         "year": 2004,
@@ -2133,7 +2133,7 @@
     ]
   },
   "wb:WLD:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-18T09:52:07Z",
+    "fetched_at": "2026-12-20T09:16:15Z",
     "points": [
       {
         "year": 2000,
@@ -2242,7 +2242,7 @@
     ]
   },
   "wb:WLD:FP.CPI.TOTL.ZG": {
-    "fetched_at": "2026-12-17T09:41:03Z",
+    "fetched_at": "2026-12-20T09:16:15Z",
     "points": [
       {
         "year": 2000,
@@ -2351,7 +2351,7 @@
     ]
   },
   "wb:VNM:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-17T09:41:03Z",
+    "fetched_at": "2026-12-20T09:16:16Z",
     "points": [
       {
         "year": 2000,
@@ -2460,7 +2460,7 @@
     ]
   },
   "wb:IND:EN.ATM.PM25.MC.M3": {
-    "fetched_at": "2026-12-18T09:46:17Z",
+    "fetched_at": "2026-12-20T09:16:12Z",
     "points": [
       {
         "year": 2000,
@@ -2561,7 +2561,7 @@
     ]
   },
   "wb:IDN:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-19T09:05:27Z",
+    "fetched_at": "2026-12-20T09:16:16Z",
     "points": [
       {
         "year": 2000,
@@ -2670,7 +2670,7 @@
     ]
   },
   "wb:BRA:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-17T09:41:16Z",
+    "fetched_at": "2026-12-20T09:16:17Z",
     "points": [
       {
         "year": 2000,
@@ -2779,7 +2779,7 @@
     ]
   },
   "wb:MEX:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-18T09:57:48Z",
+    "fetched_at": "2026-12-20T09:16:17Z",
     "points": [
       {
         "year": 2000,
@@ -2909,7 +2909,7 @@
     }
   },
   "global:ecb:exr:USD": {
-    "fetched_at": "2026-12-19T09:05:44Z",
+    "fetched_at": "2026-12-20T09:16:22Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3058,7 +3058,7 @@
     ]
   },
   "global:ecb:exr:GBP": {
-    "fetched_at": "2026-12-19T09:05:46Z",
+    "fetched_at": "2026-12-20T09:16:25Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3207,7 +3207,7 @@
     ]
   },
   "global:ecb:exr:JPY": {
-    "fetched_at": "2026-12-19T09:05:51Z",
+    "fetched_at": "2026-12-20T09:16:29Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3356,7 +3356,7 @@
     ]
   },
   "global:ecb:exr:INR": {
-    "fetched_at": "2026-12-19T09:05:58Z",
+    "fetched_at": "2026-12-20T09:16:32Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3505,7 +3505,7 @@
     ]
   },
   "global:ecb:exr:CNY": {
-    "fetched_at": "2026-12-19T09:06:04Z",
+    "fetched_at": "2026-12-20T09:16:34Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3654,7 +3654,7 @@
     ]
   },
   "global:ecb:exr:AUD": {
-    "fetched_at": "2026-12-19T09:06:13Z",
+    "fetched_at": "2026-12-20T09:16:37Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3803,7 +3803,7 @@
     ]
   },
   "global:ecb:exr:CAD": {
-    "fetched_at": "2026-12-19T09:06:19Z",
+    "fetched_at": "2026-12-20T09:16:40Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3952,7 +3952,7 @@
     ]
   },
   "global:ecb:exr:CHF": {
-    "fetched_at": "2026-12-19T09:06:25Z",
+    "fetched_at": "2026-12-20T09:16:42Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4101,7 +4101,7 @@
     ]
   },
   "global:ecb:exr:BRL": {
-    "fetched_at": "2026-12-19T09:06:31Z",
+    "fetched_at": "2026-12-20T09:16:47Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4250,7 +4250,7 @@
     ]
   },
   "global:ecb:exr:MXN": {
-    "fetched_at": "2026-12-19T09:06:36Z",
+    "fetched_at": "2026-12-20T09:16:50Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4399,7 +4399,7 @@
     ]
   },
   "global:ecb:exr:ZAR": {
-    "fetched_at": "2026-12-19T09:06:43Z",
+    "fetched_at": "2026-12-20T09:16:51Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4548,7 +4548,7 @@
     ]
   },
   "global:ecb:exr:KRW": {
-    "fetched_at": "2026-12-19T09:06:50Z",
+    "fetched_at": "2026-12-20T09:16:54Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4697,7 +4697,7 @@
     ]
   },
   "global:ecb:exr:SGD": {
-    "fetched_at": "2026-12-19T09:06:55Z",
+    "fetched_at": "2026-12-20T09:16:56Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4846,7 +4846,7 @@
     ]
   },
   "global:bis:WS_CBPOL": {
-    "fetched_at": "2026-12-19T09:06:57Z",
+    "fetched_at": "2026-12-20T09:16:58Z",
     "data": [
       {
         "FREQ": "D",
@@ -44835,7 +44835,7 @@
     ]
   },
   "global:bis:WS_DSR": {
-    "fetched_at": "2026-12-19T09:06:58Z",
+    "fetched_at": "2026-12-20T09:16:59Z",
     "data": [
       {
         "FREQ": "Q",
@@ -68600,7 +68600,7 @@
     ]
   },
   "global:bis:WS_CREDIT_GAP": {
-    "fetched_at": "2026-12-19T09:06:59Z",
+    "fetched_at": "2026-12-20T09:17:00Z",
     "data": [
       {
         "FREQ": "Q",
@@ -125629,7 +125629,7 @@
     ]
   },
   "global:bis:WS_EER": {
-    "fetched_at": "2026-12-19T09:07:01Z",
+    "fetched_at": "2026-12-20T09:17:01Z",
     "data": [
       {
         "FREQ": "M",
@@ -223194,7 +223194,7 @@
     ]
   },
   "global:wb:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-19T09:07:02Z",
+    "fetched_at": "2026-12-20T09:17:02Z",
     "data": [
       {
         "iso3": "AUS",
@@ -224543,7 +224543,7 @@
     ]
   },
   "global:wb:FP.CPI.TOTL.ZG": {
-    "fetched_at": "2026-12-18T10:00:22Z",
+    "fetched_at": "2026-12-20T09:17:03Z",
     "data": [
       {
         "iso3": "AUS",
@@ -225886,85 +225886,91 @@
     ]
   },
   "global:wb:GC.DOD.TOTL.GD.ZS": {
-    "fetched_at": "2026-12-19T09:08:30Z",
+    "fetched_at": "2026-12-20T09:17:24Z",
     "data": [
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2022,
-        "value": 57.8834285733848
+        "value": 57.6958167217672
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2021,
-        "value": 69.836773674895
+        "value": 69.5522479051733
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2020,
-        "value": 69.0656538994855
+        "value": 68.7173351048078
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2019,
-        "value": 59.9837867004913
+        "value": 59.7876223491028
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2018,
-        "value": 54.3001380799371
+        "value": 54.054879132168
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2017,
-        "value": 53.1037976577229
+        "value": 52.9066747663256
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2016,
-        "value": 54.463570652249
+        "value": 54.2421946896724
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2015,
-        "value": 46.293292747612
+        "value": 46.1137902494296
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2014,
-        "value": 41.5409287207942
+        "value": 41.4745206164005
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2013,
-        "value": 37.4031396926122
+        "value": 37.3383178198627
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2012,
-        "value": 39.3096720165071
+        "value": 39.2120959984737
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2011,
-        "value": 30.0025299553744
+        "value": 29.9473474507075
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2010,
-        "value": 28.5706752868622
+        "value": 28.5359581787387
+      },
+      {
+        "iso3": "BRA",
+        "name": "Brazil",
+        "year": 2025,
+        "value": 90.7045109014234
       },
       {
         "iso3": "BRA",
@@ -226059,6 +226065,12 @@
       {
         "iso3": "CAN",
         "name": "Canada",
+        "year": 2025,
+        "value": 66.1558699357247
+      },
+      {
+        "iso3": "CAN",
+        "name": "Canada",
         "year": 2024,
         "value": 64.1314232901439
       },
@@ -226149,92 +226161,98 @@
       {
         "iso3": "GBR",
         "name": "United Kingdom",
+        "year": 2025,
+        "value": 131.590353262208
+      },
+      {
+        "iso3": "GBR",
+        "name": "United Kingdom",
         "year": 2024,
-        "value": 130.735888365813
+        "value": 129.836210606035
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2023,
-        "value": 136.142431919028
+        "value": 135.317660276036
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2022,
-        "value": 138.215904304967
+        "value": 137.564503347863
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2021,
-        "value": 183.804848939919
+        "value": 182.873373178781
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2020,
-        "value": 194.682828796265
+        "value": 193.904994490388
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2019,
-        "value": 158.972569875821
+        "value": 158.235786082469
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2018,
-        "value": 156.766820519267
+        "value": 156.385573698238
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2017,
-        "value": 160.141177233502
+        "value": 159.823107766801
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2016,
-        "value": 155.581504971929
+        "value": 155.519754598902
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2015,
-        "value": 147.063146778865
+        "value": 146.997335296435
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2014,
-        "value": 149.584281299965
+        "value": 149.445130520858
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2013,
-        "value": 141.033172505075
+        "value": 140.756862718846
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2012,
-        "value": 146.371335905972
+        "value": 146.244433328188
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2011,
-        "value": 143.125971214621
+        "value": 143.071910526669
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2010,
-        "value": 130.497283454602
+        "value": 130.540505069015
       },
       {
         "iso3": "IND",
@@ -226294,25 +226312,25 @@
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2024,
-        "value": 47.8141426119509
+        "value": 47.6771484743774
       },
       {
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2023,
-        "value": 48.5543799702909
+        "value": 48.5767979763096
       },
       {
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2022,
-        "value": 47.6110651856141
+        "value": 47.5213407933977
       },
       {
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2021,
-        "value": 45.8328934501884
+        "value": 45.7956495336031
       },
       {
         "iso3": "KOR",
@@ -226372,13 +226390,13 @@
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2024,
-        "value": 50.270950655733
+        "value": 50.1571062670546
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2023,
-        "value": 45.1534859576172
+        "value": 45.1468795524664
       },
       {
         "iso3": "MEX",
@@ -226390,25 +226408,31 @@
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2021,
-        "value": 44.860955801458
+        "value": 44.8609558031388
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2020,
-        "value": 45.8373464207273
+        "value": 45.8373464169213
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2019,
-        "value": 41.3273940594335
+        "value": 41.3273940660138
+      },
+      {
+        "iso3": "USA",
+        "name": "United States",
+        "year": 2025,
+        "value": 117.610178194783
       },
       {
         "iso3": "USA",
         "name": "United States",
         "year": 2024,
-        "value": 115.788609964778
+        "value": 116.235397943198
       },
       {
         "iso3": "USA",
@@ -226498,43 +226522,43 @@
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2024,
-        "value": 82.7627080034486
+        "value": 78.9836369154339
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2023,
-        "value": 79.4140619824567
+        "value": 75.9228143407998
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2022,
-        "value": 76.2333180266081
+        "value": 72.7015570450108
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2021,
-        "value": 74.0826080051444
+        "value": 71.0233237342332
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2020,
-        "value": 75.7255090793216
+        "value": 72.6207877388018
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2019,
-        "value": 64.5892781351104
+        "value": 62.192677661555
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2018,
-        "value": 59.1023114070608
+        "value": 57.1038368714565
       },
       {
         "iso3": "ZAF",
@@ -226557,7 +226581,7 @@
     ]
   },
   "global:wb:BN.GSR.GNFS.CD": {
-    "fetched_at": "2026-12-18T10:02:14Z",
+    "fetched_at": "2026-12-20T09:17:06Z",
     "data": [
       {
         "iso3": "AUS",
@@ -293986,7 +294010,7 @@
     ]
   },
   "global:wb:PA.NUS.FCRF": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-20T09:17:25Z",
     "data": [
       {
         "iso3": "AUS",
@@ -295335,7 +295359,7 @@
     ]
   },
   "global:wb:PA.NUS.PPP": {
-    "fetched_at": "2026-12-18T10:13:38Z",
+    "fetched_at": "2026-12-20T09:17:25Z",
     "data": [
       {
         "iso3": "AUS",
@@ -296684,7 +296708,7 @@
     ]
   },
   "global:wb:JI.WAG.GNDR": {
-    "fetched_at": "2026-12-19T09:07:28Z",
+    "fetched_at": "2026-12-20T09:17:23Z",
     "data": [
       {
         "iso3": "",
@@ -297157,7 +297181,7 @@
     ]
   },
   "global:wb:FB.BNK.CAPA.ZS": {
-    "fetched_at": "2026-12-19T09:07:28Z",
+    "fetched_at": "2026-12-20T09:17:23Z",
     "data": [
       {
         "iso3": "AUS",
@@ -298320,7 +298344,7 @@
     ]
   },
   "global:wb:FB.AST.NPER.ZS": {
-    "fetched_at": "2026-12-19T09:07:28Z",
+    "fetched_at": "2026-12-20T09:17:23Z",
     "data": [
       {
         "iso3": "AUS",
@@ -299543,7 +299567,7 @@
     ]
   },
   "global:wb:GFDD.DI.09": {
-    "fetched_at": "2026-12-17T09:43:51Z",
+    "fetched_at": "2026-12-20T09:17:24Z",
     "data": [
       {
         "iso3": "AUS",
@@ -300430,7 +300454,7 @@
     ]
   },
   "global:wb:GFDD.DI.10": {
-    "fetched_at": "2026-12-17T09:44:03Z",
+    "fetched_at": "2026-12-20T09:17:24Z",
     "data": [
       {
         "iso3": "AUS",
@@ -301329,103 +301353,103 @@
     ]
   },
   "global:wb:CM.MKT.LCAP.GD.ZS": {
-    "fetched_at": "2026-12-19T09:08:30Z",
+    "fetched_at": "2026-12-20T09:17:25Z",
     "data": [
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2025,
-        "value": 113.866833517244
+        "value": 113.464365110931
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2024,
-        "value": 98.8664833716782
+        "value": 98.7470300563388
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2023,
-        "value": 103.129214204538
+        "value": 102.878984394218
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2022,
-        "value": 99.0295271142089
+        "value": 98.7085524690538
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2021,
-        "value": 120.939358825633
+        "value": 120.446633255009
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2020,
-        "value": 129.041410738388
+        "value": 128.390616224557
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2019,
-        "value": 106.382445195033
+        "value": 106.034543795193
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2018,
-        "value": 88.1139234839412
+        "value": 87.7159368687753
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2017,
-        "value": 113.342362733756
+        "value": 112.921632480076
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2016,
-        "value": 104.696759321256
+        "value": 104.271202465621
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2015,
-        "value": 87.4910333564071
+        "value": 87.1517863915896
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2014,
-        "value": 87.3891932530615
+        "value": 87.2494912568101
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2013,
-        "value": 86.2490256648578
+        "value": 86.0995509573234
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2012,
-        "value": 89.3185156366129
+        "value": 89.096805694876
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2011,
-        "value": 85.405471522459
+        "value": 85.2483885085306
       },
       {
         "iso3": "AUS",
         "name": "Australia",
         "year": 2010,
-        "value": 126.195790298749
+        "value": 126.042445904452
       },
       {
         "iso3": "BRA",
@@ -301527,7 +301551,7 @@
         "iso3": "CAN",
         "name": "Canada",
         "year": 2025,
-        "value": 199.199604436686
+        "value": 199.089608312757
       },
       {
         "iso3": "CAN",
@@ -301719,91 +301743,91 @@
         "iso3": "DEU",
         "name": "Germany",
         "year": 2025,
-        "value": 57.3881572341157
+        "value": 56.6305343835138
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2024,
-        "value": 43.6283922696023
+        "value": 43.0518769993071
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2023,
-        "value": 47.7411977532533
+        "value": 47.3415339599662
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2022,
-        "value": 44.9810563246043
+        "value": 44.7428399754685
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2021,
-        "value": 57.4718950080433
+        "value": 56.995940810462
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2020,
-        "value": 57.9517289387954
+        "value": 57.5026354092482
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2019,
-        "value": 52.9855978284666
+        "value": 52.6825149008408
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2018,
-        "value": 43.2795387525403
+        "value": 43.0719573122159
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2017,
-        "value": 60.079981755637
+        "value": 59.8510362028092
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2016,
-        "value": 48.5197743240464
+        "value": 48.3735278241976
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2015,
-        "value": 50.0949082078409
+        "value": 49.9789878723838
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2014,
-        "value": 43.8485684872249
+        "value": 43.7898781627616
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2013,
-        "value": 50.8561638490348
+        "value": 50.8029944624048
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2012,
-        "value": 41.3268938999697
+        "value": 41.306235470067
       },
       {
         "iso3": "DEU",
         "name": "Germany",
         "year": 2011,
-        "value": 30.978859078058
+        "value": 30.9754761340081
       },
       {
         "iso3": "DEU",
@@ -301869,49 +301893,49 @@
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2022,
-        "value": 97.3198877208869
+        "value": 96.9514573899966
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2021,
-        "value": 118.935321441875
+        "value": 118.415550705903
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2014,
-        "value": 115.736607371526
+        "value": 115.616247386918
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2013,
-        "value": 141.115984497304
+        "value": 140.839512467232
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2012,
-        "value": 121.028819426289
+        "value": 120.923888573015
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2011,
-        "value": 109.592307961893
+        "value": 109.550913409162
       },
       {
         "iso3": "GBR",
         "name": "United Kingdom",
         "year": 2010,
-        "value": 107.61553654272
+        "value": 107.651179562269
       },
       {
         "iso3": "IDN",
         "name": "Indonesia",
         "year": 2025,
-        "value": 65.6860990677901
+        "value": 65.6860990686671
       },
       {
         "iso3": "IDN",
@@ -302007,25 +302031,25 @@
         "iso3": "IND",
         "name": "India",
         "year": 2025,
-        "value": 266.92119852826
+        "value": 270.137662520812
       },
       {
         "iso3": "IND",
         "name": "India",
         "year": 2024,
-        "value": 136.443816484113
+        "value": 136.481509800678
       },
       {
         "iso3": "IND",
         "name": "India",
         "year": 2023,
-        "value": 123.971644540276
+        "value": 123.590529501143
       },
       {
         "iso3": "IND",
         "name": "India",
         "year": 2022,
-        "value": 104.228639351922
+        "value": 103.992228669913
       },
       {
         "iso3": "IND",
@@ -302199,31 +302223,31 @@
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2025,
-        "value": 147.228388896705
+        "value": 146.495061737781
       },
       {
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2024,
-        "value": 83.0488083580649
+        "value": 82.810862025536
       },
       {
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2023,
-        "value": 106.678084519135
+        "value": 106.727338776779
       },
       {
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2022,
-        "value": 91.393869563349
+        "value": 91.221635244144
       },
       {
         "iso3": "KOR",
         "name": "Korea, Rep.",
         "year": 2021,
-        "value": 114.227598704334
+        "value": 114.134777090039
       },
       {
         "iso3": "KOR",
@@ -302295,13 +302319,13 @@
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2025,
-        "value": 30.5792121017984
+        "value": 30.539251104646
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2023,
-        "value": 32.1368092160905
+        "value": 32.132107280516
       },
       {
         "iso3": "MEX",
@@ -302313,43 +302337,43 @@
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2021,
-        "value": 34.917080456491
+        "value": 34.9170804577993
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2020,
-        "value": 35.6461742178569
+        "value": 35.646174214897
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2017,
-        "value": 35.0225076524466
+        "value": 35.0225076462304
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2016,
-        "value": 31.5409987585363
+        "value": 31.5409987570169
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2015,
-        "value": 33.153804844908
+        "value": 33.1538048397354
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2014,
-        "value": 35.1955004558889
+        "value": 35.1955004597699
       },
       {
         "iso3": "MEX",
         "name": "Mexico",
         "year": 2013,
-        "value": 39.6264320772738
+        "value": 39.6264320749366
       },
       {
         "iso3": "MEX",
@@ -302469,49 +302493,49 @@
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2025,
-        "value": 327.242669013285
+        "value": 310.887047480623
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2024,
-        "value": 245.720967230413
+        "value": 234.500974248299
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2023,
-        "value": 268.934860421172
+        "value": 257.111788111734
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2022,
-        "value": 287.477798160284
+        "value": 274.159436885971
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2021,
-        "value": 272.152558910335
+        "value": 260.913861121715
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2020,
-        "value": 311.126474477926
+        "value": 298.370389815616
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2019,
-        "value": 271.322875855492
+        "value": 261.25537624044
       },
       {
         "iso3": "ZAF",
         "name": "South Africa",
         "year": 2018,
-        "value": 213.52368956176
+        "value": 206.303639344122
       },
       {
         "iso3": "ZAF",
@@ -302564,7 +302588,7 @@
     ]
   },
   "global:wb:CM.MKT.TRNR": {
-    "fetched_at": "2026-12-19T09:08:31Z",
+    "fetched_at": "2026-12-20T09:17:25Z",
     "data": [
       {
         "iso3": "AUS",
@@ -303721,11 +303745,11 @@
     ]
   },
   "global:pink:url": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-20T09:17:25Z",
     "data": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
   },
   "global:pink:prices": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-20T09:17:25Z",
     "data": [
       {
         "key": "pink-crude-oil-average",
@@ -315331,7 +315355,7 @@
     }
   },
   "global:market:^NSEI": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-20T09:17:27Z",
     "data": {
       "price": 25728.55,
       "change_pct": -0.78,

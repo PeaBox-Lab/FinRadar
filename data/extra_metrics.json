@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:08:33Z",
+  "generated_at": "2026-12-20T09:17:30Z",
   "methodology": "Public official APIs first. Derived values are computed from the series listed in this file; Yahoo Finance market snapshots are secondary, delayed references.",
   "series": [
     {
@@ -123,8 +123,7 @@
       ],
       "latest_year": 2025,
       "latest_value": 7.81882437165595,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "status": "live"
     },
     {
       "code": "NY.GDP.PCAP.CD",
@@ -230,23 +229,23 @@
         },
         {
           "year": 2022,
-          "value": 2279.98145719369
+          "value": 2285.16465192042
         },
         {
           "year": 2023,
-          "value": 2434.44826340989
+          "value": 2441.95535031146
         },
         {
           "year": 2024,
-          "value": 2591.9916607122
+          "value": 2591.27580724352
         },
         {
           "year": 2025,
-          "value": 2702.47987141553
+          "value": 2670.30209540351
         }
       ],
       "latest_year": 2025,
-      "latest_value": 2702.47987141553,
+      "latest_value": 2670.30209540351,
       "status": "live"
     },
     {
@@ -353,25 +352,24 @@
         },
         {
           "year": 2022,
-          "value": 6.76238601728318
+          "value": 7.00509423513817
         },
         {
           "year": 2023,
-          "value": 6.26741791597422
+          "value": 6.38077251668139
         },
         {
           "year": 2024,
-          "value": 6.14957446128288
+          "value": 6.24331959670741
         },
         {
           "year": 2025,
-          "value": 6.6165688365585
+          "value": 6.86650416497699
         }
       ],
       "latest_year": 2025,
-      "latest_value": 6.6165688365585,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "latest_value": 6.86650416497699,
+      "status": "live"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
@@ -740,8 +738,7 @@
       ],
       "latest_year": 2025,
       "latest_value": 0.887183543977214,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "status": "live"
     },
     {
       "code": "SP.URB.TOTL.IN.ZS",
@@ -864,8 +861,7 @@
       ],
       "latest_year": 2025,
       "latest_value": 35.689155772396,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "status": "live"
     },
     {
       "code": "SP.POP.1564.TO.ZS",
@@ -1284,25 +1280,24 @@
         },
         {
           "year": 2022,
-          "value": 31.7941969900494
+          "value": 31.7228452235234
         },
         {
           "year": 2023,
-          "value": 32.8913417357203
+          "value": 32.8023209871546
         },
         {
           "year": 2024,
-          "value": 32.8269324325985
+          "value": 32.3133647912023
         },
         {
           "year": 2025,
-          "value": 32.559492763302
+          "value": 32.3142245068528
         }
       ],
       "latest_year": 2025,
-      "latest_value": 32.559492763302,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "latest_value": 32.3142245068528,
+      "status": "live"
     },
     {
       "code": "FS.AST.PRVT.GD.ZS",
@@ -1408,25 +1403,24 @@
         },
         {
           "year": 2022,
-          "value": 38.1859763563586
+          "value": 38.0993631877543
         },
         {
           "year": 2023,
-          "value": 40.8940758962905
+          "value": 40.7683588632278
         },
         {
           "year": 2024,
-          "value": 41.6079694330612
+          "value": 41.6194638518181
         },
         {
           "year": 2025,
-          "value": 44.0305399373406
+          "value": 44.0437493892962
         }
       ],
       "latest_year": 2025,
-      "latest_value": 44.0305399373406,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "latest_value": 44.0437493892962,
+      "status": "live"
     },
     {
       "code": "FR.INR.RINR",
@@ -1643,25 +1637,24 @@
         },
         {
           "year": 2022,
-          "value": 1.53665241748393
+          "value": 1.53316699305273
         },
         {
           "year": 2023,
-          "value": 0.802254995836756
+          "value": 0.799788694407374
         },
         {
           "year": 2024,
-          "value": 0.721648483526777
+          "value": 0.721847842687487
         },
         {
           "year": 2025,
-          "value": 1.03111732367627
+          "value": 1.0435425329215
         }
       ],
       "latest_year": 2025,
-      "latest_value": 1.03111732367627,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "latest_value": 1.0435425329215,
+      "status": "live"
     },
     {
       "code": "BN.CAB.XOKA.GD.ZS",
@@ -1767,23 +1760,23 @@
         },
         {
           "year": 2022,
-          "value": -2.43238270956779
+          "value": -2.42686559585652
         },
         {
           "year": 2023,
-          "value": -0.912777939495826
+          "value": -0.909971867176464
         },
         {
           "year": 2024,
-          "value": -0.851289719084461
+          "value": -0.851524892313243
         },
         {
           "year": 2025,
-          "value": -0.511308076227287
+          "value": -0.517469460281285
         }
       ],
       "latest_year": 2025,
-      "latest_value": -0.511308076227287,
+      "latest_value": -0.517469460281285,
       "status": "live"
     },
     {
@@ -1902,11 +1895,11 @@
         },
         {
           "year": 2025,
-          "value": 7.85087469673437
+          "value": 7.85087469673438
         }
       ],
       "latest_year": 2025,
-      "latest_value": 7.85087469673437,
+      "latest_value": 7.85087469673438,
       "status": "live"
     },
     {
@@ -2022,8 +2015,7 @@
       ],
       "latest_year": 2023,
       "latest_value": 54.0522242217331,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "status": "live"
     },
     {
       "code": "EG.ELC.ACCS.ZS",
@@ -2142,8 +2134,7 @@
       ],
       "latest_year": 2024,
       "latest_value": 99.9,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "status": "live"
     },
     {
       "code": "IT.NET.USER.ZS",
@@ -2161,23 +2152,23 @@
       "points": [
         {
           "year": 2000,
-          "value": 0.527532449930946
+          "value": 0.5275324499
         },
         {
           "year": 2001,
-          "value": 0.660146377009928
+          "value": 0.660146377
         },
         {
           "year": 2002,
-          "value": 1.53787558175083
+          "value": 1.5378755818
         },
         {
           "year": 2003,
-          "value": 1.68648997063625
+          "value": 1.6864899706
         },
         {
           "year": 2004,
-          "value": 1.97613649190559
+          "value": 1.9761364919
         },
         {
           "year": 2005,
@@ -2185,7 +2176,7 @@
         },
         {
           "year": 2006,
-          "value": 2.80549986534254
+          "value": 2.8054998653
         },
         {
           "year": 2007,
@@ -2233,7 +2224,7 @@
         },
         {
           "year": 2018,
-          "value": 20.0813000379384
+          "value": 20.0813000379
         },
         {
           "year": 2019,
@@ -2674,8 +2665,7 @@
       ],
       "latest_year": 2025,
       "latest_value": 2.94930181793272,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "status": "live"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
@@ -2798,8 +2788,7 @@
       ],
       "latest_year": 2025,
       "latest_value": 3.17253034260247,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "status": "live"
     },
     {
       "code": "NY.GDP.MKTP.KD.ZG",
@@ -2922,8 +2911,7 @@
       ],
       "latest_year": 2025,
       "latest_value": 8.01882998978245,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "status": "live"
     },
     {
       "code": "NY.GDP.MKTP.KD.ZG",
@@ -3169,8 +3157,7 @@
       ],
       "latest_year": 2025,
       "latest_value": 2.2857464902475,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "status": "live"
     },
     {
       "code": "NY.GDP.MKTP.KD.ZG",
@@ -3293,8 +3280,7 @@
       ],
       "latest_year": 2025,
       "latest_value": 0.49702770288711,
-      "status": "cached",
-      "fetch_error": "HTTP Error 502: Bad Gateway"
+      "status": "live"
     }
   ],
   "census": {
@@ -3436,7 +3422,7 @@
       "id": "urbanisation_productivity_ratio",
       "name": "Urbanisation productivity ratio",
       "sector": "housing",
-      "value": 21.33,
+      "value": 22.13,
       "unit": "\u00d7",
       "formula": "GDP per capita growth (%) \u00f7 change in urban share (pp)",
       "definition": "Output growth generated for each percentage-point shift of population into towns and cities.",
@@ -3453,7 +3439,7 @@
       "id": "credit_savings_gap",
       "name": "Credit\u2013savings gap",
       "sector": "financials",
-      "value": 11.47,
+      "value": 11.73,
       "unit": "pp of GDP",
       "formula": "Domestic credit to private sector (% GDP) \u2212 gross domestic savings (% GDP)",
       "definition": "How far private credit extends beyond the nation's own savings, indicating reliance on other funding sources.",
@@ -3470,7 +3456,7 @@
       "id": "credit_per_person",
       "name": "Private credit per person",
       "sector": "financials",
-      "value": 1189.92,
+      "value": 1176.1,
       "unit": "USD",
       "formula": "Domestic credit (% GDP) \u00d7 GDP per capita (current US$) \u00f7 100",
       "definition": "Approximate financial depth available per resident.",
@@ -3487,7 +3473,7 @@
       "id": "external_resilience_score",
       "name": "External resilience score",
       "sector": "economy",
-      "value": 48.05,
+      "value": 48.1,
       "unit": "0\u2013100",
       "formula": "Average z-score of FDI (% GDP), current account (% GDP) and reserve cover (months), scaled to 0\u2013100",
       "definition": "Composite of the three external buffers that help an economy absorb a sudden stop in capital flows.",
@@ -3554,7 +3540,7 @@
       "id": "digital_growth_elasticity",
       "name": "Digital growth elasticity",
       "sector": "commerce",
-      "value": 1.31,
+      "value": 1.36,
       "unit": "\u00d7",
       "formula": "GDP per capita growth (%) \u00f7 change in internet users (% of population, pp)",
       "definition": "Output growth associated with each percentage-point increase in internet adoption.",
@@ -3652,7 +3638,7 @@
       "factor": "income/education",
       "a": "GDP per capita (current US$)",
       "b": "Literacy rate (ages 15+)",
-      "coefficient": 0.971,
+      "coefficient": 0.973,
       "observations": 13,
       "period": "2001\u20132025",
       "interpretation": "A strong moves with the other factor over the overlapping period. Correlation is not causation."
@@ -3663,7 +3649,7 @@
       "factor": "income/environment",
       "a": "GDP per capita (current US$)",
       "b": "Fine particulate matter (PM2.5)",
-      "coefficient": 0.625,
+      "coefficient": 0.624,
       "observations": 24,
       "period": "2000\u20132023",
       "interpretation": "A moderate moves with the other factor over the overlapping period. Correlation is not causation."
@@ -3758,7 +3744,7 @@
     }
   ],
   "global": {
-    "generated_at": "2026-12-19T09:08:33Z",
+    "generated_at": "2026-12-20T09:17:30Z",
     "methodology": "Official-first curated feeds. ECB, BIS, IMF, WTO and World Bank values are published by those institutions. Yahoo Finance quotes are secondary, delayed market references clearly labelled as such. Derived KPIs are calculated here.",
     "sections": [
       {
@@ -16044,7 +16030,7 @@
         "source_url": "https://www.imf.org/external/datamapper/api/v2",
         "definition": "Annual percentage change of the consumer price index.",
         "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
-        "status": "cached",
+        "status": "live",
         "items": [
           {
             "key": "imf-pcpipch-australia",
@@ -16056,7 +16042,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16137,7 +16123,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16218,7 +16204,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16299,7 +16285,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16380,7 +16366,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16461,7 +16447,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16542,7 +16528,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16623,7 +16609,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16704,7 +16690,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16785,7 +16771,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16866,7 +16852,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -16947,7 +16933,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -17028,7 +17014,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -17109,7 +17095,7 @@
             "guide": "Use the WEO value for medium-term context; national releases are usually more timely.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -17176,8 +17162,7 @@
             "latest_value": 2.94952520485207,
             "change_pct": -28.35
           }
-        ],
-        "status_note": "HTTP Error 403: Forbidden \u2014 World Bank equivalent shown \u2014 last-known-good values shown"
+        ]
       },
       {
         "id": "imf-ggxwdg_ngdp",
@@ -17204,60 +17189,60 @@
             "points": [
               {
                 "period": "2010",
-                "value": 28.5706752868622
+                "value": 28.5359581787387
               },
               {
                 "period": "2011",
-                "value": 30.0025299553744
+                "value": 29.9473474507075
               },
               {
                 "period": "2012",
-                "value": 39.3096720165071
+                "value": 39.2120959984737
               },
               {
                 "period": "2013",
-                "value": 37.4031396926122
+                "value": 37.3383178198627
               },
               {
                 "period": "2014",
-                "value": 41.5409287207942
+                "value": 41.4745206164005
               },
               {
                 "period": "2015",
-                "value": 46.293292747612
+                "value": 46.1137902494296
               },
               {
                 "period": "2016",
-                "value": 54.463570652249
+                "value": 54.2421946896724
               },
               {
                 "period": "2017",
-                "value": 53.1037976577229
+                "value": 52.9066747663256
               },
               {
                 "period": "2018",
-                "value": 54.3001380799371
+                "value": 54.054879132168
               },
               {
                 "period": "2019",
-                "value": 59.9837867004913
+                "value": 59.7876223491028
               },
               {
                 "period": "2020",
-                "value": 69.0656538994855
+                "value": 68.7173351048078
               },
               {
                 "period": "2021",
-                "value": 69.836773674895
+                "value": 69.5522479051733
               },
               {
                 "period": "2022",
-                "value": 57.8834285733848
+                "value": 57.6958167217672
               }
             ],
             "latest_period": "2022",
-            "latest_value": 57.8834285733848,
-            "change_pct": -17.12
+            "latest_value": 57.6958167217672,
+            "change_pct": -17.05
           },
           {
             "key": "imf-ggxwdg_ngdp-brazil",
@@ -17330,11 +17315,15 @@
               {
                 "period": "2024",
                 "value": 81.8554431191023
+              },
+              {
+                "period": "2025",
+                "value": 90.7045109014234
               }
             ],
-            "latest_period": "2024",
-            "latest_value": 81.8554431191023,
-            "change_pct": -1.42
+            "latest_period": "2025",
+            "latest_value": 90.7045109014234,
+            "change_pct": 10.81
           },
           {
             "key": "imf-ggxwdg_ngdp-canada",
@@ -17407,11 +17396,15 @@
               {
                 "period": "2024",
                 "value": 64.1314232901439
+              },
+              {
+                "period": "2025",
+                "value": 66.1558699357247
               }
             ],
-            "latest_period": "2024",
-            "latest_value": 64.1314232901439,
-            "change_pct": 6.08
+            "latest_period": "2025",
+            "latest_value": 66.1558699357247,
+            "change_pct": 3.16
           },
           {
             "key": "imf-ggxwdg_ngdp-india",
@@ -17480,15 +17473,15 @@
             "points": [
               {
                 "period": "2019",
-                "value": 41.3273940594335
+                "value": 41.3273940660138
               },
               {
                 "period": "2020",
-                "value": 45.8373464207273
+                "value": 45.8373464169213
               },
               {
                 "period": "2021",
-                "value": 44.860955801458
+                "value": 44.8609558031388
               },
               {
                 "period": "2022",
@@ -17496,16 +17489,16 @@
               },
               {
                 "period": "2023",
-                "value": 45.1534859576172
+                "value": 45.1468795524664
               },
               {
                 "period": "2024",
-                "value": 50.270950655733
+                "value": 50.1571062670546
               }
             ],
             "latest_period": "2024",
-            "latest_value": 50.270950655733,
-            "change_pct": 11.33
+            "latest_value": 50.1571062670546,
+            "change_pct": 11.1
           },
           {
             "key": "imf-ggxwdg_ngdp-south-africa",
@@ -17533,36 +17526,36 @@
               },
               {
                 "period": "2018",
-                "value": 59.1023114070608
+                "value": 57.1038368714565
               },
               {
                 "period": "2019",
-                "value": 64.5892781351104
+                "value": 62.192677661555
               },
               {
                 "period": "2020",
-                "value": 75.7255090793216
+                "value": 72.6207877388018
               },
               {
                 "period": "2021",
-                "value": 74.0826080051444
+                "value": 71.0233237342332
               },
               {
                 "period": "2022",
-                "value": 76.2333180266081
+                "value": 72.7015570450108
               },
               {
                 "period": "2023",
-                "value": 79.4140619824567
+                "value": 75.9228143407998
               },
               {
                 "period": "2024",
-                "value": 82.7627080034486
+                "value": 78.9836369154339
               }
             ],
             "latest_period": "2024",
-            "latest_value": 82.7627080034486,
-            "change_pct": 4.22
+            "latest_value": 78.9836369154339,
+            "change_pct": 4.03
           },
           {
             "key": "imf-ggxwdg_ngdp-south-korea",
@@ -17614,24 +17607,24 @@
               },
               {
                 "period": "2021",
-                "value": 45.8328934501884
+                "value": 45.7956495336031
               },
               {
                 "period": "2022",
-                "value": 47.6110651856141
+                "value": 47.5213407933977
               },
               {
                 "period": "2023",
-                "value": 48.5543799702909
+                "value": 48.5767979763096
               },
               {
                 "period": "2024",
-                "value": 47.8141426119509
+                "value": 47.6771484743774
               }
             ],
             "latest_period": "2024",
-            "latest_value": 47.8141426119509,
-            "change_pct": -1.52
+            "latest_value": 47.6771484743774,
+            "change_pct": -1.85
           },
           {
             "key": "imf-ggxwdg_ngdp-united-kingdom",
@@ -17647,68 +17640,72 @@
             "points": [
               {
                 "period": "2010",
-                "value": 130.497283454602
+                "value": 130.540505069015
               },
               {
                 "period": "2011",
-                "value": 143.125971214621
+                "value": 143.071910526669
               },
               {
                 "period": "2012",
-                "value": 146.371335905972
+                "value": 146.244433328188
               },
               {
                 "period": "2013",
-                "value": 141.033172505075
+                "value": 140.756862718846
               },
               {
                 "period": "2014",
-                "value": 149.584281299965
+                "value": 149.445130520858
               },
               {
                 "period": "2015",
-                "value": 147.063146778865
+                "value": 146.997335296435
               },
               {
                 "period": "2016",
-                "value": 155.581504971929
+                "value": 155.519754598902
               },
               {
                 "period": "2017",
-                "value": 160.141177233502
+                "value": 159.823107766801
               },
               {
                 "period": "2018",
-                "value": 156.766820519267
+                "value": 156.385573698238
               },
               {
                 "period": "2019",
-                "value": 158.972569875821
+                "value": 158.235786082469
               },
               {
                 "period": "2020",
-                "value": 194.682828796265
+                "value": 193.904994490388
               },
               {
                 "period": "2021",
-                "value": 183.804848939919
+                "value": 182.873373178781
               },
               {
                 "period": "2022",
-                "value": 138.215904304967
+                "value": 137.564503347863
               },
               {
                 "period": "2023",
-                "value": 136.142431919028
+                "value": 135.317660276036
               },
               {
                 "period": "2024",
-                "value": 130.735888365813
+                "value": 129.836210606035
+              },
+              {
+                "period": "2025",
+                "value": 131.590353262208
               }
             ],
-            "latest_period": "2024",
-            "latest_value": 130.735888365813,
-            "change_pct": -3.97
+            "latest_period": "2025",
+            "latest_value": 131.590353262208,
+            "change_pct": 1.35
           },
           {
             "key": "imf-ggxwdg_ngdp-united-states",
@@ -17780,12 +17777,16 @@
               },
               {
                 "period": "2024",
-                "value": 115.788609964778
+                "value": 116.235397943198
+              },
+              {
+                "period": "2025",
+                "value": 117.610178194783
               }
             ],
-            "latest_period": "2024",
-            "latest_value": 115.788609964778,
-            "change_pct": 0.91
+            "latest_period": "2025",
+            "latest_value": 117.610178194783,
+            "change_pct": 1.18
           }
         ]
       },
@@ -17798,7 +17799,7 @@
         "source_url": "https://www.imf.org/external/datamapper/api/v2",
         "definition": "Current account balance as a share of GDP.",
         "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
-        "status": "cached",
+        "status": "live",
         "items": [
           {
             "key": "imf-bca-australia",
@@ -17810,7 +17811,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -17891,7 +17892,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -17972,7 +17973,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18053,7 +18054,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18134,7 +18135,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18215,7 +18216,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18296,7 +18297,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18377,7 +18378,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18458,7 +18459,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18539,7 +18540,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18620,7 +18621,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18701,7 +18702,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18782,7 +18783,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18863,7 +18864,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -18934,8 +18935,7 @@
             "latest_value": -931962000000.0,
             "change_pct": 5.25
           }
-        ],
-        "status_note": "HTTP Error 403: Forbidden \u2014 World Bank equivalent shown \u2014 last-known-good values shown"
+        ]
       },
       {
         "id": "wto-its-mtv-ax",
@@ -21895,7 +21895,7 @@
         "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
         "definition": "Number of local currency units needed to buy the same bundle of goods that one international dollar buys in the United States.",
         "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
-        "status": "cached",
+        "status": "live",
         "items": [
           {
             "key": "wb-global-pa-nus-ppp-australia",
@@ -21907,7 +21907,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -21988,7 +21988,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22069,7 +22069,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22150,7 +22150,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22231,7 +22231,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22312,7 +22312,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22393,7 +22393,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22474,7 +22474,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22555,7 +22555,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22636,7 +22636,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22717,7 +22717,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22798,7 +22798,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22879,7 +22879,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -22960,7 +22960,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -23031,8 +23031,7 @@
             "latest_value": 1.0,
             "change_pct": 0.0
           }
-        ],
-        "status_note": "HTTP Error 502: Bad Gateway \u2014 last-known-good values shown"
+        ]
       },
       {
         "id": "wb-ji-wag-gndr",
@@ -25567,7 +25566,7 @@
         "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
         "definition": "Direct life insurance premiums as a share of GDP.",
         "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
-        "status": "cached",
+        "status": "live",
         "items": [
           {
             "key": "wb-global-gfdd-di-09-australia",
@@ -25579,7 +25578,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -25640,7 +25639,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -25701,7 +25700,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -25758,7 +25757,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -25819,7 +25818,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -25880,7 +25879,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -25941,7 +25940,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -25994,7 +25993,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26055,7 +26054,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26116,7 +26115,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26173,7 +26172,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26226,7 +26225,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26287,7 +26286,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26344,7 +26343,7 @@
             "guide": "A measure of insurance depth. It is not a measure of insurer profitability or solvency.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.09",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26395,8 +26394,7 @@
             "latest_value": 2.709823,
             "change_pct": 2.72
           }
-        ],
-        "status_note": "HTTP Error 502: Bad Gateway \u2014 last-known-good values shown"
+        ]
       },
       {
         "id": "wb-gfdd-di-10",
@@ -26407,7 +26405,7 @@
         "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
         "definition": "Direct non-life insurance premiums as a share of GDP.",
         "guide": "Compare with life penetration to see the structure of a country's insurance market.",
-        "status": "cached",
+        "status": "live",
         "items": [
           {
             "key": "wb-global-gfdd-di-10-australia",
@@ -26419,7 +26417,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26480,7 +26478,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26541,7 +26539,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26602,7 +26600,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26663,7 +26661,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26724,7 +26722,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26785,7 +26783,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26838,7 +26836,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26899,7 +26897,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -26960,7 +26958,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -27017,7 +27015,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -27074,7 +27072,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -27135,7 +27133,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -27192,7 +27190,7 @@
             "guide": "Compare with life penetration to see the structure of a country's insurance market.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/GFDD.DI.10",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -27243,8 +27241,7 @@
             "latest_value": 3.391386,
             "change_pct": 4.71
           }
-        ],
-        "status_note": "The read operation timed out \u2014 last-known-good values shown"
+        ]
       },
       {
         "id": "wb-gc-dod-totl-gd-zs",
@@ -27271,60 +27268,60 @@
             "points": [
               {
                 "period": "2010",
-                "value": 28.5706752868622
+                "value": 28.5359581787387
               },
               {
                 "period": "2011",
-                "value": 30.0025299553744
+                "value": 29.9473474507075
               },
               {
                 "period": "2012",
-                "value": 39.3096720165071
+                "value": 39.2120959984737
               },
               {
                 "period": "2013",
-                "value": 37.4031396926122
+                "value": 37.3383178198627
               },
               {
                 "period": "2014",
-                "value": 41.5409287207942
+                "value": 41.4745206164005
               },
               {
                 "period": "2015",
-                "value": 46.293292747612
+                "value": 46.1137902494296
               },
               {
                 "period": "2016",
-                "value": 54.463570652249
+                "value": 54.2421946896724
               },
               {
                 "period": "2017",
-                "value": 53.1037976577229
+                "value": 52.9066747663256
               },
               {
                 "period": "2018",
-                "value": 54.3001380799371
+                "value": 54.054879132168
               },
               {
                 "period": "2019",
-                "value": 59.9837867004913
+                "value": 59.7876223491028
               },
               {
                 "period": "2020",
-                "value": 69.0656538994855
+                "value": 68.7173351048078
               },
               {
                 "period": "2021",
-                "value": 69.836773674895
+                "value": 69.5522479051733
               },
               {
                 "period": "2022",
-                "value": 57.8834285733848
+                "value": 57.6958167217672
               }
             ],
             "latest_period": "2022",
-            "latest_value": 57.8834285733848,
-            "change_pct": -17.12
+            "latest_value": 57.6958167217672,
+            "change_pct": -17.05
           },
           {
             "key": "wb-global-gc-dod-totl-gd-zs-brazil",
@@ -27397,11 +27394,15 @@
               {
                 "period": "2024",
                 "value": 81.8554431191023
+              },
+              {
+                "period": "2025",
+                "value": 90.7045109014234
               }
             ],
-            "latest_period": "2024",
-            "latest_value": 81.8554431191023,
-            "change_pct": -1.42
+            "latest_period": "2025",
+            "latest_value": 90.7045109014234,
+            "change_pct": 10.81
           },
           {
             "key": "wb-global-gc-dod-totl-gd-zs-canada",
@@ -27474,11 +27475,15 @@
               {
                 "period": "2024",
                 "value": 64.1314232901439
+              },
+              {
+                "period": "2025",
+                "value": 66.1558699357247
               }
             ],
-            "latest_period": "2024",
-            "latest_value": 64.1314232901439,
-            "change_pct": 6.08
+            "latest_period": "2025",
+            "latest_value": 66.1558699357247,
+            "change_pct": 3.16
           },
           {
             "key": "wb-global-gc-dod-totl-gd-zs-india",
@@ -27547,15 +27552,15 @@
             "points": [
               {
                 "period": "2019",
-                "value": 41.3273940594335
+                "value": 41.3273940660138
               },
               {
                 "period": "2020",
-                "value": 45.8373464207273
+                "value": 45.8373464169213
               },
               {
                 "period": "2021",
-                "value": 44.860955801458
+                "value": 44.8609558031388
               },
               {
                 "period": "2022",
@@ -27563,16 +27568,16 @@
               },
               {
                 "period": "2023",
-                "value": 45.1534859576172
+                "value": 45.1468795524664
               },
               {
                 "period": "2024",
-                "value": 50.270950655733
+                "value": 50.1571062670546
               }
             ],
             "latest_period": "2024",
-            "latest_value": 50.270950655733,
-            "change_pct": 11.33
+            "latest_value": 50.1571062670546,
+            "change_pct": 11.1
           },
           {
             "key": "wb-global-gc-dod-totl-gd-zs-south-africa",
@@ -27600,36 +27605,36 @@
               },
               {
                 "period": "2018",
-                "value": 59.1023114070608
+                "value": 57.1038368714565
               },
               {
                 "period": "2019",
-                "value": 64.5892781351104
+                "value": 62.192677661555
               },
               {
                 "period": "2020",
-                "value": 75.7255090793216
+                "value": 72.6207877388018
               },
               {
                 "period": "2021",
-                "value": 74.0826080051444
+                "value": 71.0233237342332
               },
               {
                 "period": "2022",
-                "value": 76.2333180266081
+                "value": 72.7015570450108
               },
               {
                 "period": "2023",
-                "value": 79.4140619824567
+                "value": 75.9228143407998
               },
               {
                 "period": "2024",
-                "value": 82.7627080034486
+                "value": 78.9836369154339
               }
             ],
             "latest_period": "2024",
-            "latest_value": 82.7627080034486,
-            "change_pct": 4.22
+            "latest_value": 78.9836369154339,
+            "change_pct": 4.03
           },
           {
             "key": "wb-global-gc-dod-totl-gd-zs-south-korea",
@@ -27681,24 +27686,24 @@
               },
               {
                 "period": "2021",
-                "value": 45.8328934501884
+                "value": 45.7956495336031
               },
               {
                 "period": "2022",
-                "value": 47.6110651856141
+                "value": 47.5213407933977
               },
               {
                 "period": "2023",
-                "value": 48.5543799702909
+                "value": 48.5767979763096
               },
               {
                 "period": "2024",
-                "value": 47.8141426119509
+                "value": 47.6771484743774
               }
             ],
             "latest_period": "2024",
-            "latest_value": 47.8141426119509,
-            "change_pct": -1.52
+            "latest_value": 47.6771484743774,
+            "change_pct": -1.85
           },
           {
             "key": "wb-global-gc-dod-totl-gd-zs-united-kingdom",
@@ -27714,68 +27719,72 @@
             "points": [
               {
                 "period": "2010",
-                "value": 130.497283454602
+                "value": 130.540505069015
               },
               {
                 "period": "2011",
-                "value": 143.125971214621
+                "value": 143.071910526669
               },
               {
                 "period": "2012",
-                "value": 146.371335905972
+                "value": 146.244433328188
               },
               {
                 "period": "2013",
-                "value": 141.033172505075
+                "value": 140.756862718846
               },
               {
                 "period": "2014",
-                "value": 149.584281299965
+                "value": 149.445130520858
               },
               {
                 "period": "2015",
-                "value": 147.063146778865
+                "value": 146.997335296435
               },
               {
                 "period": "2016",
-                "value": 155.581504971929
+                "value": 155.519754598902
               },
               {
                 "period": "2017",
-                "value": 160.141177233502
+                "value": 159.823107766801
               },
               {
                 "period": "2018",
-                "value": 156.766820519267
+                "value": 156.385573698238
               },
               {
                 "period": "2019",
-                "value": 158.972569875821
+                "value": 158.235786082469
               },
               {
                 "period": "2020",
-                "value": 194.682828796265
+                "value": 193.904994490388
               },
               {
                 "period": "2021",
-                "value": 183.804848939919
+                "value": 182.873373178781
               },
               {
                 "period": "2022",
-                "value": 138.215904304967
+                "value": 137.564503347863
               },
               {
                 "period": "2023",
-                "value": 136.142431919028
+                "value": 135.317660276036
               },
               {
                 "period": "2024",
-                "value": 130.735888365813
+                "value": 129.836210606035
+              },
+              {
+                "period": "2025",
+                "value": 131.590353262208
               }
             ],
-            "latest_period": "2024",
-            "latest_value": 130.735888365813,
-            "change_pct": -3.97
+            "latest_period": "2025",
+            "latest_value": 131.590353262208,
+            "change_pct": 1.35
           },
           {
             "key": "wb-global-gc-dod-totl-gd-zs-united-states",
@@ -27847,12 +27856,16 @@
               },
               {
                 "period": "2024",
-                "value": 115.788609964778
+                "value": 116.235397943198
+              },
+              {
+                "period": "2025",
+                "value": 117.610178194783
               }
             ],
-            "latest_period": "2024",
-            "latest_value": 115.788609964778,
-            "change_pct": 0.91
+            "latest_period": "2025",
+            "latest_value": 117.610178194783,
+            "change_pct": 1.18
           }
         ]
       },
@@ -27881,72 +27894,72 @@
             "points": [
               {
                 "period": "2010",
-                "value": 126.195790298749
+                "value": 126.042445904452
               },
               {
                 "period": "2011",
-                "value": 85.405471522459
+                "value": 85.2483885085306
               },
               {
                 "period": "2012",
-                "value": 89.3185156366129
+                "value": 89.096805694876
               },
               {
                 "period": "2013",
-                "value": 86.2490256648578
+                "value": 86.0995509573234
               },
               {
                 "period": "2014",
-                "value": 87.3891932530615
+                "value": 87.2494912568101
               },
               {
                 "period": "2015",
-                "value": 87.4910333564071
+                "value": 87.1517863915896
               },
               {
                 "period": "2016",
-                "value": 104.696759321256
+                "value": 104.271202465621
               },
               {
                 "period": "2017",
-                "value": 113.342362733756
+                "value": 112.921632480076
               },
               {
                 "period": "2018",
-                "value": 88.1139234839412
+                "value": 87.7159368687753
               },
               {
                 "period": "2019",
-                "value": 106.382445195033
+                "value": 106.034543795193
               },
               {
                 "period": "2020",
-                "value": 129.041410738388
+                "value": 128.390616224557
               },
               {
                 "period": "2021",
-                "value": 120.939358825633
+                "value": 120.446633255009
               },
               {
                 "period": "2022",
-                "value": 99.0295271142089
+                "value": 98.7085524690538
               },
               {
                 "period": "2023",
-                "value": 103.129214204538
+                "value": 102.878984394218
               },
               {
                 "period": "2024",
-                "value": 98.8664833716782
+                "value": 98.7470300563388
               },
               {
                 "period": "2025",
-                "value": 113.866833517244
+                "value": 113.464365110931
               }
             ],
             "latest_period": "2025",
-            "latest_value": 113.866833517244,
-            "change_pct": 15.17
+            "latest_value": 113.464365110931,
+            "change_pct": 14.9
           },
           {
             "key": "wb-global-cm-mkt-lcap-gd-zs-brazil",
@@ -28103,12 +28116,12 @@
               },
               {
                 "period": "2025",
-                "value": 199.199604436686
+                "value": 199.089608312757
               }
             ],
             "latest_period": "2025",
-            "latest_value": 199.199604436686,
-            "change_pct": 34.01
+            "latest_value": 199.089608312757,
+            "change_pct": 33.93
           },
           {
             "key": "wb-global-cm-mkt-lcap-gd-zs-china",
@@ -28262,67 +28275,67 @@
               },
               {
                 "period": "2011",
-                "value": 30.978859078058
+                "value": 30.9754761340081
               },
               {
                 "period": "2012",
-                "value": 41.3268938999697
+                "value": 41.306235470067
               },
               {
                 "period": "2013",
-                "value": 50.8561638490348
+                "value": 50.8029944624048
               },
               {
                 "period": "2014",
-                "value": 43.8485684872249
+                "value": 43.7898781627616
               },
               {
                 "period": "2015",
-                "value": 50.0949082078409
+                "value": 49.9789878723838
               },
               {
                 "period": "2016",
-                "value": 48.5197743240464
+                "value": 48.3735278241976
               },
               {
                 "period": "2017",
-                "value": 60.079981755637
+                "value": 59.8510362028092
               },
               {
                 "period": "2018",
-                "value": 43.2795387525403
+                "value": 43.0719573122159
               },
               {
                 "period": "2019",
-                "value": 52.9855978284666
+                "value": 52.6825149008408
               },
               {
                 "period": "2020",
-                "value": 57.9517289387954
+                "value": 57.5026354092482
               },
               {
                 "period": "2021",
-                "value": 57.4718950080433
+                "value": 56.995940810462
               },
               {
                 "period": "2022",
-                "value": 44.9810563246043
+                "value": 44.7428399754685
               },
               {
                 "period": "2023",
-                "value": 47.7411977532533
+                "value": 47.3415339599662
               },
               {
                 "period": "2024",
-                "value": 43.6283922696023
+                "value": 43.0518769993071
               },
               {
                 "period": "2025",
-                "value": 57.3881572341157
+                "value": 56.6305343835138
               }
             ],
             "latest_period": "2025",
-            "latest_value": 57.3881572341157,
+            "latest_value": 56.6305343835138,
             "change_pct": 31.54
           },
           {
@@ -28387,24 +28400,24 @@
               },
               {
                 "period": "2022",
-                "value": 104.228639351922
+                "value": 103.992228669913
               },
               {
                 "period": "2023",
-                "value": 123.971644540276
+                "value": 123.590529501143
               },
               {
                 "period": "2024",
-                "value": 136.443816484113
+                "value": 136.481509800678
               },
               {
                 "period": "2025",
-                "value": 266.92119852826
+                "value": 270.137662520812
               }
             ],
             "latest_period": "2025",
-            "latest_value": 266.92119852826,
-            "change_pct": 95.63
+            "latest_value": 270.137662520812,
+            "change_pct": 97.93
           },
           {
             "key": "wb-global-cm-mkt-lcap-gd-zs-indonesia",
@@ -28480,11 +28493,11 @@
               },
               {
                 "period": "2025",
-                "value": 65.6860990677901
+                "value": 65.6860990686671
               }
             ],
             "latest_period": "2025",
-            "latest_value": 65.6860990677901,
+            "latest_value": 65.6860990686671,
             "change_pct": 20.71
           },
           {
@@ -28594,31 +28607,31 @@
               },
               {
                 "period": "2013",
-                "value": 39.6264320772738
+                "value": 39.6264320749366
               },
               {
                 "period": "2014",
-                "value": 35.1955004558889
+                "value": 35.1955004597699
               },
               {
                 "period": "2015",
-                "value": 33.153804844908
+                "value": 33.1538048397354
               },
               {
                 "period": "2016",
-                "value": 31.5409987585363
+                "value": 31.5409987570169
               },
               {
                 "period": "2017",
-                "value": 35.0225076524466
+                "value": 35.0225076462304
               },
               {
                 "period": "2020",
-                "value": 35.6461742178569
+                "value": 35.646174214897
               },
               {
                 "period": "2021",
-                "value": 34.917080456491
+                "value": 34.9170804577993
               },
               {
                 "period": "2022",
@@ -28626,16 +28639,16 @@
               },
               {
                 "period": "2023",
-                "value": 32.1368092160905
+                "value": 32.132107280516
               },
               {
                 "period": "2025",
-                "value": 30.5792121017984
+                "value": 30.539251104646
               }
             ],
             "latest_period": "2025",
-            "latest_value": 30.5792121017984,
-            "change_pct": -4.85
+            "latest_value": 30.539251104646,
+            "change_pct": -4.96
           },
           {
             "key": "wb-global-cm-mkt-lcap-gd-zs-south-africa",
@@ -28683,40 +28696,40 @@
               },
               {
                 "period": "2018",
-                "value": 213.52368956176
+                "value": 206.303639344122
               },
               {
                 "period": "2019",
-                "value": 271.322875855492
+                "value": 261.25537624044
               },
               {
                 "period": "2020",
-                "value": 311.126474477926
+                "value": 298.370389815616
               },
               {
                 "period": "2021",
-                "value": 272.152558910335
+                "value": 260.913861121715
               },
               {
                 "period": "2022",
-                "value": 287.477798160284
+                "value": 274.159436885971
               },
               {
                 "period": "2023",
-                "value": 268.934860421172
+                "value": 257.111788111734
               },
               {
                 "period": "2024",
-                "value": 245.720967230413
+                "value": 234.500974248299
               },
               {
                 "period": "2025",
-                "value": 327.242669013285
+                "value": 310.887047480623
               }
             ],
             "latest_period": "2025",
-            "latest_value": 327.242669013285,
-            "change_pct": 33.18
+            "latest_value": 310.887047480623,
+            "change_pct": 32.57
           },
           {
             "key": "wb-global-cm-mkt-lcap-gd-zs-south-korea",
@@ -28776,28 +28789,28 @@
               },
               {
                 "period": "2021",
-                "value": 114.227598704334
+                "value": 114.134777090039
               },
               {
                 "period": "2022",
-                "value": 91.393869563349
+                "value": 91.221635244144
               },
               {
                 "period": "2023",
-                "value": 106.678084519135
+                "value": 106.727338776779
               },
               {
                 "period": "2024",
-                "value": 83.0488083580649
+                "value": 82.810862025536
               },
               {
                 "period": "2025",
-                "value": 147.228388896705
+                "value": 146.495061737781
               }
             ],
             "latest_period": "2025",
-            "latest_value": 147.228388896705,
-            "change_pct": 77.28
+            "latest_value": 146.495061737781,
+            "change_pct": 76.9
           },
           {
             "key": "wb-global-cm-mkt-lcap-gd-zs-united-kingdom",
@@ -28813,36 +28826,36 @@
             "points": [
               {
                 "period": "2010",
-                "value": 107.61553654272
+                "value": 107.651179562269
               },
               {
                 "period": "2011",
-                "value": 109.592307961893
+                "value": 109.550913409162
               },
               {
                 "period": "2012",
-                "value": 121.028819426289
+                "value": 120.923888573015
               },
               {
                 "period": "2013",
-                "value": 141.115984497304
+                "value": 140.839512467232
               },
               {
                 "period": "2014",
-                "value": 115.736607371526
+                "value": 115.616247386918
               },
               {
                 "period": "2021",
-                "value": 118.935321441875
+                "value": 118.415550705903
               },
               {
                 "period": "2022",
-                "value": 97.3198877208869
+                "value": 96.9514573899966
               }
             ],
             "latest_period": "2022",
-            "latest_value": 97.3198877208869,
-            "change_pct": -18.17
+            "latest_value": 96.9514573899966,
+            "change_pct": -18.13
           },
           {
             "key": "wb-global-cm-mkt-lcap-gd-zs-united-states",
@@ -29955,7 +29968,7 @@
         "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
         "definition": "PPP conversion factor divided by the market exchange rate.",
         "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
-        "status": "cached",
+        "status": "live",
         "items": [
           {
             "key": "wb-global-price-level-ratio-australia",
@@ -29967,7 +29980,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30048,7 +30061,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30129,7 +30142,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30210,7 +30223,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30291,7 +30304,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30372,7 +30385,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30453,7 +30466,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30534,7 +30547,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30615,7 +30628,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30696,7 +30709,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30777,7 +30790,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30858,7 +30871,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -30939,7 +30952,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -31020,7 +31033,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "cached",
+            "status": "live",
             "points": [
               {
                 "period": "2010",
@@ -31091,8 +31104,7 @@
             "latest_value": 1.0,
             "change_pct": 0.0
           }
-        ],
-        "status_note": "HTTP Error 502: Bad Gateway \u2014 last-known-good values shown"
+        ]
       }
     ],
     "commodities": {
@@ -42560,7 +42572,7 @@
       "status": "live",
       "definition": "Index, futures and FX quotes from a secondary market-data provider.",
       "guide": "These quotes are for context only. They can be delayed and are not official statistics. For publication-grade analysis use the exchange or its licensed data vendor.",
-      "status_note": null,
+      "status_note": "^GSPC: HTTP Error 429: Too Many Requests; ^IXIC: HTTP Error 429: Too Many Requests; ^DJI: HTTP Error 429: Too Many Requests \u2014 last-known-good quotes shown",
       "groups": [
         {
           "id": "equity-indices",
@@ -42576,7 +42588,7 @@
               "value": 7301.33,
               "change_pct": 3.33,
               "as_of": "2026-12-18 21:00 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "S&P 500",
               "points": [
                 {
@@ -42615,7 +42627,7 @@
               "value": 24888.18,
               "change_pct": 5.51,
               "as_of": "2026-12-18 22:15 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "NASDAQ Composite",
               "points": [
                 {
@@ -42654,7 +42666,7 @@
               "value": 49574.6,
               "change_pct": 1.19,
               "as_of": "2026-12-18 21:00 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Dow Jones Industrial Average",
               "points": [
                 {
@@ -42693,7 +42705,7 @@
               "value": 2687.168,
               "change_pct": 1.55,
               "as_of": "2026-12-18 21:32 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Russell 2000",
               "points": [
                 {
@@ -42732,7 +42744,7 @@
               "value": 10684.84,
               "change_pct": -0.98,
               "as_of": "2026-12-18 16:35 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "FTSE 100",
               "points": [
                 {
@@ -42771,7 +42783,7 @@
               "value": 25464.88,
               "change_pct": 0.59,
               "as_of": "2026-12-18 17:00 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "DAX                           P",
               "points": [
                 {
@@ -42810,7 +42822,7 @@
               "value": 8154.31,
               "change_pct": -0.75,
               "as_of": "2026-12-18 17:05 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "CAC 40",
               "points": [
                 {
@@ -42849,7 +42861,7 @@
               "value": 60482.35,
               "change_pct": 3.07,
               "as_of": "2026-12-18 06:45 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Nikkei 225",
               "points": [
                 {
@@ -42888,7 +42900,7 @@
               "value": 22006.64,
               "change_pct": -0.99,
               "as_of": "2026-12-18 08:09 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "HANG SENG INDEX",
               "points": [
                 {
@@ -42927,7 +42939,7 @@
               "value": 83654.4,
               "change_pct": -1.12,
               "as_of": "2026-12-18 10:12 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "S&P BSE SENSEX",
               "points": [
                 {
@@ -43005,7 +43017,7 @@
               "value": 5150.48,
               "change_pct": 1.7,
               "as_of": "2026-12-18 11:05 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "KOSPI Composite Index",
               "points": [
                 {
@@ -43044,7 +43056,7 @@
               "value": 8788.3,
               "change_pct": -0.97,
               "as_of": "2026-12-18 06:00 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "S&P/ASX 200 [XJO]",
               "points": [
                 {
@@ -43087,7 +43099,7 @@
               "value": 34779.31,
               "change_pct": 0.19,
               "as_of": "2026-12-18 21:20 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "S&P/TSX Composite index",
               "points": [
                 {
@@ -43126,7 +43138,7 @@
               "value": 14810.32,
               "change_pct": -0.16,
               "as_of": "2026-12-18 16:30 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "SMI PR",
               "points": [
                 {
@@ -43165,7 +43177,7 @@
               "value": 19003.5,
               "change_pct": -0.08,
               "as_of": "2026-12-18 16:35 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "IBEX 35",
               "points": [
                 {
@@ -43210,7 +43222,7 @@
               "value": 80.69,
               "change_pct": 4.09,
               "as_of": "2026-12-18 21:59 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Crude Oil Feb 27",
               "points": [
                 {
@@ -43249,7 +43261,7 @@
               "value": 87.8,
               "change_pct": 3.56,
               "as_of": "2026-12-18 21:59 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Brent Crude Oil Last Day Financ",
               "points": [
                 {
@@ -43288,7 +43300,7 @@
               "value": 3677.9,
               "change_pct": -0.32,
               "as_of": "2026-12-18 21:59 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Gold Feb 27",
               "points": [
                 {
@@ -43327,7 +43339,7 @@
               "value": 43.139,
               "change_pct": 3.38,
               "as_of": "2026-12-18 21:59 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Silver Mar 27",
               "points": [
                 {
@@ -43366,7 +43378,7 @@
               "value": 5.45,
               "change_pct": 4.11,
               "as_of": "2026-12-18 21:59 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Copper Mar 27",
               "points": [
                 {
@@ -43405,7 +43417,7 @@
               "value": 3.571,
               "change_pct": -9.34,
               "as_of": "2026-12-18 21:59 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Natural Gas Jan 27",
               "points": [
                 {
@@ -43444,7 +43456,7 @@
               "value": 441.25,
               "change_pct": 3.76,
               "as_of": "2026-12-18 19:19 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Corn Futures,Mar-2027",
               "points": [
                 {
@@ -43483,7 +43495,7 @@
               "value": 1269.0,
               "change_pct": 1.2,
               "as_of": "2026-12-18 19:19 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Soybean Futures,Mar-2027",
               "points": [
                 {
@@ -43522,7 +43534,7 @@
               "value": 550.5,
               "change_pct": 4.11,
               "as_of": "2026-12-18 19:19 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Chicago SRW Wheat Futures,Mar-2",
               "points": [
                 {
@@ -43561,7 +43573,7 @@
               "value": 279.3,
               "change_pct": 0.22,
               "as_of": "2026-12-18 18:29 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Coffee Mar 27",
               "points": [
                 {
@@ -43600,7 +43612,7 @@
               "value": 17.76,
               "change_pct": -0.06,
               "as_of": "2026-12-18 17:59 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Sugar #11 Mar 27",
               "points": [
                 {
@@ -43639,7 +43651,7 @@
               "value": 1320.6,
               "change_pct": 4.42,
               "as_of": "2026-12-18 21:59 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Platinum Jan 27",
               "points": [
                 {
@@ -43678,7 +43690,7 @@
               "value": 918.3,
               "change_pct": 5.52,
               "as_of": "2026-12-18 21:57 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "Palladium Mar 27",
               "points": [
                 {
@@ -43723,7 +43735,7 @@
               "value": 1.0669,
               "change_pct": -1.08,
               "as_of": "2026-12-19 05:34 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "EUR/USD",
               "points": [
                 {
@@ -43766,7 +43778,7 @@
               "value": 92.31,
               "change_pct": -0.08,
               "as_of": "2026-12-19 03:30 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "USD/INR",
               "points": [
                 {
@@ -43809,7 +43821,7 @@
               "value": 161.779,
               "change_pct": 0.23,
               "as_of": "2026-12-18 21:59 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "USD/JPY",
               "points": [
                 {
@@ -43848,7 +43860,7 @@
               "value": 1.2772,
               "change_pct": -1.12,
               "as_of": "2026-12-19 05:34 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "GBP/USD",
               "points": [
                 {
@@ -43891,7 +43903,7 @@
               "value": 6.7034,
               "change_pct": 0.38,
               "as_of": "2026-12-19 03:30 UTC",
-              "status": "live",
+              "status": "cached",
               "provider_name": "USD/CNY",
               "points": [
                 {
@@ -44018,7 +44030,7 @@
         "id": "global-debt-growth-gap",
         "name": "Debt-to-growth gap",
         "sector": "treasury",
-        "value": 73.03,
+        "value": 74.07,
         "unit": "percentage points",
         "formula": "mean government debt % GDP \u2212 mean real GDP growth %",
         "definition": "The gap between the average debt burden and the average growth rate in major economies.",
@@ -44086,7 +44098,7 @@
         "id": "global-equity-depth",
         "name": "Average equity market depth",
         "sector": "equity_markets",
-        "value": 135.99,
+        "value": 134.88,
         "unit": "% of GDP",
         "formula": "mean market capitalisation of listed domestic companies / GDP",
         "definition": "Average size of listed equity markets relative to economic output.",
@@ -44258,7 +44270,7 @@
     }
   },
   "discovery": {
-    "scanned_at": "2026-12-19T09:08:33Z",
+    "scanned_at": "2026-12-20T09:17:30Z",
     "scope": "Curated scan: official portal metadata plus live series actually fetched in this run.",
     "key_mode": "public sample key (rate-limited)",
     "portals": [
