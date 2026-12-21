@@ -1,6 +1,6 @@
 {
   "wb:IND:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-20T09:15:37Z",
+    "fetched_at": "2026-12-21T10:25:05Z",
     "points": [
       {
         "year": 2000,
@@ -109,7 +109,7 @@
     ]
   },
   "wb:IND:NY.GDP.PCAP.CD": {
-    "fetched_at": "2026-12-20T09:15:38Z",
+    "fetched_at": "2026-12-21T10:25:05Z",
     "points": [
       {
         "year": 2000,
@@ -218,7 +218,7 @@
     ]
   },
   "wb:IND:NY.GDP.PCAP.KD.ZG": {
-    "fetched_at": "2026-12-20T09:15:39Z",
+    "fetched_at": "2026-12-21T10:25:05Z",
     "points": [
       {
         "year": 2000,
@@ -327,7 +327,7 @@
     ]
   },
   "wb:IND:FP.CPI.TOTL.ZG": {
-    "fetched_at": "2026-12-20T09:16:06Z",
+    "fetched_at": "2026-12-21T10:25:06Z",
     "points": [
       {
         "year": 2000,
@@ -436,7 +436,7 @@
     ]
   },
   "wb:IND:SP.POP.TOTL": {
-    "fetched_at": "2026-12-20T09:16:06Z",
+    "fetched_at": "2026-12-21T10:25:06Z",
     "points": [
       {
         "year": 2000,
@@ -545,7 +545,7 @@
     ]
   },
   "wb:IND:SP.POP.GROW": {
-    "fetched_at": "2026-12-20T09:16:06Z",
+    "fetched_at": "2026-12-21T10:25:06Z",
     "points": [
       {
         "year": 2000,
@@ -654,7 +654,7 @@
     ]
   },
   "wb:IND:SP.URB.TOTL.IN.ZS": {
-    "fetched_at": "2026-12-20T09:16:07Z",
+    "fetched_at": "2026-12-21T10:25:07Z",
     "points": [
       {
         "year": 2000,
@@ -763,7 +763,7 @@
     ]
   },
   "wb:IND:SP.POP.1564.TO.ZS": {
-    "fetched_at": "2026-12-20T09:16:07Z",
+    "fetched_at": "2026-12-21T10:25:07Z",
     "points": [
       {
         "year": 2000,
@@ -872,7 +872,7 @@
     ]
   },
   "wb:IND:SP.DYN.LE00.IN": {
-    "fetched_at": "2026-12-20T09:16:07Z",
+    "fetched_at": "2026-12-21T10:25:07Z",
     "points": [
       {
         "year": 2000,
@@ -977,7 +977,7 @@
     ]
   },
   "wb:IND:SE.ADT.LITR.ZS": {
-    "fetched_at": "2026-12-20T09:16:08Z",
+    "fetched_at": "2026-12-21T10:25:08Z",
     "points": [
       {
         "year": 2001,
@@ -1034,7 +1034,7 @@
     ]
   },
   "wb:IND:NY.GDS.TOTL.ZS": {
-    "fetched_at": "2026-12-20T09:16:09Z",
+    "fetched_at": "2026-12-21T10:25:08Z",
     "points": [
       {
         "year": 2000,
@@ -1143,7 +1143,7 @@
     ]
   },
   "wb:IND:FS.AST.PRVT.GD.ZS": {
-    "fetched_at": "2026-12-20T09:16:09Z",
+    "fetched_at": "2026-12-21T10:25:08Z",
     "points": [
       {
         "year": 2000,
@@ -1252,7 +1252,7 @@
     ]
   },
   "wb:IND:FR.INR.RINR": {
-    "fetched_at": "2026-12-20T09:16:10Z",
+    "fetched_at": "2026-12-21T10:25:09Z",
     "points": [
       {
         "year": 2000,
@@ -1349,7 +1349,7 @@
     ]
   },
   "wb:IND:BX.KLT.DINV.WD.GD.ZS": {
-    "fetched_at": "2026-12-20T09:16:10Z",
+    "fetched_at": "2026-12-21T10:25:09Z",
     "points": [
       {
         "year": 2000,
@@ -1458,7 +1458,7 @@
     ]
   },
   "wb:IND:BN.CAB.XOKA.GD.ZS": {
-    "fetched_at": "2026-12-20T09:16:11Z",
+    "fetched_at": "2026-12-21T10:25:09Z",
     "points": [
       {
         "year": 2000,
@@ -1567,7 +1567,7 @@
     ]
   },
   "wb:IND:FI.RES.TOTL.MO": {
-    "fetched_at": "2026-12-20T09:16:12Z",
+    "fetched_at": "2026-12-21T10:25:10Z",
     "points": [
       {
         "year": 2000,
@@ -1676,7 +1676,7 @@
     ]
   },
   "wb:IND:EG.ELC.ACCS.ZS": {
-    "fetched_at": "2026-12-20T09:16:13Z",
+    "fetched_at": "2026-12-21T10:25:10Z",
     "points": [
       {
         "year": 2000,
@@ -1781,7 +1781,7 @@
     ]
   },
   "wb:IND:IT.NET.USER.ZS": {
-    "fetched_at": "2026-12-20T09:16:13Z",
+    "fetched_at": "2026-12-21T10:25:10Z",
     "points": [
       {
         "year": 2000,
@@ -1890,7 +1890,7 @@
     ]
   },
   "wb:IND:PA.NUS.FCRF": {
-    "fetched_at": "2026-12-20T09:16:14Z",
+    "fetched_at": "2026-12-21T10:25:11Z",
     "points": [
       {
         "year": 2000,
@@ -1999,7 +1999,7 @@
     ]
   },
   "wb:IND:SL.UEM.TOTL.ZS": {
-    "fetched_at": "2026-12-20T09:16:14Z",
+    "fetched_at": "2026-12-21T10:25:11Z",
     "points": [
       {
         "year": 2000,
@@ -2108,7 +2108,7 @@
     ]
   },
   "wb:IND:SI.POV.DDAY": {
-    "fetched_at": "2026-12-20T09:16:15Z",
+    "fetched_at": "2026-12-21T10:25:11Z",
     "points": [
       {
         "year": 2004,
@@ -2133,7 +2133,7 @@
     ]
   },
   "wb:WLD:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-20T09:16:15Z",
+    "fetched_at": "2026-12-21T10:25:12Z",
     "points": [
       {
         "year": 2000,
@@ -2242,7 +2242,7 @@
     ]
   },
   "wb:WLD:FP.CPI.TOTL.ZG": {
-    "fetched_at": "2026-12-20T09:16:15Z",
+    "fetched_at": "2026-12-21T10:25:12Z",
     "points": [
       {
         "year": 2000,
@@ -2351,7 +2351,7 @@
     ]
   },
   "wb:VNM:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-20T09:16:16Z",
+    "fetched_at": "2026-12-21T10:25:12Z",
     "points": [
       {
         "year": 2000,
@@ -2460,7 +2460,7 @@
     ]
   },
   "wb:IND:EN.ATM.PM25.MC.M3": {
-    "fetched_at": "2026-12-20T09:16:12Z",
+    "fetched_at": "2026-12-21T10:25:10Z",
     "points": [
       {
         "year": 2000,
@@ -2561,7 +2561,7 @@
     ]
   },
   "wb:IDN:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-20T09:16:16Z",
+    "fetched_at": "2026-12-21T10:25:12Z",
     "points": [
       {
         "year": 2000,
@@ -2670,7 +2670,7 @@
     ]
   },
   "wb:BRA:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-20T09:16:17Z",
+    "fetched_at": "2026-12-21T10:25:13Z",
     "points": [
       {
         "year": 2000,
@@ -2779,7 +2779,7 @@
     ]
   },
   "wb:MEX:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-20T09:16:17Z",
+    "fetched_at": "2026-12-21T10:25:13Z",
     "points": [
       {
         "year": 2000,
@@ -2909,7 +2909,7 @@
     }
   },
   "global:ecb:exr:USD": {
-    "fetched_at": "2026-12-20T09:16:22Z",
+    "fetched_at": "2026-12-21T10:25:19Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3058,7 +3058,7 @@
     ]
   },
   "global:ecb:exr:GBP": {
-    "fetched_at": "2026-12-20T09:16:25Z",
+    "fetched_at": "2026-12-21T10:26:00Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3207,7 +3207,7 @@
     ]
   },
   "global:ecb:exr:JPY": {
-    "fetched_at": "2026-12-20T09:16:29Z",
+    "fetched_at": "2026-12-21T10:26:13Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3356,7 +3356,7 @@
     ]
   },
   "global:ecb:exr:INR": {
-    "fetched_at": "2026-12-20T09:16:32Z",
+    "fetched_at": "2026-12-21T10:26:17Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3505,7 +3505,7 @@
     ]
   },
   "global:ecb:exr:CNY": {
-    "fetched_at": "2026-12-20T09:16:34Z",
+    "fetched_at": "2026-12-21T10:26:21Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3654,7 +3654,7 @@
     ]
   },
   "global:ecb:exr:AUD": {
-    "fetched_at": "2026-12-20T09:16:37Z",
+    "fetched_at": "2026-12-21T10:26:33Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3803,7 +3803,7 @@
     ]
   },
   "global:ecb:exr:CAD": {
-    "fetched_at": "2026-12-20T09:16:40Z",
+    "fetched_at": "2026-12-21T10:27:15Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -3952,7 +3952,7 @@
     ]
   },
   "global:ecb:exr:CHF": {
-    "fetched_at": "2026-12-20T09:16:42Z",
+    "fetched_at": "2026-12-21T10:27:19Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4101,7 +4101,7 @@
     ]
   },
   "global:ecb:exr:BRL": {
-    "fetched_at": "2026-12-20T09:16:47Z",
+    "fetched_at": "2026-12-21T10:28:00Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4250,7 +4250,7 @@
     ]
   },
   "global:ecb:exr:MXN": {
-    "fetched_at": "2026-12-20T09:16:50Z",
+    "fetched_at": "2026-12-21T10:28:06Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4399,7 +4399,7 @@
     ]
   },
   "global:ecb:exr:ZAR": {
-    "fetched_at": "2026-12-20T09:16:51Z",
+    "fetched_at": "2026-12-21T10:28:11Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4548,7 +4548,7 @@
     ]
   },
   "global:ecb:exr:KRW": {
-    "fetched_at": "2026-12-20T09:16:54Z",
+    "fetched_at": "2026-12-21T10:28:16Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4697,7 +4697,7 @@
     ]
   },
   "global:ecb:exr:SGD": {
-    "fetched_at": "2026-12-20T09:16:56Z",
+    "fetched_at": "2026-12-21T10:28:23Z",
     "data": [
       {
         "period": "2026-10-30",
@@ -4846,7 +4846,7 @@
     ]
   },
   "global:bis:WS_CBPOL": {
-    "fetched_at": "2026-12-20T09:16:58Z",
+    "fetched_at": "2026-12-21T10:28:24Z",
     "data": [
       {
         "FREQ": "D",
@@ -44835,7 +44835,7 @@
     ]
   },
   "global:bis:WS_DSR": {
-    "fetched_at": "2026-12-20T09:16:59Z",
+    "fetched_at": "2026-12-21T10:28:25Z",
     "data": [
       {
         "FREQ": "Q",
@@ -68600,7 +68600,7 @@
     ]
   },
   "global:bis:WS_CREDIT_GAP": {
-    "fetched_at": "2026-12-20T09:17:00Z",
+    "fetched_at": "2026-12-21T10:28:26Z",
     "data": [
       {
         "FREQ": "Q",
@@ -125629,7 +125629,7 @@
     ]
   },
   "global:bis:WS_EER": {
-    "fetched_at": "2026-12-20T09:17:01Z",
+    "fetched_at": "2026-12-21T10:28:27Z",
     "data": [
       {
         "FREQ": "M",
@@ -223194,7 +223194,7 @@
     ]
   },
   "global:wb:NY.GDP.MKTP.KD.ZG": {
-    "fetched_at": "2026-12-20T09:17:02Z",
+    "fetched_at": "2026-12-21T10:28:45Z",
     "data": [
       {
         "iso3": "AUS",
@@ -224543,7 +224543,7 @@
     ]
   },
   "global:wb:FP.CPI.TOTL.ZG": {
-    "fetched_at": "2026-12-20T09:17:03Z",
+    "fetched_at": "2026-12-21T10:28:46Z",
     "data": [
       {
         "iso3": "AUS",
@@ -225886,7 +225886,7 @@
     ]
   },
   "global:wb:GC.DOD.TOTL.GD.ZS": {
-    "fetched_at": "2026-12-20T09:17:24Z",
+    "fetched_at": "2026-12-21T10:29:12Z",
     "data": [
       {
         "iso3": "AUS",
@@ -226581,7 +226581,7 @@
     ]
   },
   "global:wb:BN.GSR.GNFS.CD": {
-    "fetched_at": "2026-12-20T09:17:06Z",
+    "fetched_at": "2026-12-21T10:28:52Z",
     "data": [
       {
         "iso3": "AUS",
@@ -294010,7 +294010,7 @@
     ]
   },
   "global:wb:PA.NUS.FCRF": {
-    "fetched_at": "2026-12-20T09:17:25Z",
+    "fetched_at": "2026-12-21T10:29:13Z",
     "data": [
       {
         "iso3": "AUS",
@@ -295359,7 +295359,7 @@
     ]
   },
   "global:wb:PA.NUS.PPP": {
-    "fetched_at": "2026-12-20T09:17:25Z",
+    "fetched_at": "2026-12-21T10:29:13Z",
     "data": [
       {
         "iso3": "AUS",
@@ -296708,7 +296708,7 @@
     ]
   },
   "global:wb:JI.WAG.GNDR": {
-    "fetched_at": "2026-12-20T09:17:23Z",
+    "fetched_at": "2026-12-21T10:29:11Z",
     "data": [
       {
         "iso3": "",
@@ -297181,7 +297181,7 @@
     ]
   },
   "global:wb:FB.BNK.CAPA.ZS": {
-    "fetched_at": "2026-12-20T09:17:23Z",
+    "fetched_at": "2026-12-21T10:29:11Z",
     "data": [
       {
         "iso3": "AUS",
@@ -298344,7 +298344,7 @@
     ]
   },
   "global:wb:FB.AST.NPER.ZS": {
-    "fetched_at": "2026-12-20T09:17:23Z",
+    "fetched_at": "2026-12-21T10:29:12Z",
     "data": [
       {
         "iso3": "AUS",
@@ -299567,7 +299567,7 @@
     ]
   },
   "global:wb:GFDD.DI.09": {
-    "fetched_at": "2026-12-20T09:17:24Z",
+    "fetched_at": "2026-12-21T10:29:12Z",
     "data": [
       {
         "iso3": "AUS",
@@ -300454,7 +300454,7 @@
     ]
   },
   "global:wb:GFDD.DI.10": {
-    "fetched_at": "2026-12-20T09:17:24Z",
+    "fetched_at": "2026-12-21T10:29:12Z",
     "data": [
       {
         "iso3": "AUS",
@@ -301353,7 +301353,7 @@
     ]
   },
   "global:wb:CM.MKT.LCAP.GD.ZS": {
-    "fetched_at": "2026-12-20T09:17:25Z",
+    "fetched_at": "2026-12-21T10:29:13Z",
     "data": [
       {
         "iso3": "AUS",
@@ -302588,7 +302588,7 @@
     ]
   },
   "global:wb:CM.MKT.TRNR": {
-    "fetched_at": "2026-12-20T09:17:25Z",
+    "fetched_at": "2026-12-21T10:29:13Z",
     "data": [
       {
         "iso3": "AUS",
@@ -303745,11 +303745,11 @@
     ]
   },
   "global:pink:url": {
-    "fetched_at": "2026-12-20T09:17:25Z",
+    "fetched_at": "2026-12-21T10:29:13Z",
     "data": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
   },
   "global:pink:prices": {
-    "fetched_at": "2026-12-20T09:17:25Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": [
       {
         "key": "pink-crude-oil-average",
@@ -315185,11 +315185,11 @@
     ]
   },
   "global:market:^GSPC": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
       "price": 7301.33,
       "change_pct": 3.33,
-      "as_of": "2026-12-18 21:00 UTC",
+      "as_of": "2026-12-18 21:40 UTC",
       "closes": [
         6984.580078125,
         6893.4599609375,
@@ -315202,11 +315202,11 @@
     }
   },
   "global:market:^DJI": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 49574.6,
+      "price": 49574.63,
       "change_pct": 1.19,
-      "as_of": "2026-12-18 21:00 UTC",
+      "as_of": "2026-12-18 21:40 UTC",
       "closes": [
         48499.55078125,
         47713.51171875,
@@ -315219,24 +315219,24 @@
     }
   },
   "global:market:^FTSE": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 10684.84,
-      "change_pct": -0.98,
-      "as_of": "2026-12-18 16:35 UTC",
+      "price": 10694.01,
+      "change_pct": -0.59,
+      "as_of": "2026-12-21 10:14 UTC",
       "closes": [
-        10757.7001953125,
         10604.900390625,
         10496.599609375,
         10596.2998046875,
-        10684.7998046875
+        10684.7998046875,
+        10694.009765625
       ],
       "name": "FTSE 100",
       "currency": "GBP"
     }
   },
   "global:market:^IXIC": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
       "price": 24888.18,
       "change_pct": 5.51,
@@ -315253,7 +315253,7 @@
     }
   },
   "global:market:^RUT": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
       "price": 2687.168,
       "change_pct": 1.55,
@@ -315270,144 +315270,143 @@
     }
   },
   "global:market:^N225": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 60482.35,
-      "change_pct": 3.07,
-      "as_of": "2026-12-18 06:45 UTC",
+      "price": 61438.76,
+      "change_pct": 5.57,
+      "as_of": "2026-12-21 06:45 UTC",
       "closes": [
-        58683.55859375,
         58198.2109375,
         58033.109375,
         59765.9609375,
-        60482.3515625
+        60482.3515625,
+        61438.76171875
       ],
       "name": "Nikkei 225",
       "currency": "JPY"
     }
   },
   "global:market:^GDAXI": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 25464.88,
-      "change_pct": 0.59,
-      "as_of": "2026-12-18 17:00 UTC",
+      "price": 25679.24,
+      "change_pct": 1.27,
+      "as_of": "2026-12-21 10:14 UTC",
       "closes": [
-        25358.3203125,
         25141.76953125,
         24823.369140625,
         25175.509765625,
-        25464.880859375
+        25464.880859375,
+        25679.240234375
       ],
       "name": "DAX                           P",
       "currency": "EUR"
     }
   },
   "global:market:^FCHI": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 8154.31,
-      "change_pct": -0.75,
-      "as_of": "2026-12-18 17:05 UTC",
+      "price": 8205.01,
+      "change_pct": 1.0,
+      "as_of": "2026-12-21 10:14 UTC",
       "closes": [
-        8216.080078125,
         8124.02001953125,
         8012.9501953125,
         8074.4501953125,
-        8154.31005859375
+        8154.31005859375,
+        8205.009765625
       ],
       "name": "CAC 40",
       "currency": "EUR"
     }
   },
   "global:market:^HSI": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 22006.64,
-      "change_pct": -0.99,
-      "as_of": "2026-12-18 08:09 UTC",
+      "price": 22214.8,
+      "change_pct": -0.53,
+      "as_of": "2026-12-21 08:08 UTC",
       "closes": [
-        22332.369140625,
         22126.359375,
         21956.810546875,
         21872.669921875,
-        22006.640625
+        22006.640625,
+        22214.80078125
       ],
       "name": "HANG SENG INDEX",
       "currency": "HKD"
     }
   },
   "global:market:^BSESN": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 83654.4,
-      "change_pct": -1.12,
-      "as_of": "2026-12-18 10:12 UTC",
+      "price": 83165.62,
+      "change_pct": -1.53,
+      "as_of": "2026-12-21 10:12 UTC",
       "closes": [
-        84602.546875,
         84459.90625,
         83537.3203125,
         83586.546875,
-        83654.3984375
+        83654.3984375,
+        83165.6171875
       ],
       "name": "S&P BSE SENSEX",
       "currency": "INR"
     }
   },
   "global:market:^NSEI": {
-    "fetched_at": "2026-12-20T09:17:27Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 25728.55,
-      "change_pct": -0.78,
-      "as_of": "2026-12-18 10:11 UTC",
+      "price": 25562.55,
+      "change_pct": -1.31,
+      "as_of": "2026-12-21 10:11 UTC",
       "closes": [
-        25931.5,
         25900.599609375,
         25666.69921875,
         25660.25,
-        25728.55078125
+        25728.55078125,
+        25562.55078125
       ],
       "name": "NIFTY 50",
       "currency": "INR"
     }
   },
   "global:market:^AXJO": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 8788.3,
-      "change_pct": -0.97,
-      "as_of": "2026-12-18 06:00 UTC",
+      "price": 8875.3,
+      "change_pct": 0.11,
+      "as_of": "2026-12-21 05:50 UTC",
       "closes": [
-        8865.7001953125,
         8838.2998046875,
         8721.7998046875,
         8724.400390625,
         8788.2998046875,
-        8788.2998046875
+        8875.2998046875
       ],
       "name": "S&P/ASX 200 [XJO]",
       "currency": "AUD"
     }
   },
   "global:market:^KS11": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 5150.48,
-      "change_pct": 1.7,
-      "as_of": "2026-12-18 11:05 UTC",
+      "price": 5290.34,
+      "change_pct": 3.1,
+      "as_of": "2026-12-21 06:30 UTC",
       "closes": [
-        5131.240234375,
         5010.0400390625,
         5039.68994140625,
         5153.66015625,
-        5150.47998046875
+        5150.47998046875,
+        5290.33984375
       ],
       "name": "KOSPI Composite Index",
       "currency": "KRW"
     }
   },
   "global:market:^GSPTSE": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
       "price": 34779.31,
       "change_pct": 0.19,
@@ -315424,344 +315423,327 @@
     }
   },
   "global:market:^SSMI": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 14810.32,
-      "change_pct": -0.16,
-      "as_of": "2026-12-18 16:30 UTC",
+      "price": 14769.19,
+      "change_pct": 0.11,
+      "as_of": "2026-12-21 10:14 UTC",
       "closes": [
-        14834.259765625,
         14753.2197265625,
         14643.6103515625,
         14667.9296875,
-        14810.3203125
+        14810.3203125,
+        14769.1904296875
       ],
       "name": "SMI PR",
       "currency": "CHF"
     }
   },
   "global:market:^IBEX": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 19003.5,
-      "change_pct": -0.08,
-      "as_of": "2026-12-18 16:35 UTC",
+      "price": 19112.3,
+      "change_pct": 1.24,
+      "as_of": "2026-12-21 10:14 UTC",
       "closes": [
-        19018.400390625,
         18878.30078125,
         18643.80078125,
         18838.19921875,
-        19003.5
+        19003.5,
+        19112.30078125
       ],
       "name": "IBEX 35",
       "currency": "EUR"
     }
   },
   "global:market:GC=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 3677.9,
-      "change_pct": -0.32,
-      "as_of": "2026-12-18 21:59 UTC",
+      "price": 3664.3,
+      "change_pct": 0.7,
+      "as_of": "2026-12-21 10:19 UTC",
       "closes": [
-        3689.60009765625,
-        3738.10009765625,
         3638.800048828125,
         3734.60009765625,
-        3677.89990234375
+        3677.89990234375,
+        3664.300048828125
       ],
       "name": "Gold Feb 27",
       "currency": "USD"
     }
   },
   "global:market:CL=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 80.69,
-      "change_pct": 4.09,
-      "as_of": "2026-12-18 21:59 UTC",
+      "price": 80.56,
+      "change_pct": 2.83,
+      "as_of": "2026-12-21 10:19 UTC",
       "closes": [
-        77.5199966430664,
-        76.08000183105469,
         78.33999633789062,
         81.51000213623047,
-        81.25
+        81.25,
+        80.55999755859375
       ],
       "name": "Crude Oil Feb 27",
       "currency": "USD"
     }
   },
   "global:market:BZ=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 87.8,
-      "change_pct": 3.56,
-      "as_of": "2026-12-18 21:59 UTC",
+      "price": 87.56,
+      "change_pct": 1.6,
+      "as_of": "2026-12-21 10:18 UTC",
       "closes": [
-        84.77999877929688,
-        83.16999816894531,
         86.18000030517578,
         89.66000366210938,
-        90.0199966430664
+        90.0199966430664,
+        87.55999755859375
       ],
       "name": "Brent Crude Oil Last Day Financ",
       "currency": "USD"
     }
   },
   "global:market:SI=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:14Z",
     "data": {
-      "price": 43.139,
-      "change_pct": 3.38,
-      "as_of": "2026-12-18 21:59 UTC",
+      "price": 42.9,
+      "change_pct": 3.67,
+      "as_of": "2026-12-21 10:18 UTC",
       "closes": [
-        41.72999954223633,
-        42.9379997253418,
         41.38100051879883,
         43.321998596191406,
-        42.74599838256836
+        42.74599838256836,
+        42.900001525878906
       ],
       "name": "Silver Mar 27",
       "currency": "USD"
     }
   },
   "global:market:HG=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 5.45,
-      "change_pct": 4.11,
-      "as_of": "2026-12-18 21:59 UTC",
+      "price": 5.499,
+      "change_pct": 5.3,
+      "as_of": "2026-12-21 10:19 UTC",
       "closes": [
-        5.235000133514404,
-        5.243500232696533,
         5.222499847412109,
         5.411499977111816,
-        5.382999897003174
+        5.382999897003174,
+        5.499499797821045
       ],
       "name": "Copper Mar 27",
       "currency": "USD"
     }
   },
   "global:market:ZC=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 441.25,
-      "change_pct": 3.76,
-      "as_of": "2026-12-18 19:19 UTC",
+      "price": 449.5,
+      "change_pct": 2.68,
+      "as_of": "2026-12-21 10:19 UTC",
       "closes": [
-        425.25,
-        443.75,
         437.75,
         441.5,
-        441.25
+        441.25,
+        449.5
       ],
       "name": "Corn Futures,Mar-2027",
       "currency": "USX"
     }
   },
   "global:market:ZS=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 1269.0,
-      "change_pct": 1.2,
-      "as_of": "2026-12-18 19:19 UTC",
+      "price": 1293.75,
+      "change_pct": 4.17,
+      "as_of": "2026-12-21 10:19 UTC",
       "closes": [
-        1254.0,
-        1240.5,
         1242.0,
         1259.5,
-        1271.25
+        1271.25,
+        1293.75
       ],
       "name": "Soybean Futures,Mar-2027",
       "currency": "USX"
     }
   },
   "global:market:NG=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 3.571,
-      "change_pct": -9.34,
-      "as_of": "2026-12-18 21:59 UTC",
+      "price": 3.518,
+      "change_pct": -9.73,
+      "as_of": "2026-12-21 10:19 UTC",
       "closes": [
-        3.938999891281128,
-        3.8519999980926514,
         3.8970000743865967,
         3.6070001125335693,
-        3.571000099182129
+        3.571000099182129,
+        3.5179998874664307
       ],
       "name": "Natural Gas Jan 27",
       "currency": "USD"
     }
   },
   "global:market:ZW=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 550.5,
-      "change_pct": 4.11,
-      "as_of": "2026-12-18 19:19 UTC",
+      "price": 559.25,
+      "change_pct": 2.38,
+      "as_of": "2026-12-21 10:18 UTC",
       "closes": [
-        528.75,
-        562.75,
         546.25,
         552.5,
-        550.5
+        550.5,
+        559.25
       ],
       "name": "Chicago SRW Wheat Futures,Mar-2",
       "currency": "USX"
     }
   },
   "global:market:KC=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 279.3,
-      "change_pct": 0.22,
-      "as_of": "2026-12-18 18:29 UTC",
+      "price": 275.25,
+      "change_pct": -2.05,
+      "as_of": "2026-12-21 10:07 UTC",
       "closes": [
-        278.70001220703125,
-        280.70001220703125,
         281.0,
         289.1000061035156,
-        294.29998779296875
+        294.29998779296875,
+        275.25
       ],
-      "name": "Coffee Mar 27",
+      "name": "Coffee May 27",
       "currency": "USX"
     }
   },
   "global:market:PL=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 1320.6,
-      "change_pct": 4.42,
-      "as_of": "2026-12-18 21:59 UTC",
+      "price": 1322.3,
+      "change_pct": 5.04,
+      "as_of": "2026-12-21 10:18 UTC",
       "closes": [
-        1264.699951171875,
-        1305.5999755859375,
         1258.800048828125,
         1319.800048828125,
-        1321.0999755859375
+        1321.0999755859375,
+        1322.300048828125
       ],
       "name": "Platinum Jan 27",
       "currency": "USD"
     }
   },
   "global:market:PA=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 918.3,
-      "change_pct": 5.52,
-      "as_of": "2026-12-18 21:57 UTC",
+      "price": 921.5,
+      "change_pct": 7.69,
+      "as_of": "2026-12-21 10:18 UTC",
       "closes": [
-        870.2999877929688,
-        886.5999755859375,
         855.7000122070312,
         913.2000122070312,
-        908.0999755859375
+        908.0999755859375,
+        921.5
       ],
       "name": "Palladium Mar 27",
       "currency": "USD"
     }
   },
   "global:market:SB=F": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 17.76,
-      "change_pct": -0.06,
-      "as_of": "2026-12-18 17:59 UTC",
+      "price": 17.74,
+      "change_pct": 1.08,
+      "as_of": "2026-12-21 10:09 UTC",
       "closes": [
-        17.770000457763672,
-        17.450000762939453,
         17.549999237060547,
         17.760000228881836,
-        17.75
+        17.75,
+        17.739999771118164
       ],
       "name": "Sugar #11 Mar 27",
       "currency": "USX"
     }
   },
   "global:market:EURUSD=X": {
-    "fetched_at": "2026-12-19T09:08:32Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 1.0669,
-      "change_pct": -1.08,
-      "as_of": "2026-12-19 05:34 UTC",
+      "price": 1.0702,
+      "change_pct": -0.38,
+      "as_of": "2026-12-21 10:29 UTC",
       "closes": [
-        1.0784927606582642,
         1.0743216276168823,
         1.0759629011154175,
         1.0671675205230713,
         1.0730650424957275,
-        1.066894292831421
+        1.0702054500579834
       ],
       "name": "EUR/USD",
       "currency": "USD"
     }
   },
   "global:market:USDINR=X": {
-    "fetched_at": "2026-12-19T09:08:33Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 92.31,
-      "change_pct": -0.08,
-      "as_of": "2026-12-19 03:30 UTC",
+      "price": 92.36,
+      "change_pct": 0.19,
+      "as_of": "2026-12-21 10:01 UTC",
       "closes": [
-        92.38099670410156,
         92.18289947509766,
         92.01000213623047,
         92.09519958496094,
         92.29509735107422,
-        92.30999755859375
+        92.36000061035156
       ],
       "name": "USD/INR",
       "currency": "INR"
     }
   },
   "global:market:USDCNY=X": {
-    "fetched_at": "2026-12-19T09:08:33Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 6.7034,
-      "change_pct": 0.38,
-      "as_of": "2026-12-19 03:30 UTC",
+      "price": 6.6925,
+      "change_pct": 0.22,
+      "as_of": "2026-12-21 10:28 UTC",
       "closes": [
-        6.678100109100342,
         6.678100109100342,
         6.700399875640869,
         6.710999965667725,
         6.7052001953125,
-        6.703400135040283
+        6.692500114440918
       ],
       "name": "USD/CNY",
       "currency": "CNY"
     }
   },
   "global:market:GBPUSD=X": {
-    "fetched_at": "2026-12-19T09:08:33Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 1.2772,
-      "change_pct": -1.12,
-      "as_of": "2026-12-19 05:34 UTC",
+      "price": 1.2779,
+      "change_pct": -0.54,
+      "as_of": "2026-12-21 10:29 UTC",
       "closes": [
-        1.2917225360870361,
         1.2848516702651978,
         1.284059762954712,
         1.2760473489761353,
         1.2792304754257202,
-        1.2772045135498047
+        1.2779226303100586
       ],
       "name": "GBP/USD",
       "currency": "USD"
     }
   },
   "global:market:USDJPY=X": {
-    "fetched_at": "2026-12-19T09:08:33Z",
+    "fetched_at": "2026-12-21T10:29:15Z",
     "data": {
-      "price": 161.779,
-      "change_pct": 0.23,
-      "as_of": "2026-12-18 21:59 UTC",
+      "price": 161.596,
+      "change_pct": -0.1,
+      "as_of": "2026-12-21 10:29 UTC",
       "closes": [
-        161.41000366210938,
         161.76199340820312,
         161.79299926757812,
         162.1439971923828,
-        161.49600219726562
+        161.49600219726562,
+        161.5959930419922
       ],
       "name": "USD/JPY",
       "currency": "JPY"
