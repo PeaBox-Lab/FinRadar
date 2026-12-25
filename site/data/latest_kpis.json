@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:13:57Z",
+  "generated_at": "2026-12-25T09:26:15Z",
   "last_updated_month": "2026-12",
   "sources": {
     "world_bank": "api.worldbank.org/v2 (live)",
@@ -21,6 +21,7 @@
       "SH.IMM.MEAS": "2024",
       "SE.PRM.TCHR": "2025",
       "AG.LND.IRIG.AG.ZS": "2024",
+      "FS.AST.PRVT.GD.ZS": "2025",
       "FB.BNK.CAPA.ZS": "2025"
     },
     "VNM": {
@@ -35,6 +36,7 @@
     },
     "BRA": {
       "NY.GDP.MKTP.KD.ZG": "2025",
+      "BN.CAB.XOKA.GD.ZS": "2025",
       "BX.KLT.DINV.WD.GD.ZS": "2025"
     },
     "MEX": {
@@ -73,7 +75,7 @@
       "iso": "BRA",
       "name": "Brazil",
       "real_gdp_growth": 2.2857464902475,
-      "current_account": null,
+      "current_account": -2.95645778306165,
       "fdi_inflows": 3.73015293913172,
       "source": "World Bank — NY.GDP.MKTP.KD.ZG / BN.CAB.XOKA.GD.ZS / BX.KLT.DINV.WD.GD.ZS"
     },
@@ -1634,7 +1636,7 @@
           "iso": "BRA",
           "name": "Brazil",
           "real_gdp_growth": 2.2857464902475,
-          "current_account": null,
+          "current_account": -2.95645778306165,
           "fdi_inflows": 3.73015293913172,
           "source": "World Bank (live)"
         },
