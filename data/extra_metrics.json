@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:23:19Z",
+  "generated_at": "2026-12-26T09:48:20Z",
   "methodology": "Public official APIs first. Derived values are computed from the series listed in this file; Yahoo Finance market snapshots are secondary, delayed references.",
   "series": [
     {
@@ -3744,7 +3744,7 @@
     }
   ],
   "global": {
-    "generated_at": "2026-12-25T10:23:19Z",
+    "generated_at": "2026-12-26T09:48:20Z",
     "methodology": "Official-first curated feeds. ECB, BIS, IMF, WTO and World Bank values are published by those institutions. Yahoo Finance quotes are secondary, delayed market references clearly labelled as such. Derived KPIs are calculated here.",
     "sections": [
       {
@@ -19857,18 +19857,6 @@
               },
               {
                 "period": "2024",
-                "value": 125105.0
-              },
-              {
-                "period": "2024",
-                "value": 130215.0
-              },
-              {
-                "period": "2024",
-                "value": 120172.0
-              },
-              {
-                "period": "2024",
                 "value": 115388.0
               },
               {
@@ -19878,6 +19866,18 @@
               {
                 "period": "2024",
                 "value": 112902.0
+              },
+              {
+                "period": "2024",
+                "value": 125105.0
+              },
+              {
+                "period": "2024",
+                "value": 130215.0
+              },
+              {
+                "period": "2024",
+                "value": 120172.0
               },
               {
                 "period": "2024",
@@ -19950,11 +19950,15 @@
             "points": [
               {
                 "period": "2023",
+                "value": 77341.0
+              },
+              {
+                "period": "2023",
                 "value": 63332.0
               },
               {
                 "period": "2023",
-                "value": 77341.0
+                "value": 65578.0
               },
               {
                 "period": "2023",
@@ -19978,7 +19982,7 @@
               },
               {
                 "period": "2023",
-                "value": 65578.0
+                "value": 71659.0
               },
               {
                 "period": "2023",
@@ -19986,15 +19990,11 @@
               },
               {
                 "period": "2023",
-                "value": 71659.0
+                "value": 61793.0
               },
               {
                 "period": "2023",
                 "value": 64607.0
-              },
-              {
-                "period": "2023",
-                "value": 61793.0
               },
               {
                 "period": "2024",
@@ -20026,19 +20026,19 @@
               },
               {
                 "period": "2024",
-                "value": 60947.0
-              },
-              {
-                "period": "2024",
-                "value": 65549.0
-              },
-              {
-                "period": "2024",
                 "value": 62373.0
               },
               {
                 "period": "2024",
                 "value": 58010.0
+              },
+              {
+                "period": "2024",
+                "value": 60947.0
+              },
+              {
+                "period": "2024",
+                "value": 65549.0
               },
               {
                 "period": "2024",
@@ -20082,20 +20082,20 @@
               },
               {
                 "period": "2025",
+                "value": 65483.0
+              },
+              {
+                "period": "2025",
                 "value": 64545.0
               },
               {
                 "period": "2025",
                 "value": 62568.0
-              },
-              {
-                "period": "2025",
-                "value": 65483.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 65483.0,
-            "change_pct": 4.66
+            "latest_value": 62568.0,
+            "change_pct": -3.06
           },
           {
             "key": "wto-its_mtv_mm-356",
@@ -20272,19 +20272,7 @@
             "points": [
               {
                 "period": "2023",
-                "value": 62803.0
-              },
-              {
-                "period": "2023",
-                "value": 69560.0
-              },
-              {
-                "period": "2023",
-                "value": 63682.0
-              },
-              {
-                "period": "2023",
-                "value": 67982.0
+                "value": 63691.0
               },
               {
                 "period": "2023",
@@ -20296,11 +20284,31 @@
               },
               {
                 "period": "2023",
-                "value": 60252.0
+                "value": 62803.0
+              },
+              {
+                "period": "2023",
+                "value": 69560.0
               },
               {
                 "period": "2023",
                 "value": 66478.0
+              },
+              {
+                "period": "2023",
+                "value": 67982.0
+              },
+              {
+                "period": "2023",
+                "value": 61699.0
+              },
+              {
+                "period": "2023",
+                "value": 60252.0
+              },
+              {
+                "period": "2023",
+                "value": 63682.0
               },
               {
                 "period": "2023",
@@ -20309,14 +20317,6 @@
               {
                 "period": "2023",
                 "value": 69758.0
-              },
-              {
-                "period": "2023",
-                "value": 61699.0
-              },
-              {
-                "period": "2023",
-                "value": 63691.0
               },
               {
                 "period": "2024",
@@ -20433,19 +20433,11 @@
             "points": [
               {
                 "period": "2023",
-                "value": 59636.0
+                "value": 54251.0
               },
               {
                 "period": "2023",
-                "value": 51940.0
-              },
-              {
-                "period": "2023",
-                "value": 59037.0
-              },
-              {
-                "period": "2023",
-                "value": 55370.0
+                "value": 48738.0
               },
               {
                 "period": "2023",
@@ -20457,19 +20449,11 @@
               },
               {
                 "period": "2023",
-                "value": 54251.0
-              },
-              {
-                "period": "2023",
-                "value": 48738.0
-              },
-              {
-                "period": "2023",
                 "value": 53055.0
               },
               {
                 "period": "2023",
-                "value": 50973.0
+                "value": 51940.0
               },
               {
                 "period": "2023",
@@ -20480,16 +20464,20 @@
                 "value": 53123.0
               },
               {
-                "period": "2024",
-                "value": 48222.0
+                "period": "2023",
+                "value": 59037.0
               },
               {
-                "period": "2024",
-                "value": 54475.0
+                "period": "2023",
+                "value": 55370.0
               },
               {
-                "period": "2024",
-                "value": 52113.0
+                "period": "2023",
+                "value": 59636.0
+              },
+              {
+                "period": "2023",
+                "value": 50973.0
               },
               {
                 "period": "2024",
@@ -20497,15 +20485,15 @@
               },
               {
                 "period": "2024",
-                "value": 49090.0
+                "value": 52113.0
               },
               {
                 "period": "2024",
-                "value": 53839.0
+                "value": 54475.0
               },
               {
                 "period": "2024",
-                "value": 54055.0
+                "value": 48222.0
               },
               {
                 "period": "2024",
@@ -20526,6 +20514,26 @@
               {
                 "period": "2024",
                 "value": 54866.0
+              },
+              {
+                "period": "2024",
+                "value": 54055.0
+              },
+              {
+                "period": "2024",
+                "value": 49090.0
+              },
+              {
+                "period": "2024",
+                "value": 53839.0
+              },
+              {
+                "period": "2025",
+                "value": 54210.0
+              },
+              {
+                "period": "2025",
+                "value": 51857.0
               },
               {
                 "period": "2025",
@@ -20557,7 +20565,7 @@
               },
               {
                 "period": "2025",
-                "value": 50826.0
+                "value": 50345.0
               },
               {
                 "period": "2025",
@@ -20565,20 +20573,12 @@
               },
               {
                 "period": "2025",
-                "value": 54210.0
-              },
-              {
-                "period": "2025",
-                "value": 51857.0
-              },
-              {
-                "period": "2025",
-                "value": 50345.0
+                "value": 50826.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 50345.0,
-            "change_pct": -2.92
+            "latest_value": 50826.0,
+            "change_pct": -4.52
           },
           {
             "key": "wto-its_mtv_mm-250",
@@ -42706,7 +42706,7 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 2701.397,
+              "value": 2701.3967,
               "change_pct": 1.26,
               "as_of": "2026-12-24 18:22 UTC",
               "status": "live",
@@ -43684,9 +43684,9 @@
               "exchange": "FX",
               "unit": "USD per EUR",
               "currency": "USD",
-              "value": 1.0716,
-              "change_pct": 0.33,
-              "as_of": "2026-12-25 07:49 UTC",
+              "value": 1.0704,
+              "change_pct": 0.22,
+              "as_of": "2026-12-25 22:29 UTC",
               "status": "live",
               "provider_name": "EUR/USD",
               "points": [
@@ -43705,10 +43705,6 @@
                 {
                   "period": "3",
                   "value": 1.067463755607605
-                },
-                {
-                  "period": "4",
-                  "value": 1.0715816020965576
                 }
               ],
               "definition": "Delayed market reference quote for EUR / USD (FX).",
@@ -43725,7 +43721,7 @@
               "currency": "INR",
               "value": 92.93,
               "change_pct": 0.68,
-              "as_of": "2026-12-25 03:30 UTC",
+              "as_of": "2026-12-26 03:30 UTC",
               "status": "live",
               "provider_name": "USD/INR",
               "points": [
@@ -43783,10 +43779,6 @@
                 {
                   "period": "3",
                   "value": 161.8090057373047
-                },
-                {
-                  "period": "4",
-                  "value": 161.8000030517578
                 }
               ],
               "definition": "Delayed market reference quote for USD / JPY (FX).",
@@ -43801,9 +43793,9 @@
               "exchange": "FX",
               "unit": "USD per GBP",
               "currency": "USD",
-              "value": 1.2792,
-              "change_pct": 0.07,
-              "as_of": "2026-12-25 09:51 UTC",
+              "value": 1.2796,
+              "change_pct": 0.1,
+              "as_of": "2026-12-25 22:29 UTC",
               "status": "live",
               "provider_name": "GBP/USD",
               "points": [
@@ -43822,10 +43814,6 @@
                 {
                   "period": "3",
                   "value": 1.275022268295288
-                },
-                {
-                  "period": "4",
-                  "value": 1.2791650295257568
                 }
               ],
               "definition": "Delayed market reference quote for GBP / USD (FX).",
@@ -43840,9 +43828,9 @@
               "exchange": "FX",
               "unit": "CNY per USD",
               "currency": "CNY",
-              "value": 6.6807,
+              "value": 6.6803,
               "change_pct": -0.37,
-              "as_of": "2026-12-25 10:17 UTC",
+              "as_of": "2026-12-26 04:31 UTC",
               "status": "live",
               "provider_name": "USD/CNY",
               "points": [
@@ -43864,7 +43852,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 6.680699825286865
+                  "value": 6.680300235748291
                 }
               ],
               "definition": "Delayed market reference quote for USD / CNY (FX).",
@@ -44206,7 +44194,7 @@
     }
   },
   "discovery": {
-    "scanned_at": "2026-12-25T10:23:19Z",
+    "scanned_at": "2026-12-26T09:48:20Z",
     "scope": "Curated scan: official portal metadata plus live series actually fetched in this run.",
     "key_mode": "public sample key (rate-limited)",
     "portals": [
