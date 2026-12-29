@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:17:48Z",
+  "generated_at": "2026-12-29T10:56:27Z",
   "methodology": "Public official APIs first. Derived values are computed from the series listed in this file; Yahoo Finance market snapshots are secondary, delayed references.",
   "series": [
     {
@@ -246,7 +246,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 2670.30209540351,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "The read operation timed out"
     },
     {
       "code": "NY.GDP.PCAP.KD.ZG",
@@ -369,7 +370,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 6.86650416497699,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "The read operation timed out"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
@@ -492,7 +494,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 2.39884954182294,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "The read operation timed out"
     },
     {
       "code": "SP.POP.TOTL",
@@ -984,7 +987,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 68.4281617563294,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "The read operation timed out"
     },
     {
       "code": "SP.DYN.LE00.IN",
@@ -1174,7 +1178,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 78.1665420532227,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "The read operation timed out"
     },
     {
       "code": "NY.GDS.TOTL.ZS",
@@ -1297,7 +1302,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 32.3142245068528,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "FS.AST.PRVT.GD.ZS",
@@ -1654,7 +1660,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 1.0435425329215,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "BN.CAB.XOKA.GD.ZS",
@@ -1900,7 +1907,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 7.85087469673438,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "EN.ATM.PM25.MC.M3",
@@ -2134,7 +2142,8 @@
       ],
       "latest_year": 2024,
       "latest_value": 99.9,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "IT.NET.USER.ZS",
@@ -2380,7 +2389,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 87.1584483507393,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "SL.UEM.TOTL.ZS",
@@ -2503,7 +2513,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 4.219,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "SI.POV.DDAY",
@@ -2542,7 +2553,8 @@
       ],
       "latest_year": 2023,
       "latest_value": 2.6,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "NY.GDP.MKTP.KD.ZG",
@@ -2665,7 +2677,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 2.94930181793272,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
@@ -2788,7 +2801,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 3.17253034260247,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "NY.GDP.MKTP.KD.ZG",
@@ -2911,7 +2925,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 8.01882998978245,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "NY.GDP.MKTP.KD.ZG",
@@ -3157,7 +3172,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 2.2857464902475,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     },
     {
       "code": "NY.GDP.MKTP.KD.ZG",
@@ -3280,7 +3296,8 @@
       ],
       "latest_year": 2025,
       "latest_value": 0.49702770288711,
-      "status": "live"
+      "status": "cached",
+      "fetch_error": "HTTP Error 502: Bad Gateway"
     }
   ],
   "census": {
@@ -3744,7 +3761,7 @@
     }
   ],
   "global": {
-    "generated_at": "2026-12-28T11:17:48Z",
+    "generated_at": "2026-12-29T10:56:27Z",
     "methodology": "Official-first curated feeds. ECB, BIS, IMF, WTO and World Bank values are published by those institutions. Yahoo Finance quotes are secondary, delayed market references clearly labelled as such. Derived KPIs are calculated here.",
     "sections": [
       {
@@ -3770,10 +3787,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 1.1224
-              },
               {
                 "period": "2026-11-06",
                 "value": 1.1165
@@ -3913,11 +3926,15 @@
               {
                 "period": "2026-12-24",
                 "value": 1.0695
+              },
+              {
+                "period": "2026-12-28",
+                "value": 1.0677
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 1.0695,
-            "change_pct": 0.16
+            "latest_period": "2026-12-28",
+            "latest_value": 1.0677,
+            "change_pct": -0.17
           },
           {
             "key": "ecb-exr-gbp",
@@ -3931,10 +3948,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 0.83393
-              },
               {
                 "period": "2026-11-06",
                 "value": 0.83415
@@ -4074,11 +4087,15 @@
               {
                 "period": "2026-12-24",
                 "value": 0.83718
+              },
+              {
+                "period": "2026-12-28",
+                "value": 0.83538
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 0.83718,
-            "change_pct": 0.06
+            "latest_period": "2026-12-28",
+            "latest_value": 0.83538,
+            "change_pct": -0.22
           },
           {
             "key": "ecb-exr-jpy",
@@ -4092,10 +4109,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 177.85
-              },
               {
                 "period": "2026-11-06",
                 "value": 176.77
@@ -4235,11 +4248,15 @@
               {
                 "period": "2026-12-24",
                 "value": 173.21
+              },
+              {
+                "period": "2026-12-28",
+                "value": 173.58
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 173.21,
-            "change_pct": 0.28
+            "latest_period": "2026-12-28",
+            "latest_value": 173.58,
+            "change_pct": 0.21
           },
           {
             "key": "ecb-exr-inr",
@@ -4253,10 +4270,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 106.0395
-              },
               {
                 "period": "2026-11-06",
                 "value": 104.8645
@@ -4396,11 +4409,15 @@
               {
                 "period": "2026-12-24",
                 "value": 99.3505
+              },
+              {
+                "period": "2026-12-28",
+                "value": 99.8255
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 99.3505,
-            "change_pct": 0.21
+            "latest_period": "2026-12-28",
+            "latest_value": 99.8255,
+            "change_pct": 0.48
           },
           {
             "key": "ecb-exr-cny",
@@ -4414,10 +4431,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 7.4846
-              },
               {
                 "period": "2026-11-06",
                 "value": 7.4485
@@ -4557,11 +4570,15 @@
               {
                 "period": "2026-12-24",
                 "value": 7.1433
+              },
+              {
+                "period": "2026-12-28",
+                "value": 7.1355
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 7.1433,
-            "change_pct": -0.2
+            "latest_period": "2026-12-28",
+            "latest_value": 7.1355,
+            "change_pct": -0.11
           },
           {
             "key": "ecb-exr-aud",
@@ -4575,10 +4592,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 1.6033
-              },
               {
                 "period": "2026-11-06",
                 "value": 1.625
@@ -4718,11 +4731,15 @@
               {
                 "period": "2026-12-24",
                 "value": 1.6412
+              },
+              {
+                "period": "2026-12-28",
+                "value": 1.6424
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 1.6412,
-            "change_pct": -0.15
+            "latest_period": "2026-12-28",
+            "latest_value": 1.6424,
+            "change_pct": 0.07
           },
           {
             "key": "ecb-exr-cad",
@@ -4736,10 +4753,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 1.5675
-              },
               {
                 "period": "2026-11-06",
                 "value": 1.5705
@@ -4879,11 +4892,15 @@
               {
                 "period": "2026-12-24",
                 "value": 1.5362
+              },
+              {
+                "period": "2026-12-28",
+                "value": 1.5321
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 1.5362,
-            "change_pct": 0.04
+            "latest_period": "2026-12-28",
+            "latest_value": 1.5321,
+            "change_pct": -0.27
           },
           {
             "key": "ecb-exr-chf",
@@ -4897,10 +4914,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 0.918
-              },
               {
                 "period": "2026-11-06",
                 "value": 0.9143
@@ -5040,11 +5053,15 @@
               {
                 "period": "2026-12-24",
                 "value": 0.9249
+              },
+              {
+                "period": "2026-12-28",
+                "value": 0.9237
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 0.9249,
-            "change_pct": 0.0
+            "latest_period": "2026-12-28",
+            "latest_value": 0.9237,
+            "change_pct": -0.13
           },
           {
             "key": "ecb-exr-brl",
@@ -5058,10 +5075,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 6.1355
-              },
               {
                 "period": "2026-11-06",
                 "value": 6.1449
@@ -5201,11 +5214,15 @@
               {
                 "period": "2026-12-24",
                 "value": 6.0418
+              },
+              {
+                "period": "2026-12-28",
+                "value": 6.0621
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 6.0418,
-            "change_pct": 0.11
+            "latest_period": "2026-12-28",
+            "latest_value": 6.0621,
+            "change_pct": 0.34
           },
           {
             "key": "ecb-exr-mxn",
@@ -5219,10 +5236,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 20.8655
-              },
               {
                 "period": "2026-11-06",
                 "value": 20.8828
@@ -5362,11 +5375,15 @@
               {
                 "period": "2026-12-24",
                 "value": 21.322
+              },
+              {
+                "period": "2026-12-28",
+                "value": 21.3089
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 21.322,
-            "change_pct": -0.38
+            "latest_period": "2026-12-28",
+            "latest_value": 21.3089,
+            "change_pct": -0.06
           },
           {
             "key": "ecb-exr-zar",
@@ -5380,10 +5397,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 18.4268
-              },
               {
                 "period": "2026-11-06",
                 "value": 18.4649
@@ -5523,11 +5536,15 @@
               {
                 "period": "2026-12-24",
                 "value": 18.9841
+              },
+              {
+                "period": "2026-12-28",
+                "value": 19.0743
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 18.9841,
-            "change_pct": -0.04
+            "latest_period": "2026-12-28",
+            "latest_value": 19.0743,
+            "change_pct": 0.48
           },
           {
             "key": "ecb-exr-krw",
@@ -5541,10 +5558,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 1509.28
-              },
               {
                 "period": "2026-11-06",
                 "value": 1517.02
@@ -5684,11 +5697,15 @@
               {
                 "period": "2026-12-24",
                 "value": 1427.52
+              },
+              {
+                "period": "2026-12-28",
+                "value": 1430.08
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 1427.52,
-            "change_pct": -0.14
+            "latest_period": "2026-12-28",
+            "latest_value": 1430.08,
+            "change_pct": 0.18
           },
           {
             "key": "ecb-exr-sgd",
@@ -5702,10 +5719,6 @@
             "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 1.4336
-              },
               {
                 "period": "2026-11-06",
                 "value": 1.4309
@@ -5845,11 +5858,15 @@
               {
                 "period": "2026-12-24",
                 "value": 1.3894
+              },
+              {
+                "period": "2026-12-28",
+                "value": 1.3892
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 1.3894,
-            "change_pct": 0.0
+            "latest_period": "2026-12-28",
+            "latest_value": 1.3892,
+            "change_pct": -0.01
           },
           {
             "key": "ecb-cross-inr-usd",
@@ -5863,10 +5880,6 @@
             "source_url": "https://data-api.ecb.europa.eu/service/data/EXR",
             "status": "live",
             "points": [
-              {
-                "period": "2026-11-05",
-                "value": 94.47567712045617
-              },
               {
                 "period": "2026-11-06",
                 "value": 93.92252575011196
@@ -6006,11 +6019,15 @@
               {
                 "period": "2026-12-24",
                 "value": 92.89434315100515
+              },
+              {
+                "period": "2026-12-28",
+                "value": 93.49583216259248
               }
             ],
-            "latest_period": "2026-12-24",
-            "latest_value": 92.89434315100515,
-            "change_pct": 0.05
+            "latest_period": "2026-12-28",
+            "latest_value": 93.49583216259248,
+            "change_pct": 0.65
           }
         ]
       },
@@ -17803,7 +17820,7 @@
         "source_url": "https://www.imf.org/external/datamapper/api/v2",
         "definition": "Current account balance as a share of GDP.",
         "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
-        "status": "live",
+        "status": "cached",
         "items": [
           {
             "key": "imf-bca-australia",
@@ -17815,7 +17832,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -17896,7 +17913,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -17977,7 +17994,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18058,7 +18075,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18139,7 +18156,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18220,7 +18237,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18301,7 +18318,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18382,7 +18399,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18463,7 +18480,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18544,7 +18561,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18625,7 +18642,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18706,7 +18723,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18787,7 +18804,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18868,7 +18885,7 @@
             "guide": "Deficits can fund productive investment, but persistent deficits need stable financing.",
             "source": "World Bank Open Data (IMF WEO fallback)",
             "source_url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -18939,7 +18956,8 @@
             "latest_value": -931962000000.0,
             "change_pct": 5.25
           }
-        ]
+        ],
+        "status_note": "HTTP Error 403: Forbidden \u2014 World Bank equivalent shown \u2014 last-known-good values shown"
       },
       {
         "id": "wto-its-mtv-ax",
@@ -20111,39 +20129,11 @@
             "points": [
               {
                 "period": "2023",
-                "value": 52929.0
-              },
-              {
-                "period": "2023",
-                "value": 57510.0
-              },
-              {
-                "period": "2023",
-                "value": 62278.0
-              },
-              {
-                "period": "2023",
                 "value": 53587.0
               },
               {
                 "period": "2023",
-                "value": 60937.0
-              },
-              {
-                "period": "2023",
                 "value": 49087.0
-              },
-              {
-                "period": "2023",
-                "value": 63877.0
-              },
-              {
-                "period": "2023",
-                "value": 53518.0
-              },
-              {
-                "period": "2023",
-                "value": 53483.0
               },
               {
                 "period": "2023",
@@ -20155,35 +20145,35 @@
               },
               {
                 "period": "2023",
+                "value": 52929.0
+              },
+              {
+                "period": "2023",
+                "value": 60937.0
+              },
+              {
+                "period": "2023",
+                "value": 63877.0
+              },
+              {
+                "period": "2023",
                 "value": 57168.0
               },
               {
-                "period": "2024",
-                "value": 61660.0
+                "period": "2023",
+                "value": 57510.0
               },
               {
-                "period": "2024",
-                "value": 53882.0
+                "period": "2023",
+                "value": 62278.0
               },
               {
-                "period": "2024",
-                "value": 60930.0
+                "period": "2023",
+                "value": 53518.0
               },
               {
-                "period": "2024",
-                "value": 57011.0
-              },
-              {
-                "period": "2024",
-                "value": 54474.0
-              },
-              {
-                "period": "2024",
-                "value": 55999.0
-              },
-              {
-                "period": "2024",
-                "value": 59476.0
+                "period": "2023",
+                "value": 53483.0
               },
               {
                 "period": "2024",
@@ -20203,11 +20193,35 @@
               },
               {
                 "period": "2024",
+                "value": 61660.0
+              },
+              {
+                "period": "2024",
+                "value": 57011.0
+              },
+              {
+                "period": "2024",
+                "value": 59476.0
+              },
+              {
+                "period": "2024",
                 "value": 58445.0
               },
               {
-                "period": "2025",
-                "value": 59768.0
+                "period": "2024",
+                "value": 54474.0
+              },
+              {
+                "period": "2024",
+                "value": 55999.0
+              },
+              {
+                "period": "2024",
+                "value": 53882.0
+              },
+              {
+                "period": "2024",
+                "value": 60930.0
               },
               {
                 "period": "2025",
@@ -20227,11 +20241,15 @@
               },
               {
                 "period": "2025",
-                "value": 60803.0
+                "value": 59768.0
               },
               {
                 "period": "2025",
                 "value": 61920.0
+              },
+              {
+                "period": "2025",
+                "value": 76730.0
               },
               {
                 "period": "2025",
@@ -20243,7 +20261,7 @@
               },
               {
                 "period": "2025",
-                "value": 76730.0
+                "value": 60803.0
               },
               {
                 "period": "2025",
@@ -20433,35 +20451,7 @@
             "points": [
               {
                 "period": "2023",
-                "value": 54251.0
-              },
-              {
-                "period": "2023",
-                "value": 48738.0
-              },
-              {
-                "period": "2023",
-                "value": 53441.0
-              },
-              {
-                "period": "2023",
-                "value": 51998.0
-              },
-              {
-                "period": "2023",
-                "value": 53055.0
-              },
-              {
-                "period": "2023",
-                "value": 51940.0
-              },
-              {
-                "period": "2023",
-                "value": 51010.0
-              },
-              {
-                "period": "2023",
-                "value": 53123.0
+                "value": 55370.0
               },
               {
                 "period": "2023",
@@ -20469,23 +20459,43 @@
               },
               {
                 "period": "2023",
-                "value": 55370.0
+                "value": 59636.0
               },
               {
                 "period": "2023",
-                "value": 59636.0
+                "value": 51940.0
+              },
+              {
+                "period": "2023",
+                "value": 54251.0
+              },
+              {
+                "period": "2023",
+                "value": 53055.0
+              },
+              {
+                "period": "2023",
+                "value": 48738.0
               },
               {
                 "period": "2023",
                 "value": 50973.0
               },
               {
-                "period": "2024",
-                "value": 53133.0
+                "period": "2023",
+                "value": 51010.0
               },
               {
-                "period": "2024",
-                "value": 52113.0
+                "period": "2023",
+                "value": 51998.0
+              },
+              {
+                "period": "2023",
+                "value": 53441.0
+              },
+              {
+                "period": "2023",
+                "value": 53123.0
               },
               {
                 "period": "2024",
@@ -20494,6 +20504,30 @@
               {
                 "period": "2024",
                 "value": 48222.0
+              },
+              {
+                "period": "2024",
+                "value": 52113.0
+              },
+              {
+                "period": "2024",
+                "value": 53133.0
+              },
+              {
+                "period": "2024",
+                "value": 54821.0
+              },
+              {
+                "period": "2024",
+                "value": 49090.0
+              },
+              {
+                "period": "2024",
+                "value": 53839.0
+              },
+              {
+                "period": "2024",
+                "value": 54055.0
               },
               {
                 "period": "2024",
@@ -20509,31 +20543,11 @@
               },
               {
                 "period": "2024",
-                "value": 54821.0
-              },
-              {
-                "period": "2024",
                 "value": 54866.0
               },
               {
-                "period": "2024",
-                "value": 54055.0
-              },
-              {
-                "period": "2024",
-                "value": 49090.0
-              },
-              {
-                "period": "2024",
-                "value": 53839.0
-              },
-              {
                 "period": "2025",
-                "value": 54210.0
-              },
-              {
-                "period": "2025",
-                "value": 51857.0
+                "value": 51172.0
               },
               {
                 "period": "2025",
@@ -20545,7 +20559,19 @@
               },
               {
                 "period": "2025",
-                "value": 51172.0
+                "value": 53233.0
+              },
+              {
+                "period": "2025",
+                "value": 50345.0
+              },
+              {
+                "period": "2025",
+                "value": 51857.0
+              },
+              {
+                "period": "2025",
+                "value": 54210.0
               },
               {
                 "period": "2025",
@@ -20553,7 +20579,7 @@
               },
               {
                 "period": "2025",
-                "value": 53511.0
+                "value": 50826.0
               },
               {
                 "period": "2025",
@@ -20565,20 +20591,12 @@
               },
               {
                 "period": "2025",
-                "value": 50345.0
-              },
-              {
-                "period": "2025",
-                "value": 53233.0
-              },
-              {
-                "period": "2025",
-                "value": 50826.0
+                "value": 53511.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 50826.0,
-            "change_pct": -4.52
+            "latest_value": 53511.0,
+            "change_pct": -6.72
           },
           {
             "key": "wto-its_mtv_mm-250",
@@ -20752,7 +20770,7 @@
         "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
         "definition": "Official exchange rate used by the World Bank, in local currency units per US dollar.",
         "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
-        "status": "live",
+        "status": "cached",
         "items": [
           {
             "key": "wb-global-pa-nus-fcrf-australia",
@@ -20764,7 +20782,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -20845,7 +20863,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -20926,7 +20944,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21007,7 +21025,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21088,7 +21106,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21169,7 +21187,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21250,7 +21268,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21331,7 +21349,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21412,7 +21430,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21493,7 +21511,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21574,7 +21592,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21655,7 +21673,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21736,7 +21754,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21817,7 +21835,7 @@
             "guide": "Used with the PPP conversion factor to build a cost-of-living proxy. Market quotes can differ.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21888,7 +21906,8 @@
             "latest_value": 1.0,
             "change_pct": 0.0
           }
-        ]
+        ],
+        "status_note": "HTTP Error 502: Bad Gateway \u2014 last-known-good values shown"
       },
       {
         "id": "wb-pa-nus-ppp",
@@ -21899,7 +21918,7 @@
         "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
         "definition": "Number of local currency units needed to buy the same bundle of goods that one international dollar buys in the United States.",
         "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
-        "status": "live",
+        "status": "cached",
         "items": [
           {
             "key": "wb-global-pa-nus-ppp-australia",
@@ -21911,7 +21930,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -21992,7 +22011,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22073,7 +22092,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22154,7 +22173,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22235,7 +22254,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22316,7 +22335,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22397,7 +22416,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22478,7 +22497,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22559,7 +22578,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22640,7 +22659,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22721,7 +22740,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22802,7 +22821,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22883,7 +22902,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -22964,7 +22983,7 @@
             "guide": "Use with the price-level ratio to separate currency effects from real price differences.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -23035,7 +23054,8 @@
             "latest_value": 1.0,
             "change_pct": 0.0
           }
-        ]
+        ],
+        "status_note": "HTTP Error 502: Bad Gateway \u2014 last-known-good values shown"
       },
       {
         "id": "wb-ji-wag-gndr",
@@ -23484,7 +23504,7 @@
         "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
         "definition": "Bank capital as a share of total bank assets.",
         "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
-        "status": "live",
+        "status": "cached",
         "items": [
           {
             "key": "wb-global-fb-bnk-capa-zs-australia",
@@ -23496,7 +23516,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -23577,7 +23597,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -23658,7 +23678,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -23739,7 +23759,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2014",
@@ -23788,7 +23808,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -23865,7 +23885,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2022",
@@ -23898,7 +23918,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2011",
@@ -23975,7 +23995,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -24056,7 +24076,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2013",
@@ -24113,7 +24133,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -24194,7 +24214,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -24271,7 +24291,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -24344,7 +24364,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -24425,7 +24445,7 @@
             "guide": "A thicker capital buffer generally improves resilience, but very high ratios can also indicate a smaller loan book.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -24496,7 +24516,8 @@
             "latest_value": 9.17401570770544,
             "change_pct": 2.94
           }
-        ]
+        ],
+        "status_note": "HTTP Error 502: Bad Gateway \u2014 last-known-good values shown"
       },
       {
         "id": "wb-fb-ast-nper-zs",
@@ -28953,7 +28974,7 @@
         "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
         "definition": "Value of domestic shares traded divided by market capitalisation.",
         "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
-        "status": "live",
+        "status": "cached",
         "items": [
           {
             "key": "wb-global-cm-mkt-trnr-australia",
@@ -28965,7 +28986,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29042,7 +29063,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29119,7 +29140,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29196,7 +29217,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29273,7 +29294,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29314,7 +29335,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29391,7 +29412,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29468,7 +29489,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29541,7 +29562,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29618,7 +29639,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29695,7 +29716,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29772,7 +29793,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29849,7 +29870,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29894,7 +29915,7 @@
             "guide": "Higher turnover usually means more liquid markets, but it can also reflect short-term speculation.",
             "source": "World Bank Open Data",
             "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -29961,7 +29982,8 @@
             "latest_value": 68.5048446,
             "change_pct": -9.96
           }
-        ]
+        ],
+        "status_note": "HTTP Error 502: Bad Gateway \u2014 last-known-good values shown"
       },
       {
         "id": "wb-price-level-ratio",
@@ -29972,7 +29994,7 @@
         "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
         "definition": "PPP conversion factor divided by the market exchange rate.",
         "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
-        "status": "live",
+        "status": "cached",
         "items": [
           {
             "key": "wb-global-price-level-ratio-australia",
@@ -29984,7 +30006,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30065,7 +30087,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30146,7 +30168,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30227,7 +30249,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30308,7 +30330,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30389,7 +30411,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30470,7 +30492,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30551,7 +30573,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30632,7 +30654,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30713,7 +30735,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30794,7 +30816,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30875,7 +30897,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -30956,7 +30978,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -31037,7 +31059,7 @@
             "guide": "It approximates how expensive a country is relative to the United States. It is not a city-level cost-of-living index.",
             "source": "World Bank Open Data (derived)",
             "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
-            "status": "live",
+            "status": "cached",
             "points": [
               {
                 "period": "2010",
@@ -31108,7 +31130,8 @@
             "latest_value": 1.0,
             "change_pct": 0.0
           }
-        ]
+        ],
+        "status_note": "HTTP Error 502: Bad Gateway \u2014 last-known-good values shown"
       }
     ],
     "commodities": {
@@ -42589,31 +42612,31 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 7430.93,
-              "change_pct": 3.26,
-              "as_of": "2026-12-24 18:41 UTC",
+              "value": 7418.97,
+              "change_pct": 1.61,
+              "as_of": "2026-12-28 21:36 UTC",
               "status": "live",
               "provider_name": "S&P 500",
               "points": [
                 {
                   "period": "0",
-                  "value": 7301.330078125
-                },
-                {
-                  "period": "1",
                   "value": 7349.16015625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 7318.06982421875
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 7378.43994140625
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 7430.93017578125
+                },
+                {
+                  "period": "4",
+                  "value": 7418.97021484375
                 }
               ],
               "definition": "Delayed market reference quote for S&P 500 (US).",
@@ -42628,31 +42651,31 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 25187.15,
-              "change_pct": 3.14,
-              "as_of": "2026-12-24 19:15 UTC",
+              "value": 25090.63,
+              "change_pct": 0.81,
+              "as_of": "2026-12-28 22:15 UTC",
               "status": "live",
               "provider_name": "NASDAQ Composite",
               "points": [
                 {
                   "period": "0",
-                  "value": 24888.1796875
-                },
-                {
-                  "period": "1",
                   "value": 25017.279296875
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 24745.98046875
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 25028.9609375
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 25187.150390625
+                },
+                {
+                  "period": "4",
+                  "value": 25090.630859375
                 }
               ],
               "definition": "Delayed market reference quote for NASDAQ Composite (US).",
@@ -42667,31 +42690,31 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 50539.15,
-              "change_pct": 3.2,
-              "as_of": "2026-12-24 18:50 UTC",
+              "value": 50481.92,
+              "change_pct": 1.83,
+              "as_of": "2026-12-28 21:36 UTC",
               "status": "live",
               "provider_name": "Dow Jones Industrial Average",
               "points": [
                 {
                   "period": "0",
-                  "value": 49574.62890625
-                },
-                {
-                  "period": "1",
                   "value": 49799.828125
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 49781.23046875
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 50106.4609375
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 50539.1484375
+                },
+                {
+                  "period": "4",
+                  "value": 50481.921875
                 }
               ],
               "definition": "Delayed market reference quote for Dow Jones Industrial Average (US).",
@@ -42706,31 +42729,31 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 2701.397,
-              "change_pct": 1.26,
-              "as_of": "2026-12-24 18:22 UTC",
+              "value": 2692.1924,
+              "change_pct": 0.19,
+              "as_of": "2026-12-28 21:32 UTC",
               "status": "live",
               "provider_name": "Russell 2000",
               "points": [
                 {
                   "period": "0",
-                  "value": 2687.169921875
-                },
-                {
-                  "period": "1",
                   "value": 2695.659912109375
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 2676.8701171875
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 2688.780029296875
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 2701.39990234375
+                },
+                {
+                  "period": "4",
+                  "value": 2692.18994140625
                 }
               ],
               "definition": "Delayed market reference quote for Russell 2000 (US).",
@@ -42745,31 +42768,31 @@
               "exchange": "UK",
               "unit": "index pts",
               "currency": "GBP",
-              "value": 10938.0,
-              "change_pct": 3.22,
-              "as_of": "2026-12-24 16:28 UTC",
+              "value": 10937.1,
+              "change_pct": 2.36,
+              "as_of": "2026-12-29 10:41 UTC",
               "status": "live",
               "provider_name": "FTSE 100",
               "points": [
                 {
                   "period": "0",
-                  "value": 10684.7998046875
-                },
-                {
-                  "period": "1",
                   "value": 10753.5
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 10802.2998046875
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 10907.400390625
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 10938.0
+                },
+                {
+                  "period": "4",
+                  "value": 10937.099609375
                 }
               ],
               "definition": "Delayed market reference quote for FTSE 100 (UK).",
@@ -42784,31 +42807,31 @@
               "exchange": "Germany",
               "unit": "index pts",
               "currency": "EUR",
-              "value": 26335.72,
-              "change_pct": 4.61,
-              "as_of": "2026-12-28 11:02 UTC",
+              "value": 26450.98,
+              "change_pct": 3.87,
+              "as_of": "2026-12-29 10:41 UTC",
               "status": "live",
               "provider_name": "DAX                           P",
               "points": [
                 {
                   "period": "0",
-                  "value": 25464.880859375
-                },
-                {
-                  "period": "1",
                   "value": 25786.970703125
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 25939.9296875
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 26305.619140625
                 },
                 {
+                  "period": "3",
+                  "value": 26454.580078125
+                },
+                {
                   "period": "4",
-                  "value": 26335.720703125
+                  "value": 26450.98046875
                 }
               ],
               "definition": "Delayed market reference quote for DAX (Germany).",
@@ -42823,31 +42846,31 @@
               "exchange": "France",
               "unit": "index pts",
               "currency": "EUR",
-              "value": 8391.99,
-              "change_pct": 2.07,
-              "as_of": "2026-12-28 11:02 UTC",
+              "value": 8396.62,
+              "change_pct": 1.57,
+              "as_of": "2026-12-29 10:41 UTC",
               "status": "live",
               "provider_name": "CAC 40",
               "points": [
                 {
                   "period": "0",
-                  "value": 8221.5595703125
-                },
-                {
-                  "period": "1",
                   "value": 8267.08984375
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 8355.6796875
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 8382.2001953125
                 },
                 {
+                  "period": "3",
+                  "value": 8401.16015625
+                },
+                {
                   "period": "4",
-                  "value": 8391.990234375
+                  "value": 8396.6201171875
                 }
               ],
               "definition": "Delayed market reference quote for CAC 40 (France).",
@@ -42862,31 +42885,31 @@
               "exchange": "Japan",
               "unit": "index pts",
               "currency": "JPY",
-              "value": 59947.27,
-              "change_pct": -1.75,
-              "as_of": "2026-12-28 06:45 UTC",
+              "value": 60755.81,
+              "change_pct": 0.93,
+              "as_of": "2026-12-29 06:45 UTC",
               "status": "live",
               "provider_name": "Nikkei 225",
               "points": [
                 {
                   "period": "0",
-                  "value": 61013.6015625
-                },
-                {
-                  "period": "1",
                   "value": 60196.62890625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 60615.390625
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 60245.0390625
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 59947.26953125
+                },
+                {
+                  "period": "4",
+                  "value": 60755.80859375
                 }
               ],
               "definition": "Delayed market reference quote for Nikkei 225 (Japan).",
@@ -42901,31 +42924,31 @@
               "exchange": "Hong Kong",
               "unit": "index pts",
               "currency": "HKD",
-              "value": 22383.55,
-              "change_pct": 1.71,
-              "as_of": "2026-12-28 08:08 UTC",
+              "value": 22496.09,
+              "change_pct": 1.27,
+              "as_of": "2026-12-29 08:08 UTC",
               "status": "live",
               "provider_name": "HANG SENG INDEX",
               "points": [
                 {
                   "period": "0",
-                  "value": 22214.80078125
-                },
-                {
-                  "period": "1",
                   "value": 22230.6796875
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 22593.490234375
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 22697.41015625
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 22383.55078125
+                },
+                {
+                  "period": "4",
+                  "value": 22496.08984375
                 }
               ],
               "definition": "Delayed market reference quote for Hang Seng (Hong Kong).",
@@ -42940,31 +42963,31 @@
               "exchange": "India",
               "unit": "index pts",
               "currency": "INR",
-              "value": 82519.08,
-              "change_pct": -0.91,
-              "as_of": "2026-12-28 10:12 UTC",
+              "value": 81906.22,
+              "change_pct": -1.12,
+              "as_of": "2026-12-29 10:12 UTC",
               "status": "live",
               "provider_name": "S&P BSE SENSEX",
               "points": [
                 {
                   "period": "0",
-                  "value": 83277.8203125
-                },
-                {
-                  "period": "1",
                   "value": 82831.5625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 82965.328125
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 82179.203125
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 82519.078125
+                },
+                {
+                  "period": "4",
+                  "value": 81906.21875
                 }
               ],
               "definition": "Delayed market reference quote for BSE SENSEX (India).",
@@ -42979,31 +43002,31 @@
               "exchange": "India",
               "unit": "index pts",
               "currency": "INR",
-              "value": 25390.65,
-              "change_pct": -0.67,
-              "as_of": "2026-12-28 10:11 UTC",
+              "value": 25274.85,
+              "change_pct": -0.75,
+              "as_of": "2026-12-29 10:11 UTC",
               "status": "live",
               "provider_name": "NIFTY 50",
               "points": [
                 {
                   "period": "0",
-                  "value": 25562.55078125
-                },
-                {
-                  "period": "1",
                   "value": 25465.19921875
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 25526.0
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 25280.400390625
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 25390.650390625
+                },
+                {
+                  "period": "4",
+                  "value": 25274.849609375
                 }
               ],
               "definition": "Delayed market reference quote for NIFTY 50 (India).",
@@ -43018,31 +43041,31 @@
               "exchange": "South Korea",
               "unit": "index pts",
               "currency": "KRW",
-              "value": 5139.09,
-              "change_pct": -0.22,
-              "as_of": "2026-12-28 06:32 UTC",
+              "value": 5238.44,
+              "change_pct": -0.98,
+              "as_of": "2026-12-29 06:32 UTC",
               "status": "live",
               "provider_name": "KOSPI Composite Index",
               "points": [
                 {
                   "period": "0",
-                  "value": 5290.33984375
-                },
-                {
-                  "period": "1",
                   "value": 5173.41015625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 5223.43994140625
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 5246.43017578125
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 5139.08984375
+                },
+                {
+                  "period": "4",
+                  "value": 5238.43994140625
                 }
               ],
               "definition": "Delayed market reference quote for KOSPI (South Korea).",
@@ -43057,35 +43080,31 @@
               "exchange": "Australia",
               "unit": "index pts",
               "currency": "AUD",
-              "value": 9026.9,
-              "change_pct": 3.47,
-              "as_of": "2026-12-24 04:46 UTC",
+              "value": 9078.0,
+              "change_pct": 3.3,
+              "as_of": "2026-12-29 06:01 UTC",
               "status": "live",
               "provider_name": "S&P/ASX 200 [XJO]",
               "points": [
                 {
                   "period": "0",
-                  "value": 8788.2998046875
-                },
-                {
-                  "period": "1",
                   "value": 8875.2998046875
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 8890.599609375
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 8968.5
                 },
                 {
-                  "period": "4",
+                  "period": "3",
                   "value": 9026.900390625
                 },
                 {
-                  "period": "5",
-                  "value": 9026.900390625
+                  "period": "4",
+                  "value": 9078.0
                 }
               ],
               "definition": "Delayed market reference quote for S&P/ASX 200 (Australia).",
@@ -43139,31 +43158,31 @@
               "exchange": "Switzerland",
               "unit": "index pts",
               "currency": "CHF",
-              "value": 15140.83,
-              "change_pct": 2.23,
-              "as_of": "2026-12-28 11:02 UTC",
+              "value": 15097.09,
+              "change_pct": 1.9,
+              "as_of": "2026-12-29 10:41 UTC",
               "status": "live",
               "provider_name": "SMI PR",
               "points": [
                 {
                   "period": "0",
-                  "value": 14810.3203125
-                },
-                {
-                  "period": "1",
                   "value": 14815.490234375
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 14931.5400390625
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 15090.83984375
                 },
                 {
+                  "period": "3",
+                  "value": 15166.98046875
+                },
+                {
                   "period": "4",
-                  "value": 15140.830078125
+                  "value": 15097.08984375
                 }
               ],
               "definition": "Delayed market reference quote for SMI (Switzerland).",
@@ -43178,31 +43197,31 @@
               "exchange": "Spain",
               "unit": "index pts",
               "currency": "EUR",
-              "value": 19498.7,
-              "change_pct": 1.88,
-              "as_of": "2026-12-28 11:02 UTC",
+              "value": 19532.3,
+              "change_pct": 1.2,
+              "as_of": "2026-12-29 10:41 UTC",
               "status": "live",
               "provider_name": "IBEX 35",
               "points": [
                 {
                   "period": "0",
-                  "value": 19138.5
-                },
-                {
-                  "period": "1",
                   "value": 19300.099609375
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 19464.30078125
                 },
                 {
-                  "period": "3",
+                  "period": "2",
                   "value": 19532.30078125
                 },
                 {
+                  "period": "3",
+                  "value": 19537.599609375
+                },
+                {
                   "period": "4",
-                  "value": 19498.69921875
+                  "value": 19532.30078125
                 }
               ],
               "definition": "Delayed market reference quote for IBEX 35 (Spain).",
@@ -43223,27 +43242,27 @@
               "exchange": "NYMEX",
               "unit": "USD/barrel",
               "currency": "USD",
-              "value": 80.91,
-              "change_pct": -4.07,
-              "as_of": "2026-12-28 11:07 UTC",
+              "value": 80.66,
+              "change_pct": -0.78,
+              "as_of": "2026-12-29 10:46 UTC",
               "status": "live",
               "provider_name": "Crude Oil Feb 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 84.33999633789062
-                },
-                {
-                  "period": "1",
                   "value": 81.29000091552734
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 80.93000030517578
                 },
                 {
+                  "period": "2",
+                  "value": 79.88999938964844
+                },
+                {
                   "period": "3",
-                  "value": 80.91000366210938
+                  "value": 80.66000366210938
                 }
               ],
               "definition": "Delayed market reference quote for WTI crude oil futures (NYMEX).",
@@ -43258,27 +43277,27 @@
               "exchange": "ICE",
               "unit": "USD/barrel",
               "currency": "USD",
-              "value": 88.35,
-              "change_pct": -5.91,
-              "as_of": "2026-12-28 11:07 UTC",
+              "value": 88.71,
+              "change_pct": -2.14,
+              "as_of": "2026-12-29 10:46 UTC",
               "status": "live",
               "provider_name": "Brent Crude Oil Last Day Financ",
               "points": [
                 {
                   "period": "0",
-                  "value": 93.9000015258789
-                },
-                {
-                  "period": "1",
                   "value": 90.6500015258789
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 90.80000305175781
                 },
                 {
+                  "period": "2",
+                  "value": 90.1500015258789
+                },
+                {
                   "period": "3",
-                  "value": 88.3499984741211
+                  "value": 88.70999908447266
                 }
               ],
               "definition": "Delayed market reference quote for Brent crude oil futures (ICE).",
@@ -43293,27 +43312,27 @@
               "exchange": "COMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 3612.4,
-              "change_pct": 0.14,
-              "as_of": "2026-12-28 11:07 UTC",
+              "value": 3605.2,
+              "change_pct": -0.37,
+              "as_of": "2026-12-29 10:46 UTC",
               "status": "live",
               "provider_name": "Gold Feb 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 3607.300048828125
-                },
-                {
-                  "period": "1",
                   "value": 3618.60009765625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 3646.699951171875
                 },
                 {
+                  "period": "2",
+                  "value": 3603.10009765625
+                },
+                {
                   "period": "3",
-                  "value": 3612.39990234375
+                  "value": 3605.199951171875
                 }
               ],
               "definition": "Delayed market reference quote for Gold futures (COMEX).",
@@ -43328,27 +43347,27 @@
               "exchange": "COMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 41.985,
-              "change_pct": 2.46,
-              "as_of": "2026-12-28 11:07 UTC",
+              "value": 42.585,
+              "change_pct": 2.71,
+              "as_of": "2026-12-29 10:46 UTC",
               "status": "live",
               "provider_name": "Silver Mar 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 40.97700119018555
-                },
-                {
-                  "period": "1",
                   "value": 41.46099853515625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 42.42399978637695
                 },
                 {
+                  "period": "2",
+                  "value": 41.553001403808594
+                },
+                {
                   "period": "3",
-                  "value": 41.98500061035156
+                  "value": 42.584999084472656
                 }
               ],
               "definition": "Delayed market reference quote for Silver futures (COMEX).",
@@ -43363,27 +43382,27 @@
               "exchange": "COMEX",
               "unit": "USD/lb",
               "currency": "USD",
-              "value": 5.4815,
-              "change_pct": 1.73,
-              "as_of": "2026-12-28 11:07 UTC",
+              "value": 5.4875,
+              "change_pct": 1.41,
+              "as_of": "2026-12-29 10:46 UTC",
               "status": "live",
               "provider_name": "Copper Mar 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 5.388500213623047
-                },
-                {
-                  "period": "1",
                   "value": 5.410999774932861
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 5.454999923706055
                 },
                 {
+                  "period": "2",
+                  "value": 5.394999980926514
+                },
+                {
                   "period": "3",
-                  "value": 5.481500148773193
+                  "value": 5.487500190734863
                 }
               ],
               "definition": "Delayed market reference quote for Copper futures (COMEX).",
@@ -43398,27 +43417,27 @@
               "exchange": "NYMEX",
               "unit": "USD/mmbtu",
               "currency": "USD",
-              "value": 2.891,
-              "change_pct": -19.22,
-              "as_of": "2026-12-28 11:07 UTC",
+              "value": 2.763,
+              "change_pct": -22.02,
+              "as_of": "2026-12-29 10:46 UTC",
               "status": "live",
               "provider_name": "Natural Gas Feb 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 3.5789999961853027
-                },
-                {
-                  "period": "1",
                   "value": 3.5429999828338623
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 3.444000005722046
                 },
                 {
+                  "period": "2",
+                  "value": 2.986999988555908
+                },
+                {
                   "period": "3",
-                  "value": 2.8910000324249268
+                  "value": 2.763000011444092
                 }
               ],
               "definition": "Delayed market reference quote for Natural gas futures (NYMEX).",
@@ -43433,27 +43452,27 @@
               "exchange": "CBOT",
               "unit": "US cents/bushel",
               "currency": "USX",
-              "value": 440.75,
-              "change_pct": -0.45,
-              "as_of": "2026-12-28 11:06 UTC",
+              "value": 441.5,
+              "change_pct": -1.23,
+              "as_of": "2026-12-29 10:45 UTC",
               "status": "live",
               "provider_name": "Corn Futures,Mar-2027",
               "points": [
                 {
                   "period": "0",
-                  "value": 442.75
-                },
-                {
-                  "period": "1",
                   "value": 447.0
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 445.75
                 },
                 {
+                  "period": "2",
+                  "value": 437.5
+                },
+                {
                   "period": "3",
-                  "value": 440.75
+                  "value": 441.5
                 }
               ],
               "definition": "Delayed market reference quote for Corn futures (CBOT).",
@@ -43468,27 +43487,27 @@
               "exchange": "CBOT",
               "unit": "US cents/bushel",
               "currency": "USX",
-              "value": 1253.75,
-              "change_pct": -1.08,
-              "as_of": "2026-12-28 11:07 UTC",
+              "value": 1257.0,
+              "change_pct": -2.16,
+              "as_of": "2026-12-29 10:46 UTC",
               "status": "live",
               "provider_name": "Soybean Futures,Mar-2027",
               "points": [
                 {
                   "period": "0",
-                  "value": 1267.5
-                },
-                {
-                  "period": "1",
                   "value": 1284.75
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 1279.0
                 },
                 {
+                  "period": "2",
+                  "value": 1256.75
+                },
+                {
                   "period": "3",
-                  "value": 1253.75
+                  "value": 1257.0
                 }
               ],
               "definition": "Delayed market reference quote for Soybean futures (CBOT).",
@@ -43503,27 +43522,27 @@
               "exchange": "CBOT",
               "unit": "US cents/bushel",
               "currency": "USX",
-              "value": 544.25,
-              "change_pct": -0.59,
-              "as_of": "2026-12-28 11:07 UTC",
+              "value": 543.0,
+              "change_pct": -1.85,
+              "as_of": "2026-12-29 10:45 UTC",
               "status": "live",
               "provider_name": "Chicago SRW Wheat Futures,Mar-2",
               "points": [
                 {
                   "period": "0",
-                  "value": 547.5
-                },
-                {
-                  "period": "1",
                   "value": 553.25
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 550.25
                 },
                 {
+                  "period": "2",
+                  "value": 538.0
+                },
+                {
                   "period": "3",
-                  "value": 544.25
+                  "value": 543.0
                 }
               ],
               "definition": "Delayed market reference quote for Wheat futures (CBOT).",
@@ -43538,23 +43557,27 @@
               "exchange": "ICE",
               "unit": "US cents/lb",
               "currency": "USX",
-              "value": 285.0,
-              "change_pct": 1.64,
-              "as_of": "2026-12-24 18:04 UTC",
+              "value": 287.45,
+              "change_pct": -2.71,
+              "as_of": "2026-12-29 10:35 UTC",
               "status": "live",
               "provider_name": "Coffee May 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 280.3999938964844
-                },
-                {
-                  "period": "1",
                   "value": 295.45001220703125
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 293.1499938964844
+                },
+                {
+                  "period": "2",
+                  "value": 287.79998779296875
+                },
+                {
+                  "period": "3",
+                  "value": 287.45001220703125
                 }
               ],
               "definition": "Delayed market reference quote for Coffee futures (ICE).",
@@ -43569,23 +43592,27 @@
               "exchange": "ICE",
               "unit": "US cents/lb",
               "currency": "USX",
-              "value": 17.48,
-              "change_pct": 0.34,
-              "as_of": "2026-12-24 17:59 UTC",
+              "value": 17.23,
+              "change_pct": -2.49,
+              "as_of": "2026-12-29 10:34 UTC",
               "status": "live",
               "provider_name": "Sugar #11 Mar 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 17.420000076293945
-                },
-                {
-                  "period": "1",
                   "value": 17.670000076293945
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 17.5
+                },
+                {
+                  "period": "2",
+                  "value": 17.09000015258789
+                },
+                {
+                  "period": "3",
+                  "value": 17.229999542236328
                 }
               ],
               "definition": "Delayed market reference quote for Sugar futures (ICE).",
@@ -43600,27 +43627,27 @@
               "exchange": "NYMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 1374.0,
-              "change_pct": 5.37,
-              "as_of": "2026-12-28 11:07 UTC",
+              "value": 1432.7,
+              "change_pct": 6.61,
+              "as_of": "2026-12-29 10:45 UTC",
               "status": "live",
               "provider_name": "Platinum Jan 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 1304.0
-                },
-                {
-                  "period": "1",
                   "value": 1343.9000244140625
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 1378.9000244140625
                 },
                 {
+                  "period": "2",
+                  "value": 1367.5
+                },
+                {
                   "period": "3",
-                  "value": 1374.0
+                  "value": 1432.699951171875
                 }
               ],
               "definition": "Delayed market reference quote for Platinum futures (NYMEX).",
@@ -43635,27 +43662,27 @@
               "exchange": "NYMEX",
               "unit": "USD/troy oz",
               "currency": "USD",
-              "value": 922.5,
-              "change_pct": 4.12,
-              "as_of": "2026-12-28 11:06 UTC",
+              "value": 955.5,
+              "change_pct": 5.28,
+              "as_of": "2026-12-29 10:45 UTC",
               "status": "live",
               "provider_name": "Palladium Mar 27",
               "points": [
                 {
                   "period": "0",
-                  "value": 886.0
-                },
-                {
-                  "period": "1",
                   "value": 907.5999755859375
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 920.5999755859375
                 },
                 {
+                  "period": "2",
+                  "value": 910.5
+                },
+                {
                   "period": "3",
-                  "value": 922.5
+                  "value": 955.5
                 }
               ],
               "definition": "Delayed market reference quote for Palladium futures (NYMEX).",
@@ -43676,27 +43703,27 @@
               "exchange": "FX",
               "unit": "USD per EUR",
               "currency": "USD",
-              "value": 1.0684,
+              "value": 1.068,
               "change_pct": -0.21,
-              "as_of": "2026-12-28 11:17 UTC",
+              "as_of": "2026-12-29 10:55 UTC",
               "status": "live",
               "provider_name": "EUR/USD",
               "points": [
                 {
                   "period": "0",
-                  "value": 1.0706638097763062
-                },
-                {
-                  "period": "1",
                   "value": 1.070297122001648
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 1.067463755607605
                 },
                 {
+                  "period": "2",
+                  "value": 1.0698391199111938
+                },
+                {
                   "period": "3",
-                  "value": 1.068376064300537
+                  "value": 1.0680338144302368
                 }
               ],
               "definition": "Delayed market reference quote for EUR / USD (FX).",
@@ -43711,27 +43738,27 @@
               "exchange": "FX",
               "unit": "INR per USD",
               "currency": "INR",
-              "value": 93.495,
-              "change_pct": 1.21,
-              "as_of": "2026-12-28 10:04 UTC",
+              "value": 93.5725,
+              "change_pct": 0.89,
+              "as_of": "2026-12-29 10:02 UTC",
               "status": "live",
               "provider_name": "USD/INR",
               "points": [
                 {
                   "period": "0",
-                  "value": 92.37640380859375
-                },
-                {
-                  "period": "1",
                   "value": 92.74829864501953
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 92.8489990234375
                 },
                 {
+                  "period": "2",
+                  "value": 92.83910369873047
+                },
+                {
                   "period": "3",
-                  "value": 93.49500274658203
+                  "value": 93.57250213623047
                 }
               ],
               "definition": "Delayed market reference quote for USD / INR (FX).",
@@ -43746,27 +43773,27 @@
               "exchange": "FX",
               "unit": "JPY per USD",
               "currency": "JPY",
-              "value": 162.707,
-              "change_pct": 0.63,
-              "as_of": "2026-12-28 11:17 UTC",
+              "value": 162.756,
+              "change_pct": 0.71,
+              "as_of": "2026-12-29 10:56 UTC",
               "status": "live",
               "provider_name": "USD/JPY",
               "points": [
                 {
                   "period": "0",
-                  "value": 161.69200134277344
-                },
-                {
-                  "period": "1",
                   "value": 161.60899353027344
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 161.8090057373047
                 },
                 {
+                  "period": "2",
+                  "value": 161.90699768066406
+                },
+                {
                   "period": "3",
-                  "value": 162.70700073242188
+                  "value": 162.75599670410156
                 }
               ],
               "definition": "Delayed market reference quote for USD / JPY (FX).",
@@ -43781,27 +43808,27 @@
               "exchange": "FX",
               "unit": "USD per GBP",
               "currency": "USD",
-              "value": 1.2773,
-              "change_pct": -0.04,
-              "as_of": "2026-12-28 11:17 UTC",
+              "value": 1.279,
+              "change_pct": -0.06,
+              "as_of": "2026-12-29 10:55 UTC",
               "status": "live",
               "provider_name": "GBP/USD",
               "points": [
                 {
                   "period": "0",
-                  "value": 1.2778098583221436
-                },
-                {
-                  "period": "1",
                   "value": 1.2797706127166748
                 },
                 {
-                  "period": "2",
+                  "period": "1",
                   "value": 1.275022268295288
                 },
                 {
+                  "period": "2",
+                  "value": 1.278592586517334
+                },
+                {
                   "period": "3",
-                  "value": 1.2772533893585205
+                  "value": 1.2790013551712036
                 }
               ],
               "definition": "Delayed market reference quote for GBP / USD (FX).",
@@ -43816,9 +43843,9 @@
               "exchange": "FX",
               "unit": "CNY per USD",
               "currency": "CNY",
-              "value": 6.6718,
-              "change_pct": -0.5,
-              "as_of": "2026-12-28 11:12 UTC",
+              "value": 6.6608,
+              "change_pct": -0.66,
+              "as_of": "2026-12-29 10:52 UTC",
               "status": "live",
               "provider_name": "USD/CNY",
               "points": [
@@ -43836,7 +43863,7 @@
                 },
                 {
                   "period": "3",
-                  "value": 6.671800136566162
+                  "value": 6.660799980163574
                 }
               ],
               "definition": "Delayed market reference quote for USD / CNY (FX).",
@@ -44057,7 +44084,7 @@
         "id": "equity-market-breadth",
         "name": "Equity index breadth",
         "sector": "equity_markets",
-        "value": 75.0,
+        "value": 81.25,
         "unit": "% of indices higher",
         "formula": "share of major indices with a non-negative market change",
         "definition": "How broad the recent move is across major equity markets.",
@@ -44178,7 +44205,7 @@
     }
   },
   "discovery": {
-    "scanned_at": "2026-12-28T11:17:48Z",
+    "scanned_at": "2026-12-29T10:56:27Z",
     "scope": "Curated scan: official portal metadata plus live series actually fetched in this run.",
     "key_mode": "public sample key (rate-limited)",
     "portals": [
