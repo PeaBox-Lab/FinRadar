@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:57:28Z",
+  "generated_at": "2027-01-02T10:14:55Z",
   "methodology": "Public official APIs first. Derived values are computed from the series listed in this file; Yahoo Finance market snapshots are secondary, delayed references.",
   "series": [
     {
@@ -3744,7 +3744,7 @@
     }
   ],
   "global": {
-    "generated_at": "2027-01-01T10:57:28Z",
+    "generated_at": "2027-01-02T10:14:55Z",
     "methodology": "Official-first curated feeds. ECB, BIS, IMF, WTO and World Bank values are published by those institutions. Yahoo Finance quotes are secondary, delayed market references clearly labelled as such. Derived KPIs are calculated here.",
     "sections": [
       {
@@ -19628,11 +19628,23 @@
             "points": [
               {
                 "period": "2023",
+                "value": 223564.0
+              },
+              {
+                "period": "2023",
+                "value": 201383.0
+              },
+              {
+                "period": "2023",
                 "value": 196621.0
               },
               {
                 "period": "2023",
                 "value": 225375.0
+              },
+              {
+                "period": "2023",
+                "value": 216620.0
               },
               {
                 "period": "2023",
@@ -19652,10 +19664,6 @@
               },
               {
                 "period": "2023",
-                "value": 216620.0
-              },
-              {
-                "period": "2023",
                 "value": 221333.0
               },
               {
@@ -19664,23 +19672,15 @@
               },
               {
                 "period": "2023",
-                "value": 201383.0
-              },
-              {
-                "period": "2023",
-                "value": 223564.0
-              },
-              {
-                "period": "2023",
                 "value": 228549.0
               },
               {
                 "period": "2024",
-                "value": 222529.0
+                "value": 180675.0
               },
               {
                 "period": "2024",
-                "value": 180675.0
+                "value": 230470.0
               },
               {
                 "period": "2024",
@@ -19696,7 +19696,7 @@
               },
               {
                 "period": "2024",
-                "value": 221615.0
+                "value": 222529.0
               },
               {
                 "period": "2024",
@@ -19704,11 +19704,11 @@
               },
               {
                 "period": "2024",
-                "value": 214551.0
+                "value": 221615.0
               },
               {
                 "period": "2024",
-                "value": 230470.0
+                "value": 214551.0
               },
               {
                 "period": "2024",
@@ -19724,23 +19724,11 @@
               },
               {
                 "period": "2025",
-                "value": 186364.0
+                "value": 216917.0
               },
               {
                 "period": "2025",
-                "value": 183589.0
-              },
-              {
-                "period": "2025",
-                "value": 220275.0
-              },
-              {
-                "period": "2025",
-                "value": 223843.0
-              },
-              {
-                "period": "2025",
-                "value": 219255.0
+                "value": 220133.0
               },
               {
                 "period": "2025",
@@ -19749,6 +19737,14 @@
               {
                 "period": "2025",
                 "value": 212966.0
+              },
+              {
+                "period": "2025",
+                "value": 183589.0
+              },
+              {
+                "period": "2025",
+                "value": 219255.0
               },
               {
                 "period": "2025",
@@ -19764,16 +19760,20 @@
               },
               {
                 "period": "2025",
-                "value": 216917.0
+                "value": 186364.0
               },
               {
                 "period": "2025",
-                "value": 220133.0
+                "value": 220275.0
+              },
+              {
+                "period": "2025",
+                "value": 223843.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 220133.0,
-            "change_pct": 1.48
+            "latest_value": 223843.0,
+            "change_pct": 1.62
           },
           {
             "key": "wto-its_mtv_mm-276",
@@ -19837,14 +19837,6 @@
               },
               {
                 "period": "2024",
-                "value": 114758.0
-              },
-              {
-                "period": "2024",
-                "value": 115379.0
-              },
-              {
-                "period": "2024",
                 "value": 117919.0
               },
               {
@@ -19854,6 +19846,26 @@
               {
                 "period": "2024",
                 "value": 124486.0
+              },
+              {
+                "period": "2024",
+                "value": 125105.0
+              },
+              {
+                "period": "2024",
+                "value": 115379.0
+              },
+              {
+                "period": "2024",
+                "value": 130215.0
+              },
+              {
+                "period": "2024",
+                "value": 120172.0
+              },
+              {
+                "period": "2024",
+                "value": 114758.0
               },
               {
                 "period": "2024",
@@ -19869,23 +19881,7 @@
               },
               {
                 "period": "2024",
-                "value": 125105.0
-              },
-              {
-                "period": "2024",
-                "value": 130215.0
-              },
-              {
-                "period": "2024",
-                "value": 120172.0
-              },
-              {
-                "period": "2024",
                 "value": 102427.0
-              },
-              {
-                "period": "2025",
-                "value": 129586.0
               },
               {
                 "period": "2025",
@@ -19909,10 +19905,6 @@
               },
               {
                 "period": "2025",
-                "value": 122691.0
-              },
-              {
-                "period": "2025",
                 "value": 115630.0
               },
               {
@@ -19929,12 +19921,20 @@
               },
               {
                 "period": "2025",
+                "value": 129586.0
+              },
+              {
+                "period": "2025",
+                "value": 122691.0
+              },
+              {
+                "period": "2025",
                 "value": 126232.0
               }
             ],
             "latest_period": "2025",
             "latest_value": 126232.0,
-            "change_pct": 8.58
+            "change_pct": 2.89
           },
           {
             "key": "wto-its_mtv_mm-392",
@@ -19950,15 +19950,15 @@
             "points": [
               {
                 "period": "2023",
-                "value": 63332.0
-              },
-              {
-                "period": "2023",
                 "value": 77341.0
               },
               {
                 "period": "2023",
-                "value": 62383.0
+                "value": 63332.0
+              },
+              {
+                "period": "2023",
+                "value": 65578.0
               },
               {
                 "period": "2023",
@@ -19978,15 +19978,15 @@
               },
               {
                 "period": "2023",
-                "value": 65578.0
-              },
-              {
-                "period": "2023",
-                "value": 61584.0
+                "value": 62383.0
               },
               {
                 "period": "2023",
                 "value": 71659.0
+              },
+              {
+                "period": "2023",
+                "value": 61584.0
               },
               {
                 "period": "2023",
@@ -20026,19 +20026,19 @@
               },
               {
                 "period": "2024",
-                "value": 60947.0
-              },
-              {
-                "period": "2024",
-                "value": 65549.0
-              },
-              {
-                "period": "2024",
                 "value": 62373.0
               },
               {
                 "period": "2024",
                 "value": 58010.0
+              },
+              {
+                "period": "2024",
+                "value": 60947.0
+              },
+              {
+                "period": "2024",
+                "value": 65549.0
               },
               {
                 "period": "2024",
@@ -20058,15 +20058,7 @@
               },
               {
                 "period": "2025",
-                "value": 60686.0
-              },
-              {
-                "period": "2025",
                 "value": 67890.0
-              },
-              {
-                "period": "2025",
-                "value": 59088.0
               },
               {
                 "period": "2025",
@@ -20082,7 +20074,15 @@
               },
               {
                 "period": "2025",
-                "value": 62568.0
+                "value": 60686.0
+              },
+              {
+                "period": "2025",
+                "value": 59088.0
+              },
+              {
+                "period": "2025",
+                "value": 65483.0
               },
               {
                 "period": "2025",
@@ -20090,12 +20090,12 @@
               },
               {
                 "period": "2025",
-                "value": 65483.0
+                "value": 62568.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 65483.0,
-            "change_pct": 1.45
+            "latest_value": 62568.0,
+            "change_pct": -3.06
           },
           {
             "key": "wto-its_mtv_mm-356",
@@ -20115,11 +20115,11 @@
               },
               {
                 "period": "2023",
-                "value": 63877.0
+                "value": 62278.0
               },
               {
                 "period": "2023",
-                "value": 62278.0
+                "value": 63877.0
               },
               {
                 "period": "2023",
@@ -20139,14 +20139,6 @@
               },
               {
                 "period": "2023",
-                "value": 55083.0
-              },
-              {
-                "period": "2023",
-                "value": 57168.0
-              },
-              {
-                "period": "2023",
                 "value": 53587.0
               },
               {
@@ -20156,6 +20148,14 @@
               {
                 "period": "2023",
                 "value": 49087.0
+              },
+              {
+                "period": "2023",
+                "value": 55083.0
+              },
+              {
+                "period": "2023",
+                "value": 57168.0
               },
               {
                 "period": "2024",
@@ -20187,11 +20187,11 @@
               },
               {
                 "period": "2024",
-                "value": 65230.0
+                "value": 59476.0
               },
               {
                 "period": "2024",
-                "value": 59476.0
+                "value": 65230.0
               },
               {
                 "period": "2024",
@@ -20199,11 +20199,11 @@
               },
               {
                 "period": "2024",
-                "value": 58445.0
+                "value": 53882.0
               },
               {
                 "period": "2024",
-                "value": 53882.0
+                "value": 58445.0
               },
               {
                 "period": "2025",
@@ -20223,15 +20223,15 @@
               },
               {
                 "period": "2025",
-                "value": 76730.0
-              },
-              {
-                "period": "2025",
                 "value": 61920.0
               },
               {
                 "period": "2025",
                 "value": 64819.0
+              },
+              {
+                "period": "2025",
+                "value": 76730.0
               },
               {
                 "period": "2025",
@@ -20243,20 +20243,20 @@
               },
               {
                 "period": "2025",
-                "value": 62957.0
-              },
-              {
-                "period": "2025",
                 "value": 65357.0
               },
               {
                 "period": "2025",
                 "value": 60803.0
+              },
+              {
+                "period": "2025",
+                "value": 62957.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 60803.0,
-            "change_pct": -6.97
+            "latest_value": 62957.0,
+            "change_pct": 3.54
           },
           {
             "key": "wto-its_mtv_mm-826",
@@ -20272,7 +20272,19 @@
             "points": [
               {
                 "period": "2023",
-                "value": 63691.0
+                "value": 62803.0
+              },
+              {
+                "period": "2023",
+                "value": 69560.0
+              },
+              {
+                "period": "2023",
+                "value": 67982.0
+              },
+              {
+                "period": "2023",
+                "value": 63682.0
               },
               {
                 "period": "2023",
@@ -20284,31 +20296,11 @@
               },
               {
                 "period": "2023",
-                "value": 62803.0
-              },
-              {
-                "period": "2023",
-                "value": 69560.0
-              },
-              {
-                "period": "2023",
-                "value": 66478.0
-              },
-              {
-                "period": "2023",
-                "value": 67982.0
-              },
-              {
-                "period": "2023",
-                "value": 61699.0
-              },
-              {
-                "period": "2023",
                 "value": 60252.0
               },
               {
                 "period": "2023",
-                "value": 63682.0
+                "value": 66478.0
               },
               {
                 "period": "2023",
@@ -20319,16 +20311,20 @@
                 "value": 69758.0
               },
               {
+                "period": "2023",
+                "value": 63691.0
+              },
+              {
+                "period": "2023",
+                "value": 61699.0
+              },
+              {
                 "period": "2024",
                 "value": 63678.0
               },
               {
                 "period": "2024",
                 "value": 59767.0
-              },
-              {
-                "period": "2024",
-                "value": 64564.0
               },
               {
                 "period": "2024",
@@ -20367,24 +20363,12 @@
                 "value": 66385.0
               },
               {
+                "period": "2024",
+                "value": 64564.0
+              },
+              {
                 "period": "2025",
                 "value": 63703.0
-              },
-              {
-                "period": "2025",
-                "value": 76669.0
-              },
-              {
-                "period": "2025",
-                "value": 78145.0
-              },
-              {
-                "period": "2025",
-                "value": 70614.0
-              },
-              {
-                "period": "2025",
-                "value": 78892.0
               },
               {
                 "period": "2025",
@@ -20396,15 +20380,19 @@
               },
               {
                 "period": "2025",
-                "value": 77926.0
-              },
-              {
-                "period": "2025",
-                "value": 70325.0
-              },
-              {
-                "period": "2025",
                 "value": 85389.0
+              },
+              {
+                "period": "2025",
+                "value": 76669.0
+              },
+              {
+                "period": "2025",
+                "value": 78145.0
+              },
+              {
+                "period": "2025",
+                "value": 77926.0
               },
               {
                 "period": "2025",
@@ -20413,11 +20401,23 @@
               {
                 "period": "2025",
                 "value": 94706.0
+              },
+              {
+                "period": "2025",
+                "value": 70614.0
+              },
+              {
+                "period": "2025",
+                "value": 78892.0
+              },
+              {
+                "period": "2025",
+                "value": 70325.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 94706.0,
-            "change_pct": 13.36
+            "latest_value": 70325.0,
+            "change_pct": -10.86
           },
           {
             "key": "wto-its_mtv_mm-410",
@@ -20431,22 +20431,6 @@
             "source_url": "https://timeseries.wto.org/",
             "status": "live",
             "points": [
-              {
-                "period": "2023",
-                "value": 59636.0
-              },
-              {
-                "period": "2023",
-                "value": 51940.0
-              },
-              {
-                "period": "2023",
-                "value": 59037.0
-              },
-              {
-                "period": "2023",
-                "value": 55370.0
-              },
               {
                 "period": "2023",
                 "value": 53441.0
@@ -20469,7 +20453,7 @@
               },
               {
                 "period": "2023",
-                "value": 50973.0
+                "value": 51940.0
               },
               {
                 "period": "2023",
@@ -20477,15 +20461,23 @@
               },
               {
                 "period": "2023",
+                "value": 59037.0
+              },
+              {
+                "period": "2023",
+                "value": 55370.0
+              },
+              {
+                "period": "2023",
                 "value": 53123.0
               },
               {
-                "period": "2024",
-                "value": 48222.0
+                "period": "2023",
+                "value": 59636.0
               },
               {
-                "period": "2024",
-                "value": 54475.0
+                "period": "2023",
+                "value": 50973.0
               },
               {
                 "period": "2024",
@@ -20497,15 +20489,11 @@
               },
               {
                 "period": "2024",
-                "value": 49090.0
+                "value": 48222.0
               },
               {
                 "period": "2024",
-                "value": 53839.0
-              },
-              {
-                "period": "2024",
-                "value": 54055.0
+                "value": 54475.0
               },
               {
                 "period": "2024",
@@ -20526,6 +20514,26 @@
               {
                 "period": "2024",
                 "value": 54866.0
+              },
+              {
+                "period": "2024",
+                "value": 54055.0
+              },
+              {
+                "period": "2024",
+                "value": 49090.0
+              },
+              {
+                "period": "2024",
+                "value": 53839.0
+              },
+              {
+                "period": "2025",
+                "value": 54210.0
+              },
+              {
+                "period": "2025",
+                "value": 51857.0
               },
               {
                 "period": "2025",
@@ -20557,7 +20565,7 @@
               },
               {
                 "period": "2025",
-                "value": 50826.0
+                "value": 50345.0
               },
               {
                 "period": "2025",
@@ -20565,20 +20573,12 @@
               },
               {
                 "period": "2025",
-                "value": 54210.0
-              },
-              {
-                "period": "2025",
-                "value": 51857.0
-              },
-              {
-                "period": "2025",
-                "value": 50345.0
+                "value": 50826.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 50345.0,
-            "change_pct": -2.92
+            "latest_value": 50826.0,
+            "change_pct": -4.52
           },
           {
             "key": "wto-its_mtv_mm-250",
@@ -20592,38 +20592,6 @@
             "source_url": "https://timeseries.wto.org/",
             "status": "live",
             "points": [
-              {
-                "period": "2023",
-                "value": 67962.0
-              },
-              {
-                "period": "2023",
-                "value": 58002.0
-              },
-              {
-                "period": "2023",
-                "value": 63617.0
-              },
-              {
-                "period": "2023",
-                "value": 66651.0
-              },
-              {
-                "period": "2023",
-                "value": 70618.0
-              },
-              {
-                "period": "2023",
-                "value": 65162.0
-              },
-              {
-                "period": "2023",
-                "value": 59181.0
-              },
-              {
-                "period": "2023",
-                "value": 66302.0
-              },
               {
                 "period": "2023",
                 "value": 69661.0
@@ -20641,12 +20609,40 @@
                 "value": 64563.0
               },
               {
-                "period": "2024",
-                "value": 62207.0
+                "period": "2023",
+                "value": 58002.0
+              },
+              {
+                "period": "2023",
+                "value": 70618.0
+              },
+              {
+                "period": "2023",
+                "value": 59181.0
+              },
+              {
+                "period": "2023",
+                "value": 67962.0
+              },
+              {
+                "period": "2023",
+                "value": 63617.0
+              },
+              {
+                "period": "2023",
+                "value": 66651.0
+              },
+              {
+                "period": "2023",
+                "value": 65162.0
+              },
+              {
+                "period": "2023",
+                "value": 66302.0
               },
               {
                 "period": "2024",
-                "value": 65280.0
+                "value": 64689.0
               },
               {
                 "period": "2024",
@@ -20666,7 +20662,11 @@
               },
               {
                 "period": "2024",
-                "value": 62399.0
+                "value": 62207.0
+              },
+              {
+                "period": "2024",
+                "value": 65280.0
               },
               {
                 "period": "2024",
@@ -20682,7 +20682,7 @@
               },
               {
                 "period": "2024",
-                "value": 64689.0
+                "value": 62399.0
               },
               {
                 "period": "2024",
@@ -20695,14 +20695,6 @@
               {
                 "period": "2025",
                 "value": 67843.0
-              },
-              {
-                "period": "2025",
-                "value": 59383.0
-              },
-              {
-                "period": "2025",
-                "value": 59034.0
               },
               {
                 "period": "2025",
@@ -20722,11 +20714,7 @@
               },
               {
                 "period": "2025",
-                "value": 69365.0
-              },
-              {
-                "period": "2025",
-                "value": 56271.0
+                "value": 59383.0
               },
               {
                 "period": "2025",
@@ -20734,12 +20722,24 @@
               },
               {
                 "period": "2025",
+                "value": 59034.0
+              },
+              {
+                "period": "2025",
                 "value": 70516.0
+              },
+              {
+                "period": "2025",
+                "value": 69365.0
+              },
+              {
+                "period": "2025",
+                "value": 56271.0
               }
             ],
             "latest_period": "2025",
-            "latest_value": 70516.0,
-            "change_pct": -1.67
+            "latest_value": 56271.0,
+            "change_pct": -18.88
           }
         ]
       },
@@ -42706,7 +42706,7 @@
               "exchange": "US",
               "unit": "index pts",
               "currency": "USD",
-              "value": 2621.442,
+              "value": 2621.4421,
               "change_pct": -2.5,
               "as_of": "2026-12-31 21:30 UTC",
               "status": "live",
@@ -42964,7 +42964,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 82228.828125
+                  "value": 82154.546875
                 }
               ],
               "definition": "Delayed market reference quote for BSE SENSEX (India).",
@@ -43497,9 +43497,9 @@
               "exchange": "FX",
               "unit": "USD per EUR",
               "currency": "USD",
-              "value": 1.0552,
-              "change_pct": -1.36,
-              "as_of": "2027-01-01 04:29 UTC",
+              "value": 1.0544,
+              "change_pct": -1.44,
+              "as_of": "2027-01-01 22:29 UTC",
               "status": "live",
               "provider_name": "EUR/USD",
               "points": [
@@ -43518,10 +43518,6 @@
                 {
                   "period": "3",
                   "value": 1.059714913368225
-                },
-                {
-                  "period": "4",
-                  "value": 1.0551862716674805
                 }
               ],
               "definition": "Delayed market reference quote for EUR / USD (FX).",
@@ -43536,9 +43532,9 @@
               "exchange": "FX",
               "unit": "INR per USD",
               "currency": "INR",
-              "value": 93.555,
+              "value": 93.55,
               "change_pct": 0.77,
-              "as_of": "2027-01-01 10:02 UTC",
+              "as_of": "2027-01-02 03:30 UTC",
               "status": "live",
               "provider_name": "USD/INR",
               "points": [
@@ -43560,7 +43556,7 @@
                 },
                 {
                   "period": "4",
-                  "value": 93.55500030517578
+                  "value": 93.55000305175781
                 }
               ],
               "definition": "Delayed market reference quote for USD / INR (FX).",
@@ -43577,7 +43573,7 @@
               "currency": "JPY",
               "value": 162.55,
               "change_pct": 0.4,
-              "as_of": "2027-01-01 10:52 UTC",
+              "as_of": "2027-01-01 21:59 UTC",
               "status": "live",
               "provider_name": "USD/JPY",
               "points": [
@@ -43596,10 +43592,6 @@
                 {
                   "period": "3",
                   "value": 162.427001953125
-                },
-                {
-                  "period": "4",
-                  "value": 162.5500030517578
                 }
               ],
               "definition": "Delayed market reference quote for USD / JPY (FX).",
@@ -43614,9 +43606,9 @@
               "exchange": "FX",
               "unit": "USD per GBP",
               "currency": "USD",
-              "value": 1.2667,
-              "change_pct": -0.93,
-              "as_of": "2027-01-01 04:30 UTC",
+              "value": 1.2677,
+              "change_pct": -0.85,
+              "as_of": "2027-01-01 22:29 UTC",
               "status": "live",
               "provider_name": "GBP/USD",
               "points": [
@@ -43635,10 +43627,6 @@
                 {
                   "period": "3",
                   "value": 1.2700831890106201
-                },
-                {
-                  "period": "4",
-                  "value": 1.266688585281372
                 }
               ],
               "definition": "Delayed market reference quote for GBP / USD (FX).",
@@ -43655,7 +43643,7 @@
               "currency": "CNY",
               "value": 6.665,
               "change_pct": -0.6,
-              "as_of": "2027-01-01 10:30 UTC",
+              "as_of": "2027-01-02 03:30 UTC",
               "status": "live",
               "provider_name": "USD/CNY",
               "points": [
@@ -44019,7 +44007,7 @@
     }
   },
   "discovery": {
-    "scanned_at": "2027-01-01T10:57:28Z",
+    "scanned_at": "2027-01-02T10:14:55Z",
     "scope": "Curated scan: official portal metadata plus live series actually fetched in this run.",
     "key_mode": "public sample key (rate-limited)",
     "portals": [
